@@ -1,24 +1,114 @@
 {
-  "generatedAt": "2026-11-28T13:26:51.302Z",
+  "generatedAt": "2026-11-28T21:12:43.602Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564554-html",
-      "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
-      "summary": "The first Test against England in Dhaka will be his last international game",
-      "url": "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-28T13:21:53.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50623568-mauricio-pochettino-man-united-histo",
+      "title": "Mauricio Pochettino warns Man United that 'history' won't prevent relegation",
+      "summary": "Mauricio Pochettino has warned Manchester United that the club is not too big to go down by insisting \"you cannot win only with the badge and with the history.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50623568/mauricio-pochettino-man-united-history-relegation",
+      "publishedAt": "2026-11-28T20:43:15.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50619950-transfer-rumors-news-fernandes-manch",
+      "title": "Transfer rumors, news: Real Madrid to sign Liverpool's Alexis Mac Allister?",
+      "summary": "Liverpool and Argentina midfielder Alexis Mac Allister is reportedly linked to a move to Real Madrid. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
+      "publishedAt": "2026-11-28T20:25:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50623674-manchester-united-pochettino-relegat",
+      "title": "Man United's survival hopes under Pochettino hinge on December",
+      "summary": "Mauricio Pochettino has a favorable run of matches coming up to turn Manchester United's season around, but there is no longer any margin for error.",
+      "url": "https://www.espn.com/soccer/story/_/id/50623674/manchester-united-pochettino-relegation-december",
+      "publishedAt": "2026-11-28T19:40:09.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50623297-pochettino-admits-man-united-confidenc",
+      "title": "Pochettino admits Man United's confidence is low after 'painful' defeat vs. Brentford",
+      "summary": "Manchester United head coach Mauricio Pochettino reacts to their 4-0 home defeat to Brentford in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50623297/pochettino-admits-man-united-confidence-low-painful-defeat-vs-brentford",
+      "publishedAt": "2026-11-28T18:38:07.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50622950-youri-tielemans-man-united-brentford",
+      "title": "Youri Tielemans denies Man United mentality problem after heavy Brentford loss",
+      "summary": "Youri Tielemans has denied that there is a mentality problem in the dressing room after Manchester United slumped to another 4-0 defeat at home to Brentford on Saturday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50622950/youri-tielemans-man-united-brentford",
+      "publishedAt": "2026-11-28T18:36:07.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50622757-manchester-united-fan-protest-brentf",
+      "title": "'Keep our home, not our owners' - Man United fans protest during Brentford loss",
+      "summary": "Manchester United fans continued to express anger at the ownership and plans to demolish Old Trafford as team lose to Brentford.",
+      "url": "https://www.espn.com/soccer/story/_/id/50622757/manchester-united-fan-protest-brentford-premier-league",
+      "publishedAt": "2026-11-28T18:03:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50622715-man-united-grit-relegation-fight",
+      "title": "Hislop: Man United don't have the grit for a relegation fight",
+      "summary": "Shaka Hislop discusses Manchester United's performance after their 4-0 loss to Brentford.",
+      "url": "https://www.espn.com/video/clip/_/id/50622715/man-united-grit-relegation-fight",
+      "publishedAt": "2026-11-28T17:56:38.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50620809-desert-vipers-naseem-shah-ruled-ilt",
+      "title": "Naseem and Shamar ruled out of ILT20 with injuries",
+      "summary": "While Naseem Shah suffered a knee injury, Shamar Joseph has picked up a groin injury",
+      "url": "https://www.espn.com/cricket/story/_/id/50620809/desert-vipers-naseem-shah-ruled-ilt20-2026-knee-injury",
+      "publishedAt": "2026-11-28T17:06:45.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50622324-ilt20-2026-nicholas-pooran-kieron-p",
+      "title": "Pooran and Pollard give a geometry lesson in T20 tactics",
+      "summary": "The duo accepted the short-term loss in the 19th over of MI Emirates' innings for the long-term gain in the 20th over",
+      "url": "https://www.espn.com/cricket/story/_/id/50622324/ilt20-2026-nicholas-pooran-kieron-pollard-give-geometry-lesson-t20-tactics",
+      "publishedAt": "2026-11-28T17:03:23.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50620630-bangladesh-news-mushfiqur-rahim-ret",
-      "title": "Mushfiqur Rahim to retire from Tests in February 2027",
-      "summary": "First Test against England in Dhaka will be his last international, after he retired from limited-overs cricket earlier",
+      "title": "Mushfiqur Rahim to retire from Test cricket in February 2027",
+      "summary": "The first Test against England in Dhaka will be his last international game",
       "url": "https://www.espn.com/cricket/story/_/id/50620630/bangladesh-news-mushfiqur-rahim-retire-tests-february-2027",
-      "publishedAt": "2026-11-28T12:53:28.000Z",
+      "publishedAt": "2026-11-28T13:58:34.000Z",
       "sport": "cricket",
       "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50618344-australia-test-selection-nathan-lyo",
+      "title": "'Hope it's not the end' - Lyon given path to India, if he wants it",
+      "summary": "Australia's chair of selectors George Bailey all but guaranteed Lyon would tour India but the offspinner is considering his future after being dropped from the series against New Zealand",
+      "url": "https://www.espn.com/cricket/story/_/id/50618344/australia-test-selection-nathan-lyon-dropped-nz-series-return-india-tour",
+      "publishedAt": "2026-11-28T13:45:41.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564482-html",
+      "title": "Clayton and Rocchiccioli named in Australia Test squad for New Zealand series",
+      "summary": "The selectors have left one spot open to be filled after the next round of Sheffield Shield matches",
+      "url": "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-28T13:43:51.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50619941-cameorn-bancroft-2021-ball-tamperin",
@@ -45,96 +135,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50620083/rishabh-pant-charge-christchurch-pitch-good-idea-not",
       "publishedAt": "2026-11-28T10:36:21.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50619447-rohit-sharma-says-mumbai-indians-ne",
-      "title": "Rohit Sharma: Mumbai Indians 'needs a direction' right now",
-      "summary": "The new Mumbai Indians captain says he hesitated when he was first offered the job, but is now determined to make the team what it used to be",
-      "url": "https://www.espn.com/cricket/story/_/id/50619447/rohit-sharma-says-mumbai-indians-needs-direction-taking-captaincy-once-again",
-      "publishedAt": "2026-11-28T10:34:01.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50619950-transfer-rumors-news-fernandes-manch",
-      "title": "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out",
-      "summary": "Manchester United captain Bruno Fernandes is still considering his options despite his contract extension. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50619950/transfer-rumors-news-fernandes-manchester-united",
-      "publishedAt": "2026-11-28T09:57:13.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50619993-igor-jesus-nets-beauty-cheslea",
-      "title": "Igor Jesus nets beauty against Cheslea",
-      "summary": "Igor Jesus scores a goal-of-the-year contender for Nottingham Forest in a 3-2 win over Chelsea.",
-      "url": "https://www.espn.com/video/clip/_/id/50619993/igor-jesus-nets-beauty-cheslea",
-      "publishedAt": "2026-11-28T09:41:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564527-html",
-      "title": "Duffy bounces back from one of his 'worst weeks' with New Zealand",
-      "summary": "After conceding 201 in 33 overs in Wellington, the New Zealand quick took two wickets on the second day in Christchurch",
-      "url": "https://www.cricinfo.com/ci/content/story/1564527.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-28T08:30:01.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564515-html",
-      "title": "New Zealand pacers run riot as India stumble on second day",
-      "summary": "Akash Deep took five wickets to bowl New Zealand out for 356 but India are still 240 runs adrift",
-      "url": "https://www.cricinfo.com/ci/content/story/1564515.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-28T07:47:23.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50610066-transfer-rumors-news-nico-paz-man-un",
-      "title": "Transfer rumors, news: Chelsea, Tottenham eye move for Wolfsburg's Kumbedi",
-      "summary": "Both Chelsea and Tottenham are reportedly looking at Wolfsburg's Saël Kumbedi as a possible new signing. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50610066/transfer-rumors-news-nico-paz-man-united-real-madrid-como",
-      "publishedAt": "2026-11-28T04:13:50.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50615700-alonso-chelsea-stick-together-run-th",
-      "title": "Alonso urges Chelsea to 'stick together' amid run of three losses",
-      "summary": "Chelsea boss Xabi Alonso said his team should \"stick together\" after a 3-2 loss to Nottingham Forest on Friday made it three Premier League defeats in a row for the Stamford Bridge side.",
-      "url": "https://www.espn.com/soccer/story/_/id/50615700/alonso-chelsea-stick-together-run-three-losses",
-      "publishedAt": "2026-11-28T01:05:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50614098-wesley-fofana-chelsea-nottingham-for",
-      "title": "Wesley Fofana booed by Chelsea fans against Nottingham Forest over interview comments",
-      "summary": "Chelsea fans booed Wesley Fofana during the early stages of the visit to Nottingham Forest after his controversial unauthorized interview.",
-      "url": "https://www.espn.com/soccer/story/_/id/50614098/wesley-fofana-chelsea-nottingham-forest-booing",
-      "publishedAt": "2026-11-27T23:13:21.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50615678-alonso-drop-fofana-chelsea-benefit",
-      "title": "Moreno: Alonso must drop Fofana for Chelsea's benefit",
-      "summary": "The ESPN FC crew react to Nottingham Forest beating Chelsea 3-2 in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50615678/alonso-drop-fofana-chelsea-benefit",
-      "publishedAt": "2026-11-27T23:07:34.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50612391-arsenal-man-city-preview-premier-lea",
-      "title": "Is Arsenal-Man City still the biggest PL match of the season?",
-      "summary": "Arsenal vs. Man City was supposed to be the Premier League's marquee fixture, but it feels anything but in light of City's guilty verdict. What does Sunday's game really mean?",
-      "url": "https://www.espn.com/soccer/story/_/id/50612391/arsenal-man-city-preview-premier-league",
-      "publishedAt": "2026-11-27T19:38:30.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
