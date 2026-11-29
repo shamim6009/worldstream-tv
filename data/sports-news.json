@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2026-11-28T21:12:43.602Z",
+  "generatedAt": "2026-11-29T02:27:42.028Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564577-html",
+      "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
+      "summary": "Sydney Thunder fell narrowly short in the chase despite fine hitting from Laura Harris and Tahlia Wilson",
+      "url": "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-28T23:33:58.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50626133-man-united-players-weak",
+      "title": "Burley: Man United players are weak",
+      "summary": "Craig Burley discusses Manchester United's 4-0 loss to Brentford in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50626133/man-united-players-weak",
+      "publishedAt": "2026-11-28T23:07:10.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50626046-there-no-leaders-stepping-chelsea",
+      "title": "Leboeuf: There are no leaders stepping up at Chelsea",
+      "summary": "Frank Leboeuf discusses what needs to change at Chelsea after their 3-2 loss to Nottingham Forest in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50626046/there-no-leaders-stepping-chelsea",
+      "publishedAt": "2026-11-28T23:06:52.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50625979-arsenal-mikel-arteta-ezri-konsa",
+      "title": "Arsenal's Mikel Arteta hails impact of 'phenomenal' Ezri Konsa",
+      "summary": "Ezri Konsa still has another level to reach following his exceptional start to life at Arsenal, Mikel Arteta believes.",
+      "url": "https://www.espn.com/soccer/story/_/id/50625979/arsenal-mikel-arteta-ezri-konsa",
+      "publishedAt": "2026-11-28T22:49:42.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50624953-unai-emery-aston-villa-ipswich",
+      "title": "Unai Emery 'a little bit worried' after Aston Villa winless run stretches to seven",
+      "summary": "Unai Emery is adamant Aston Villa are going in the right direction, but said he is \"a little bit worried\" about another lead thrown away in the draw at Ipswich.",
+      "url": "https://www.espn.com/soccer/story/_/id/50624953/unai-emery-aston-villa-ipswich",
+      "publishedAt": "2026-11-28T21:28:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50623568-mauricio-pochettino-man-united-histo",
       "title": "Mauricio Pochettino warns Man United that 'history' won't prevent relegation",
@@ -26,42 +71,6 @@
       "summary": "Mauricio Pochettino has a favorable run of matches coming up to turn Manchester United's season around, but there is no longer any margin for error.",
       "url": "https://www.espn.com/soccer/story/_/id/50623674/manchester-united-pochettino-relegation-december",
       "publishedAt": "2026-11-28T19:40:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50623297-pochettino-admits-man-united-confidenc",
-      "title": "Pochettino admits Man United's confidence is low after 'painful' defeat vs. Brentford",
-      "summary": "Manchester United head coach Mauricio Pochettino reacts to their 4-0 home defeat to Brentford in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50623297/pochettino-admits-man-united-confidence-low-painful-defeat-vs-brentford",
-      "publishedAt": "2026-11-28T18:38:07.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50622950-youri-tielemans-man-united-brentford",
-      "title": "Youri Tielemans denies Man United mentality problem after heavy Brentford loss",
-      "summary": "Youri Tielemans has denied that there is a mentality problem in the dressing room after Manchester United slumped to another 4-0 defeat at home to Brentford on Saturday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50622950/youri-tielemans-man-united-brentford",
-      "publishedAt": "2026-11-28T18:36:07.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50622757-manchester-united-fan-protest-brentf",
-      "title": "'Keep our home, not our owners' - Man United fans protest during Brentford loss",
-      "summary": "Manchester United fans continued to express anger at the ownership and plans to demolish Old Trafford as team lose to Brentford.",
-      "url": "https://www.espn.com/soccer/story/_/id/50622757/manchester-united-fan-protest-brentford-premier-league",
-      "publishedAt": "2026-11-28T18:03:44.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50622715-man-united-grit-relegation-fight",
-      "title": "Hislop: Man United don't have the grit for a relegation fight",
-      "summary": "Shaka Hislop discusses Manchester United's performance after their 4-0 loss to Brentford.",
-      "url": "https://www.espn.com/video/clip/_/id/50622715/man-united-grit-relegation-fight",
-      "publishedAt": "2026-11-28T17:56:38.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -127,15 +136,6 @@
       "publishedAt": "2026-11-28T11:15:00.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50620083-rishabh-pant-charge-christchurch-pi",
-      "title": "Pant's charge down the pitch - a good idea or not?",
-      "summary": "He was out playing a low-percentage shot at Hagley Oval, and it looked ugly, but did he have many other options?",
-      "url": "https://www.espn.com/cricket/story/_/id/50620083/rishabh-pant-charge-christchurch-pitch-good-idea-not",
-      "publishedAt": "2026-11-28T10:36:21.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50610604-jose-mourinho-jude-bellingham-zidane",
