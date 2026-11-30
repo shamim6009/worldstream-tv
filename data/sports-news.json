@@ -1,94 +1,103 @@
 {
-  "generatedAt": "2026-11-29T19:00:40.102Z",
+  "generatedAt": "2026-11-30T01:15:29.381Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
       "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
-      "title": "VAR review: Should Arsenal seen red over hair pull?",
+      "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
       "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
       "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "publishedAt": "2026-11-29T18:52:04.000Z",
+      "publishedAt": "2026-11-29T23:16:31.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50634775-arsenal-draw-man-city-gianluigi-donn",
-      "title": "Arsenal rescue draw, Man City denied a last-gasp penalty appeal",
-      "summary": "Manchester City were denied a late penalty appeal in a 2-2 draw against Arsenal on Sunday in the Premier League.",
-      "url": "https://www.espn.com/soccer/story/_/id/50634775/arsenal-draw-man-city-gianluigi-donnarumma",
-      "publishedAt": "2026-11-29T18:50:28.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50637693-maresca-waiting-apology-handball-decis",
+      "title": "Maresca 'waiting for apology' over handball decision in Man City's draw at Arsenal",
+      "summary": "Enzo Maresca and Mikel Arteta react to the late handball controversy during Arsenal vs. Manchester City.",
+      "url": "https://www.espn.com/video/clip/_/id/50637693/maresca-waiting-apology-handball-decision-man-city-draw-arsenal",
+      "publishedAt": "2026-11-29T21:49:00.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-46407078-celebrating-olimpico-one-soccers-mos",
-      "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
-      "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
-      "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
-      "publishedAt": "2026-11-29T18:50:07.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50635950-man-city-apology-var-gyokeres-handba",
+      "title": "Man City 'waiting for an apology' after VAR waves off Gyökeres handball",
+      "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+      "publishedAt": "2026-11-29T20:35:41.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50614433-live-updates-everton-liverpool-arsen",
-      "title": "Premier League live updates: Arsenal draw Man City in top-of-the-table clash",
-      "summary": "Arsenal and Manchester City battled for the top of the Premier League table. Come follow all the action with us live!",
-      "url": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-      "publishedAt": "2026-11-29T18:36:00.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50630837-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Could Real Madrid's Endrick be on the move?",
+      "summary": "AC Milan have made Real Madrid forward Endrick their top attacking target for January. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+      "publishedAt": "2026-11-29T20:35:14.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564698-html",
+      "id": "football-https-www-espn-com-soccer-story-id-50636131-jurrien-timber-jeremy-doku-arsenal-m",
+      "title": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
+      "summary": "Jurriën Timber has denied intentionally pulling Jérémy Doku's hair after the Arsenal defender avoided a red card during the Gunners' controversial 2-2 draw with Manchester City on Sunday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
+      "publishedAt": "2026-11-29T20:21:18.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50636048-mikel-arteta-arsenal-man-city-gyoker",
+      "title": "Mikel Arteta: 'Super worried' Arsenal would concede penalty against Man City",
+      "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gyökeres escaped censure for handball.",
+      "url": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
+      "publishedAt": "2026-11-29T20:17:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50636077-erling-haaland-father-man-city-arsen",
+      "title": "Erling Haaland's father fumes at 'joke' VAR call in Man City vs. Arsenal",
+      "summary": "Erling Haaland's father, Aflie, has angrily hit out at the decision to not award Manchester City a penalty late on in their draw against Arsenal.",
+      "url": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal",
+      "publishedAt": "2026-11-29T20:16:18.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50636084-arsenal-manchester-city-micah-richar",
+      "title": "Micah Richards blasts 'disgrace' VAR call for Man City against Arsenal",
+      "summary": "Micah Richards has branded VAR's decision not to award Manchester City a stoppage-time penalty in their 2-2 draw at Arsenal as \"a disgrace.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50636084/arsenal-manchester-city-micah-richards-disgrace-premier-league",
+      "publishedAt": "2026-11-29T19:59:38.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50632780-sam-curran-hails-special-performanc",
+      "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+      "summary": "Allrounder also plays vital hand with bat and ball to help England seal series at SCG",
+      "url": "https://www.espn.com/cricket/story/_/id/50632780/sam-curran-hails-special-performance-henry-crocombe-final-heroics",
+      "publishedAt": "2026-11-29T19:04:39.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50634776-deepak-chahar-asks-bcci-check-weigh",
       "title": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
       "summary": "Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball",
-      "url": "https://www.cricinfo.com/ci/content/story/1564698.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T18:25:14.000Z",
+      "url": "https://www.espn.com/cricket/story/_/id/50634776/deepak-chahar-asks-bcci-check-weight-white-balls-used-domestic-cricket-ipl",
+      "publishedAt": "2026-11-29T19:00:08.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1564696-html",
       "title": "Madushka and last-wicket pair hand Sri Lanka A title after see-saw final",
       "summary": "Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again",
       "url": "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T18:18:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50633431-liverpool-everton-merseyside-derby-p",
-      "title": "Liverpool draw at Everton is a reality check for Premier League title ambitions",
-      "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
-      "url": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-      "publishedAt": "2026-11-29T17:49:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50622501-manchester-united-worst-defense-euro",
-      "title": "Manchester United have the worst defense in Europe's top five leagues",
-      "summary": "After 18 matches this season in all competitions, Manchester United have conceded 40 goals. No other team in Europe's top five leagues can match that.",
-      "url": "https://www.espn.com/soccer/story/_/id/50622501/manchester-united-worst-defense-europe",
-      "publishedAt": "2026-11-29T17:14:46.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50632983-david-raya-arsenal-declan-rice-manch",
-      "title": "Declan Rice out for 'days' after missing Man City clash",
-      "summary": "Declan Rice wasn't included in Arsenal's matchday squad for their Premier League clash against Manchester City on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50632983/david-raya-arsenal-declan-rice-manchester-city",
-      "publishedAt": "2026-11-29T16:56:34.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564686-html",
-      "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-      "summary": "Allrounder also plays vital hand with bat and ball to help England seal series at SCG",
-      "url": "https://www.cricinfo.com/ci/content/story/1564686.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T15:13:48.000Z",
+      "publishedAt": "2026-11-29T18:58:51.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
@@ -136,15 +145,6 @@
       "publishedAt": "2026-11-29T09:24:14.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50610604-jose-mourinho-jude-bellingham-zidane",
-      "title": "José Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
-      "summary": "José Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Real Madrid legend Zinedine Zidane.",
-      "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane",
-      "publishedAt": "2026-11-27T14:59:16.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
