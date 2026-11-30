@@ -1,150 +1,150 @@
 {
-  "generatedAt": "2026-11-30T01:15:29.381Z",
+  "generatedAt": "2026-11-30T10:15:42.625Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564754-html",
+      "title": "'Very scattered' - Richardson on memories of 2018 ball-tampering saga",
+      "summary": "The fast bowler says he was \"naive\" during the 2018 tour of South Africa when the sandpaper scandal erupted",
+      "url": "https://www.cricinfo.com/ci/content/story/1564754.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T10:02:37.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50643201-enzo-maresca-rayan-cherki-man-city",
+      "title": "Enzo Maresca reveals why he dropped Rayan Cherki at Arsenal",
+      "summary": "Enzo Maresca has opened the door for Manchester City attacker Rayan Cherki to return for Wednesday's visit of Leeds after his surprise exclusion for the 2-2 draw at Arsenal.",
+      "url": "https://www.espn.com/soccer/story/_/id/50643201/enzo-maresca-rayan-cherki-man-city",
+      "publishedAt": "2026-11-30T10:01:05.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564734-html",
+      "title": "Can India chase down 418? 'I would say yes,' says batting coach Kotak",
+      "summary": "\"I think that is how a senior player should play and I think all the juniors should learn from that,\" Sitanshu Kotak says about KL Rahul's innings",
+      "url": "https://www.cricinfo.com/ci/content/story/1564734.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T09:53:41.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564750-html",
+      "title": "Bangladesh look for repeat of 2022 to end winless streak",
+      "summary": "South Africa are on a high after beating Australia in ODIs and Tests and putting it past Bangladesh 2-0 in the Test series preceding the ODIs",
+      "url": "https://www.cricinfo.com/ci/content/story/1564750.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T09:52:34.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50643099-mikel-arteta-arsenal-brentford",
+      "title": "Mikel Arteta to serve one-game ban for Arsenal against Brentford",
+      "summary": "Arsenal head coach Mikel Arteta will serve a one-match touchline ban against Brentford on Wednesday night.",
+      "url": "https://www.espn.com/soccer/story/_/id/50643099/mikel-arteta-arsenal-brentford",
+      "publishedAt": "2026-11-30T09:39:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50643017-transfer-rumors-news-man-united-spur",
+      "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
+      "summary": "Tottenham Hotspur striker Richarlison may be out of favor at his club, but Manchester United are considering a January swoop. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison",
+      "publishedAt": "2026-11-30T09:39:48.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564745-html",
+      "title": "Taide's 53-ball 88 sets up comprehensive Vidarbha win over Kerala",
+      "summary": "Keralam's chase of Vidarbha's 179 never took off, with star batters Sanju Samson and Mohammed Azharuddeen failing and Salman Nizar's 48 their highest score",
+      "url": "https://www.cricinfo.com/ci/content/story/1564745.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T09:22:46.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564722-html",
+      "title": "Rahul, Padikkal lead India's fight to keep win alive",
+      "summary": "Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs",
+      "url": "https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T09:22:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-espn-story-id-50643006-ismaila-sarr-caf-awards-crystal-palace",
+      "title": "Ismaila Sarr's camp is furious with CAF, but did he deserve a POTY nomination?",
+      "summary": "Just when it appeared as though CAF might get through the remainder of 2026 without another controversy involving Senegalese football, along came Wednesday's announcement of the five finalists for the African Footballer of the Year award.",
+      "url": "https://www.espn.com/espn/story/_/id/50643006/ismaila-sarr-caf-awards-crystal-palace-poty-senegal",
+      "publishedAt": "2026-11-30T09:20:24.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50642710-south-africa-allrounder-marco-janse",
+      "title": "Marco Jansen retires from IPL with 'immediate effect'",
+      "summary": "The Punjab Kings allrounder said the decision was so that he could manage his workloads, mental well-being, and time at home",
+      "url": "https://www.espn.com/cricket/story/_/id/50642710/south-africa-allrounder-marco-jansen-retires-ipl-immediate-effect",
+      "publishedAt": "2026-11-30T08:58:32.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
       "title": "VAR review: No Man City penalty vs. Arsenal was a big error",
       "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
       "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "publishedAt": "2026-11-29T23:16:31.000Z",
+      "publishedAt": "2026-11-30T08:53:24.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-video-clip-id-50637693-maresca-waiting-apology-handball-decis",
-      "title": "Maresca 'waiting for apology' over handball decision in Man City's draw at Arsenal",
-      "summary": "Enzo Maresca and Mikel Arteta react to the late handball controversy during Arsenal vs. Manchester City.",
-      "url": "https://www.espn.com/video/clip/_/id/50637693/maresca-waiting-apology-handball-decision-man-city-draw-arsenal",
-      "publishedAt": "2026-11-29T21:49:00.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50642879-do-arsenal-need-sign-striker-january",
+      "title": "Do Arsenal need to sign a striker in January?",
+      "summary": "The Group Chat debate whether Arsenal need a new striker to boost their title ambitions.",
+      "url": "https://www.espn.com/video/clip/_/id/50642879/do-arsenal-need-sign-striker-january",
+      "publishedAt": "2026-11-30T08:38:33.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50642037-manchester-city-arsenal-premier-leag",
+      "title": "How Man City (almost) beat Arsenal by embracing the modern Premier League style",
+      "summary": "Man City can still take great encouragement from matching Arsenal's physicality, finally using Erling Haaland as a target man and pressing Arsenal at home.",
+      "url": "https://www.espn.com/soccer/story/_/id/50642037/manchester-city-arsenal-premier-league-tactics-analysis",
+      "publishedAt": "2026-11-30T08:35:55.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50635950-man-city-apology-var-gyokeres-handba",
-      "title": "Man City 'waiting for an apology' after VAR waves off Gyökeres handball",
-      "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
+      "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
+      "summary": "Manchester City will write to Pro Ref, and Enzo Maresca said he is awaiting \"an apology,\" after the VAR controversy against Arsenal.",
       "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
-      "publishedAt": "2026-11-29T20:35:41.000Z",
+      "publishedAt": "2026-11-30T07:17:10.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50630837-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Could Real Madrid's Endrick be on the move?",
-      "summary": "AC Milan have made Real Madrid forward Endrick their top attacking target for January. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
-      "publishedAt": "2026-11-29T20:35:14.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50636131-jurrien-timber-jeremy-doku-arsenal-m",
-      "title": "Jurriën Timber denies deliberate hair pull on Jérémy Doku in Arsenal-Man City draw",
-      "summary": "Jurriën Timber has denied intentionally pulling Jérémy Doku's hair after the Arsenal defender avoided a red card during the Gunners' controversial 2-2 draw with Manchester City on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
-      "publishedAt": "2026-11-29T20:21:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50636048-mikel-arteta-arsenal-man-city-gyoker",
-      "title": "Mikel Arteta: 'Super worried' Arsenal would concede penalty against Man City",
-      "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gyökeres escaped censure for handball.",
-      "url": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
-      "publishedAt": "2026-11-29T20:17:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50636077-erling-haaland-father-man-city-arsen",
-      "title": "Erling Haaland's father fumes at 'joke' VAR call in Man City vs. Arsenal",
-      "summary": "Erling Haaland's father, Aflie, has angrily hit out at the decision to not award Manchester City a penalty late on in their draw against Arsenal.",
-      "url": "https://www.espn.com/soccer/story/_/id/50636077/erling-haaland-father-man-city-arsenal",
-      "publishedAt": "2026-11-29T20:16:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50636084-arsenal-manchester-city-micah-richar",
-      "title": "Micah Richards blasts 'disgrace' VAR call for Man City against Arsenal",
-      "summary": "Micah Richards has branded VAR's decision not to award Manchester City a stoppage-time penalty in their 2-2 draw at Arsenal as \"a disgrace.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50636084/arsenal-manchester-city-micah-richards-disgrace-premier-league",
-      "publishedAt": "2026-11-29T19:59:38.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50632780-sam-curran-hails-special-performanc",
-      "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-      "summary": "Allrounder also plays vital hand with bat and ball to help England seal series at SCG",
-      "url": "https://www.espn.com/cricket/story/_/id/50632780/sam-curran-hails-special-performance-henry-crocombe-final-heroics",
-      "publishedAt": "2026-11-29T19:04:39.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50634776-deepak-chahar-asks-bcci-check-weigh",
-      "title": "Chahar asks BCCI to check weight of white balls used in domestic cricket and IPL",
-      "summary": "Chahar claimed that some of the balls being used in the tournaments could be heavier than the 156 grams to 163 grams range, which reduces the swing of the ball",
-      "url": "https://www.espn.com/cricket/story/_/id/50634776/deepak-chahar-asks-bcci-check-weight-white-balls-used-domestic-cricket-ipl",
-      "publishedAt": "2026-11-29T19:00:08.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564696-html",
-      "title": "Madushka and last-wicket pair hand Sri Lanka A title after see-saw final",
-      "summary": "Pakistan turned the match their way with three quick wickets when Sri Lanka were 19 runs away before the match turned again",
-      "url": "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T18:58:51.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564724-html",
+      "title": "Chahar leads Rajasthan's demolition of Punjab",
+      "summary": "Punjab had two collapses, going from 31 for 1 to 41 for 5 and then 94 for 5 to 104 all out, to set up an easy chase for Rajasthan in their Syed Mushtaq Ali Trophy Super League game",
+      "url": "https://www.cricinfo.com/ci/content/story/1564724.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-11-30T06:39:42.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564671-html",
-      "title": "Crocombe final over trumps Marsh ton as England seal series",
-      "summary": "Australia captain smashes 119 off 57 but finds little support as visitors recover from poor start with bat",
-      "url": "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T14:57:06.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564558-html",
-      "title": "Naseem and Shamar ruled out of ILT20 with injuries",
-      "summary": "While Naseem Shah suffered a knee injury, Shamar Joseph has picked up a groin injury",
-      "url": "https://www.cricinfo.com/ci/content/story/1564558.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T14:31:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50631656-nz-vs-ind-christchurch-test-dhruv-j",
-      "title": "Dhruv Jurel makes an art of survival in his finest Test innings yet",
-      "summary": "Jurel's 88 was built on patience, restraint and an understanding of when not to force the pace on a tough Christchurch pitch",
-      "url": "https://www.espn.com/cricket/story/_/id/50631656/nz-vs-ind-christchurch-test-dhruv-jurel-makes-art-survival-finest-test-innings-yet",
-      "publishedAt": "2026-11-29T12:14:38.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50642240-carlos-brathwaite-fame-2016-t20-wor",
+      "title": "Carlos Brathwaite and the privilege and burden of winning your team the World Cup",
+      "summary": "The batter best remembered for his sixes in the 2016 T20 World Cup final talks about trying to shake off that legacy, idolising Rahul Dravid, and his best IPL",
+      "url": "https://www.espn.com/cricket/story/_/id/50642240/carlos-brathwaite-fame-2016-t20-world-cup-idolising-rahul-dravid-best-ipl",
+      "publishedAt": "2026-11-30T05:59:37.000Z",
       "sport": "cricket",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50630604-nz-vs-ind-2nd-test-kyle-jamieson-sp",
-      "title": "'Still enough there' - discipline the key for quicks at Hagley Oval, says Jamieson",
-      "summary": "\"You've just got to sort of play the game that's in front of you,\" Kyle Jamieson says about the possibility of rain on the last two days of the Christchurch Test",
-      "url": "https://www.espn.com/cricket/story/_/id/50630604/nz-vs-ind-2nd-test-kyle-jamieson-speaks-match-situation-third-day-christchurch-test",
-      "publishedAt": "2026-11-29T11:10:16.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564621-html",
-      "title": "Adelaide Strikers knocked out off last ball after Lee's 98",
-      "summary": "Brisbane Heat will play in the WBBL finals after last-placed Hobart Hurricanes chased down 217",
-      "url": "https://www.cricinfo.com/ci/content/story/1564621.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-11-29T09:24:14.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
