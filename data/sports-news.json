@@ -1,139 +1,67 @@
 {
-  "generatedAt": "2026-12-01T14:18:33.333Z",
+  "generatedAt": "2026-12-02T12:36:27.864Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-49163915-premier-league-202627-kits-ranking-e",
-      "title": "Premier League 2026-27 kits: Ranking every jersey released",
-      "summary": "The 2026-27 Premier League season is finally here, and that means new home and away jerseys for all 20 clubs. Here they all are -- ranked!",
-      "url": "https://www.espn.com/soccer/story/_/id/49163915/premier-league-202627-kits-ranking-every-jersey-released-arsenal-chelsea-liverpool-man-city-man-united-tottenham",
-      "publishedAt": "2026-12-01T14:10:45.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50653029-jason-wilcox-man-united-director-foo",
-      "title": "Jason Wilcox set to leave Man United director of football role - sources",
-      "summary": "Jason Wilcox is set to leave his role as Manchester United's director of football, sources told ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
-      "publishedAt": "2026-12-01T14:04:55.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564882-html",
-      "title": "Ashwin: IPL really does compensate players 'very, very, very well'",
-      "summary": "The former India offspinner says the IPL need not be concerned by the possibility of a few overseas players opting out of the league",
-      "url": "https://www.cricinfo.com/ci/content/story/1564882.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-01T14:03:38.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565481-html",
+      "title": "Magnificent Marsh towers above all as Australia seal consolation win",
+      "summary": "Dramatic England collapse allows hosts to salvage 3-2 scoreline in final T20I",
+      "url": "https://www.cricinfo.com/ci/content/story/1565481.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-02T12:19:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50651614-race-heats-india-australia-new-zeal",
-      "title": "WTC final scenarios: Race heats up between India, Australia and New Zealand",
-      "summary": "While South Africa are comfortably placed at the top, Australia, New Zealand and India have series against one another in the next few months",
-      "url": "https://www.espn.com/cricket/story/_/id/50651614/race-heats-india-australia-new-zealand-qualify-world-test-championship-final",
-      "publishedAt": "2026-12-01T13:39:42.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564880-html",
-      "title": "'Give as much as you're able to take' - Gambhir attacks critics over Siraj non-selection",
-      "summary": "\"Everyone has a right to question my decision, but no one has a right to question my intention,\" Gautam Gambhir tells his perceived detractors",
-      "url": "https://www.cricinfo.com/ci/content/story/1564880.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-01T13:16:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564867-html",
-      "title": "New Zealand and India play out rare 0-0 series after rain spoils last day",
-      "summary": "The draw took both New Zealand and India further away from qualification for the World Test Championship final",
-      "url": "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-01T13:14:22.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50653086-r-ashwin-says-siraj-jadeja-played-i",
-      "title": "Ashwin: Jadeja will cope with this better than Siraj",
-      "summary": "Ashwin also said Ravindra Jadeja should have played ahead of Washington Sundar in New Zealand",
-      "url": "https://www.espn.com/cricket/story/_/id/50653086/r-ashwin-says-siraj-jadeja-played-india-test-series-new-zealand",
-      "publishedAt": "2026-12-01T13:13:38.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50651160-nz-vs-ind-2nd-test-tom-latham-prais",
-      "title": "Latham praises 'adaptive' New Zealand after drawn series against India",
-      "summary": "NZ will try \"to find ways to get yourself back in the game or keep the foot on the throat\" when they play four Tests in Australia, Tom Latham says",
-      "url": "https://www.espn.com/cricket/story/_/id/50651160/nz-vs-ind-2nd-test-tom-latham-praises-adaptive-new-zealand-drawn-series-india",
-      "publishedAt": "2026-12-01T13:06:58.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565277-html",
-      "title": "Ice-cool Hamilton knocks Renegades out in Heat's Super Over win",
-      "summary": "Heat were also helped by 16-year-old Kato-Stafford, who took 4 for 19 in the game before Renegades' spinners tripped them up",
-      "url": "https://www.cricinfo.com/ci/content/story/1565277.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-01T12:59:47.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565273-html",
-      "title": "Bangladesh drop Fahima Khatun and Fariha Trisna for New Zealand tour",
-      "summary": "Nigar Sultana and Nahida Akter will captain the ODI and T20I sides respectively",
-      "url": "https://www.cricinfo.com/ci/content/story/1565273.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-01T12:43:55.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50653076-manchester-city-kit-erling-haaland",
-      "title": "Erling Haaland, Manchester City stars officially release new 2026-27 fourth kit",
-      "summary": "Manchester City raised eyebrows last week when, unannounced, they ran out against Napoli clad in a new, bright orange kit. Now it's officially released.",
-      "url": "https://www.espn.com/soccer/story/_/id/50653076/manchester-city-kit-erling-haaland",
-      "publishedAt": "2026-12-01T12:31:22.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50663028-leny-yoro-man-united-red-card-liverp",
+      "title": "Leny Yoro red card against Liverpool was correct - Key Match Incidents panel",
+      "summary": "Referee Sam Barrott made the correct call in sending off Manchester United defender Leny Yoro against Liverpool, according to an expert panel.",
+      "url": "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
+      "publishedAt": "2026-12-02T11:45:29.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50652653-man-united-roberto-fernandez-january",
-      "title": "Espanyol's Roberto Fernández among Man United options in January - sources",
-      "summary": "Espanyol striker Roberto Fernández is one of a number of options being considered by Manchester United as they look to bolster their squad in January, sources have told ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50652653/man-united-roberto-fernandez-january-transfer-window",
-      "publishedAt": "2026-12-01T11:53:56.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50662993-nz-vs-ind-where-spinners-gone-test-",
+      "title": "Where have the spinners gone?",
+      "summary": "Conditions in South Africa, England, New Zealand and Australia are taking them out of the game",
+      "url": "https://www.espn.com/cricket/story/_/id/50662993/nz-vs-ind-where-spinners-gone-test-cricket-south-africa-england-new-zealand-australia",
+      "publishedAt": "2026-12-02T11:28:51.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565467-html",
+      "title": "The Hundred introduces semi-finals for 2027",
+      "summary": "Eliminator eliminated as part of expanded knockout stage",
+      "url": "https://www.cricinfo.com/ci/content/story/1565467.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-02T10:56:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50662698-bruno-guimaraes-arsenal-jamie-carrag",
+      "title": "Jamie Carragher criticises Bruno Guimarães: 'It's all an act!'",
+      "summary": "Jamie Carragher has questioned the authenticity of Arsenal midfielder Bruno Guimarães' celebrations and has criticised his interactions with the Gunners crowd.",
+      "url": "https://www.espn.com/soccer/story/_/id/50662698/bruno-guimaraes-arsenal-jamie-carragher-criticism",
+      "publishedAt": "2026-12-02T10:48:53.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50652057-enzo-maresca-man-city-arsenal-var-de",
-      "title": "'Entire world' needs Arsenal vs. Man City VAR answers - Enzo Maresca",
-      "summary": "Enzo Maresca said it is important for \"the entire world\" that Manchester City receive an explanation for the decisions that went against them in Sunday's game at Arsenal.",
-      "url": "https://www.espn.com/soccer/story/_/id/50652057/enzo-maresca-man-city-arsenal-var-decisions",
-      "publishedAt": "2026-12-01T11:51:04.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50661558-transfer-rumors-news-bayern-munich-l",
+      "title": "Transfer rumors, news: Bayern Munich move for Liverpool winger Rio Ngumoha",
+      "summary": "Bayern Munich are working on a move for Liverpool winger Rio Ngumoha. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50661558/transfer-rumors-news-bayern-munich-liverpool-rio-ngumoha",
+      "publishedAt": "2026-12-02T10:16:40.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-video-clip-id-50652512-entire-world-deserves-arsenal-var-expl",
-      "title": "Maresca: Entire world deserves Arsenal VAR explanation",
-      "summary": "Enzo Maresca gives his opinion on the controversial handball decision in Manchester City's draw with Arsenal.",
-      "url": "https://www.espn.com/video/clip/_/id/50652512/entire-world-deserves-arsenal-var-explanation",
-      "publishedAt": "2026-12-01T11:14:30.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50651521-transfer-rumors-news-liverpool-man-u",
-      "title": "Transfer rumors, news: Milan eye Liverpool's Van Dijk, Man United's Fernandes",
-      "summary": "Liverpool defender Virgil van Dijk and Manchester United midfielder Bruno Fernandes are on the radar of AC Milan. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-      "publishedAt": "2026-12-01T10:41:41.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50661820-transfer-squad-market-value-manchest",
+      "title": "Squad market value: Manchester United are Europe's most underperforming team",
+      "summary": "When it comes to identifying Europe's most underperforming team according to their transfer market value in 2026-27, Man United are currently in a class of their own.",
+      "url": "https://www.espn.com/soccer/story/_/id/50661820/transfer-squad-market-value-manchester-united-worst-europe",
+      "publishedAt": "2026-12-02T09:30:00.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -142,7 +70,79 @@
       "title": "January transfer window preview: What do Europe's big clubs need?",
       "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
       "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "publishedAt": "2026-12-01T10:41:14.000Z",
+      "publishedAt": "2026-12-02T09:12:07.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565426-html",
+      "title": "Australia bat, bring in Owen; Rew and Tribe debut for England",
+      "summary": "Mitchell Owen to open with Jake Fraser-McGurk left out at Manuka Oval",
+      "url": "https://www.cricinfo.com/ci/content/story/1565426.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-02T08:15:46.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50656787-manchester-united-relegation-premier",
+      "title": "Relegation scraps are every player's nightmare -- and Man United are living it",
+      "summary": "Man United's players are finally coming to terms with the fact that they truly could be relegated from the Premier League.",
+      "url": "https://www.espn.com/soccer/story/_/id/50656787/manchester-united-relegation-premier-league",
+      "publishedAt": "2026-12-02T08:12:50.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1564877-html",
+      "title": "Rew set for debut as England look to keep Australia down",
+      "summary": "Australia might recall Mitchell Owen in place of Lachlan Shaw for the dead rubber and rest Riley Meredith, opening the door for Ben Dwarshuis",
+      "url": "https://www.cricinfo.com/ci/content/story/1564877.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-02T07:46:48.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50661468-greg-chappell-five-young-australian",
+      "title": "Five young Australian batters who should be given a go by the selectors",
+      "summary": "These players, all 26 years or under, have shown the potential to do well in Test cricket",
+      "url": "https://www.espn.com/cricket/story/_/id/50661468/greg-chappell-five-young-australian-batters-show-promise",
+      "publishedAt": "2026-12-02T07:35:17.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50661453-india-news-gautam-gambhir-gone-way-",
+      "title": "Gambhir's experiments with truth (and untruth)",
+      "summary": "India head coach Gautam Gambhir's me-against-the-world press conference was full of shock and awe, and a few critical things that got buried under the headline-grabber",
+      "url": "https://www.espn.com/cricket/story/_/id/50661453/india-news-gautam-gambhir-gone-way-make-enemies-former-players-commentators",
+      "publishedAt": "2026-12-02T07:29:31.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-espn-story-id-50661110-dango-ouattara-bryan-mbeumo-brentford-",
+      "title": "Ouattara made Mbeumo look foolish for leaving Brentford for Manchester United",
+      "summary": "Bryan Mbeumo, who swapped Brentford for Manchester United in a deal worth up to £71 million in July 2025, had an unenviable vantage point from which to appreciate the latest indignity inflicted upon his current employers on Saturday.",
+      "url": "https://www.espn.com/espn/story/_/id/50661110/dango-ouattara-bryan-mbeumo-brentford-manchester-united",
+      "publishedAt": "2026-12-02T07:05:10.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565393-html",
+      "title": "New Zealand coach confident quick bowlers will be fresh for Perth",
+      "summary": "The team flew to Perth on Wednesday following the 0-0 draw with India ahead of four Tests in four weeks in Australia",
+      "url": "https://www.cricinfo.com/ci/content/story/1565393.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-02T05:50:33.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50651521-transfer-rumors-news-liverpool-man-u",
+      "title": "Transfer rumors, news: Manchester United eye move for Mahamadou Nagida",
+      "summary": "Manchester United are reportedly continuing to look at options to improve their defense under Mauricio Pochettino. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
+      "publishedAt": "2026-12-01T23:58:21.000Z",
       "sport": "football",
       "source": "ESPN"
     }
