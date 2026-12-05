@@ -1,24 +1,78 @@
 {
-  "generatedAt": "2026-12-04T17:44:07.828Z",
+  "generatedAt": "2026-12-05T00:40:02.328Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565677-html",
-      "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
-      "summary": "Only nine overs of play has been possible across two days due to Lahore's toxic smog",
-      "url": "https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T17:38:03.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50682709-transfer-rumors-news-premier-league-",
+      "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
+      "summary": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+      "publishedAt": "2026-12-04T21:50:33.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50684520-ecb-block-nocs-inaugural-afghanista",
+      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
+      "summary": "Decision to withhold NOCs for eight English players comes after independent legal advice",
+      "url": "https://www.espn.com/cricket/story/_/id/50684520/ecb-block-nocs-inaugural-afghanistan-premier-league",
+      "publishedAt": "2026-12-04T21:42:47.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565689-html",
+      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+      "summary": "Game to be staged in Islamabad after only nine overs possible across first two days",
+      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-04T21:13:27.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565639-html",
-      "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
-      "summary": "KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer",
-      "url": "https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T17:04:10.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565674-html",
+      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+      "summary": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
+      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-04T20:04:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50685611-sa-vs-ban-shoriful-islam-likely-rul",
+      "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
+      "summary": "\"Looks like he has a side strain,\" Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday",
+      "url": "https://www.espn.com/cricket/story/_/id/50685611/sa-vs-ban-shoriful-islam-likely-ruled-south-africa-odi-series",
+      "publishedAt": "2026-12-04T18:08:04.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50685491-newcastle-sunderland-tyne-wear-derby",
+      "title": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
+      "summary": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
+      "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
+      "publishedAt": "2026-12-04T17:43:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50685498-quaid-e-azam-trophy-silver-league-l",
+      "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
+      "summary": "Only nine overs of play has been possible across two days due to Lahore's toxic smog",
+      "url": "https://www.espn.com/cricket/story/_/id/50685498/quaid-e-azam-trophy-silver-league-lahore-smog-nearly-wipes-second-day-final",
+      "publishedAt": "2026-12-04T17:40:36.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50684135-india-leave-sanju-samson-t20is-sri-",
+      "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
+      "summary": "KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer",
+      "url": "https://www.espn.com/cricket/story/_/id/50684135/india-leave-sanju-samson-t20is-sri-lanka-retain-mohammed-siraj-odis",
+      "publishedAt": "2026-12-04T17:08:37.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1565678-html",
@@ -30,13 +84,13 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565674-html",
-      "title": "Pretorius, Stubbs tons propel South Africa to 357 from 57 for 4",
-      "summary": "The pair shared a 237-run fifth-wicket stand to help South Africa post the highest score at St George's Park",
-      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T16:29:54.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50685296-switch-hit-aus-vs-eng-england-get-u",
+      "title": "Switch Hit: England get up down under",
+      "summary": "After Harry Brook's white-ball side continued their run of success by winning the T20Is in Australia, Alan Gardner is joined by Andrew Miller and Vish Ehantharajah to look back on the series",
+      "url": "https://www.espn.com/cricket/story/_/id/50685296/switch-hit-aus-vs-eng-england-get-under",
+      "publishedAt": "2026-12-04T16:54:57.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-video-clip-id-50685164-arteta-frustrated-arsenal-run-draws-ah",
@@ -46,15 +100,6 @@
       "publishedAt": "2026-12-04T16:23:11.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565654-html",
-      "title": "Women's Test between South Africa and India in Gqeberha to have DRS",
-      "summary": "This is the first time a women's Test in South Africa will have DRS",
-      "url": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T16:05:25.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50684819-chelsea-xabi-alonso-premier-league-m",
@@ -75,47 +120,11 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565649-html",
-      "title": "Trott to take over as Bangladesh coach after South Africa tour",
-      "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-      "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T15:39:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565595-html",
-      "title": "IPL 2027 auction - 282 players set to go under the hammer for 66 available slots",
-      "summary": "A total of 208 Indians and 74 overseas players are part of the auction in Goa on December 16",
-      "url": "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T15:03:15.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565645-html",
-      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
-      "summary": "Decision to withhold NOCs for eight English players comes after independent legal advice",
-      "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T14:52:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50684410-pochettino-no-magic-touch-turn-manch",
       "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
       "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
       "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
       "publishedAt": "2026-12-04T14:51:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50682709-transfer-rumors-news-premier-league-",
-      "title": "Transfer rumors, news: Man United, City, Arsenal line up for Como star Nico Paz",
-      "summary": "Manchester United, Manchester City and Arsenal are in regular contact with the representatives of Como midfielder Nico Paz. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "publishedAt": "2026-12-04T14:27:31.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -134,15 +143,6 @@
       "summary": "Brighton boss Fabian Hürzeler has called on the Premier League to address inconsistencies in the application of handball decisions, saying there is a lack of clarity over incidents in the \"grey zone.\"",
       "url": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
       "publishedAt": "2026-12-04T12:15:21.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50683728-maresca-hopes-audio-var-gyokeres-handb",
-      "title": "Maresca hopes audio of VAR's Gyökeres handball decision is released",
-      "summary": "Enzo Maresca calls for the the release of the audio of VAR's decision-making process to not award Manchester City a late penalty against Arsenal.",
-      "url": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
-      "publishedAt": "2026-12-04T12:13:50.000Z",
       "sport": "football",
       "source": "ESPN"
     }
