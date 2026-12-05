@@ -1,59 +1,95 @@
 {
-  "generatedAt": "2026-12-05T17:45:17.748Z",
+  "generatedAt": "2026-12-05T23:51:14.827Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50693083-chelsea-liverpool-premier-league-xab",
-      "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
-      "summary": "In an alternate universe, Xabi Alonso would've be standing in the Liverpool dugout at Stamford Bridge. Instead, he had his best day yet as Chelsea manager.",
-      "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
-      "publishedAt": "2026-12-05T17:40:14.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50696658-are-man-city-premier-league-title-race",
+      "title": "Are Man City out of the Premier League title race after draw vs. Brentford?",
+      "summary": "ESPN's Craig Burley and Steve Nicol join Dan Thomas to react to Manchester City drawing 1-1 with Brentford in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
+      "publishedAt": "2026-12-05T23:17:05.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-video-clip-id-50693161-alonso-labels-chelsea-win-vs-liverpool",
-      "title": "Alonso labels Chelsea's win vs. Liverpool as 'complete'",
-      "summary": "Chelsea manager Xabi Alonso has praised their dominant performance against Liverpool in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50693161/alonso-labels-chelsea-win-vs-liverpool-complete",
-      "publishedAt": "2026-12-05T17:35:33.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50696491-antonin-kinsky-tottenham-arsenal",
+      "title": "Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions'",
+      "summary": "Tottenham goalkeeper Antonín Kinsky has insisted Arsenal's status as Premier League champions and last season's one-sided encounters will count for nothing on Sunday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
+      "publishedAt": "2026-12-05T23:15:17.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50692902-mauricio-pochettino-man-united",
-      "title": "Mauricio Pochettino asks Man United protestor for unity as talk posted online",
-      "summary": "Mauricio Pochettino told furious Manchester United fans he understood their protest but called for unity with the relegation-threatened side \"in the middle of the storm.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50692902/mauricio-pochettino-man-united",
-      "publishedAt": "2026-12-05T17:19:16.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50684948-raphinha-barcelona-100-goals-laliga-",
+      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+      "summary": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goals.",
+      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
+      "publishedAt": "2026-12-05T23:15:06.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50692784-from-plumbing-work-shot-ipl-safvan-",
-      "title": "Plumber, slinger with a shot at SMAT: Safvan Patel's unlikely rise",
-      "summary": "From earning INR 160 a day to standing on the brink of an IPL opportunity, Patel's story is one of grit, sacrifice and an unwavering cricketing dream",
-      "url": "https://www.espn.com/cricket/story/_/id/50692784/from-plumbing-work-shot-ipl-safvan-patel-long-road-recognition",
-      "publishedAt": "2026-12-05T16:52:22.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50696623-will-man-united-face-punishment-premie",
+      "title": "Will Man United face punishment from the Premier League after fan protest?",
+      "summary": "ESPN's Rob Dawson, Craig Burley and Steve Nicol join Dan Thomas to react to Manchester United beating Coventry City 3-1 in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
+      "publishedAt": "2026-12-05T23:11:59.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50696088-want-bridge-man-united-fans",
+      "title": "Pochettino: I want to be the bridge between Man United and the fans",
+      "summary": "Mauricio Pochettino reacts to Manchester United beating Coventry City 3-1 in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
+      "publishedAt": "2026-12-05T22:23:05.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50694959-man-united-fan-protests-mauricio-poc",
+      "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
+      "summary": "Mauricio Pochettino said he wants to \"build a bridge\" with Man United fans after protests forced a delay to their Premier League fixture against Coventry.",
+      "url": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
+      "publishedAt": "2026-12-05T22:15:19.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50693899-man-united-coventry-premier-league-f",
+      "title": "Man United stormed past Coventry, but one win won't stop fan protests",
+      "summary": "Mauricio Pochettino's Manchester United reign can finally begin after his first win in charge, but it's unlikely to be the end of the fan protests that threatened to postpone the game.",
+      "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
+      "publishedAt": "2026-12-05T20:22:57.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50691496-man-united-carrington-protest-covent",
+      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
+      "summary": "One man was arrested and two police officers were injured, police said, after protesting fans blocked Manchester United's bus from leaving the team's training base.",
+      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+      "publishedAt": "2026-12-05T20:17:08.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50690114-why-sanju-samson-dropped-again-why-",
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "summary": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
+      "url": "https://www.espn.com/cricket/story/_/id/50690114/why-sanju-samson-dropped-again-why-ravindra-jadeja-axar-patel-odis",
+      "publishedAt": "2026-12-05T17:57:13.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50692703-chelsea-xabi-alonso-liverpool-premie",
-      "title": "Alonso calls Chelsea win over Liverpool best of his tenure but demands consistency",
-      "summary": "Xabi Alonso has hailed Chelsea's 3-0 victory over Liverpool as the best of his tenure but insists they must repeat those performance levels if they are to be successful.",
-      "url": "https://www.espn.com/soccer/story/_/id/50692703/chelsea-xabi-alonso-liverpool-premier-league",
-      "publishedAt": "2026-12-05T16:47:02.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50677506-premier-league-live-updates-chelsea-",
-      "title": "Premier League live updates: Man United kick off vs. Coventry after protests",
-      "summary": "Manchester United's clash with Coventry was delayed over fan protests at the club's training ground. Follow live updates with ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "publishedAt": "2026-12-05T16:46:38.000Z",
-      "sport": "football",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50692784-from-plumbing-work-shot-ipl-safvan-",
+      "title": "Plumber, slinger with a shot at SMAT: Safvan Patel's unreal journey takes flight",
+      "summary": "From earning INR 160 a day to standing on the brink of an IPL opportunity, Patel's story is one of grit, sacrifice and an unwavering cricketing dream",
+      "url": "https://www.espn.com/cricket/story/_/id/50692784/from-plumbing-work-shot-ipl-safvan-patel-unreal-journey-takes-flight",
+      "publishedAt": "2026-12-05T17:50:56.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -109,42 +145,6 @@
       "publishedAt": "2026-12-05T07:47:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565704-html",
-      "title": "Murphy stars as Victoria surge to innings victory",
-      "summary": "Marnus Labuschagne fell cheaply as Queensland crashed to defeat inside three days at the MCG",
-      "url": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T07:22:49.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50673839-mesut-ozil-jose-mourinho-real-madrid",
-      "title": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
-      "summary": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
-      "publishedAt": "2026-12-03T10:46:25.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-46407078-celebrating-olimpico-one-soccers-mos",
-      "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
-      "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
-      "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
-      "publishedAt": "2026-11-29T18:50:07.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50610604-jose-mourinho-jude-bellingham-zidane",
-      "title": "José Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
-      "summary": "José Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Real Madrid legend Zinedine Zidane.",
-      "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane",
-      "publishedAt": "2026-11-27T14:59:16.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
