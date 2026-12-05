@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-05T00:40:02.328Z",
+  "generatedAt": "2026-12-05T08:47:20.700Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565705-html",
+      "title": "Weatherald makes it four tons in six innings ahead of Test decision",
+      "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T08:24:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50690543-aus-vs-nz-daryl-mitchell-back-perth",
+      "title": "Daryl Mitchell back in Perth, but as a Black Cap",
+      "summary": "He spent a quarter of his youth in the Western Australia capital and played alongside Mitch Marsh for WA Under-19",
+      "url": "https://www.espn.com/cricket/story/_/id/50690543/aus-vs-nz-daryl-mitchell-back-perth-black-cap",
+      "publishedAt": "2026-12-05T08:07:40.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565703-html",
+      "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
+      "summary": "The WA lower order earned them a handy lean and they took four wickets before the close",
+      "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T07:47:10.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565704-html",
+      "title": "Murphy stars as Victoria surge to innings victory",
+      "summary": "Marnus Labuschagne fell cheaply as Queensland crashed to defeat inside three days at the MCG",
+      "url": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T07:22:49.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50690114-why-sanju-samson-dropped-again-why-",
+      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
+      "summary": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
+      "url": "https://www.espn.com/cricket/story/_/id/50690114/why-sanju-samson-dropped-again-why-ravindra-jadeja-axar-patel-odis",
+      "publishedAt": "2026-12-05T07:03:25.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565630-html",
+      "title": "Australia's selections for New Zealand make sense, but not all have done",
+      "summary": "Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows",
+      "url": "https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T06:48:24.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565715-html",
+      "title": "Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain",
+      "summary": "Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs",
+      "url": "https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T06:33:42.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565689-html",
+      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
+      "summary": "Game to be staged in Islamabad after only nine overs possible across first two days",
+      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T06:33:40.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50682709-transfer-rumors-news-premier-league-",
       "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
@@ -12,84 +84,12 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50684520-ecb-block-nocs-inaugural-afghanista",
-      "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
-      "summary": "Decision to withhold NOCs for eight English players comes after independent legal advice",
-      "url": "https://www.espn.com/cricket/story/_/id/50684520/ecb-block-nocs-inaugural-afghanistan-premier-league",
-      "publishedAt": "2026-12-04T21:42:47.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565689-html",
-      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
-      "summary": "Game to be staged in Islamabad after only nine overs possible across first two days",
-      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T21:13:27.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565674-html",
-      "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
-      "summary": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
-      "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T20:04:10.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50685611-sa-vs-ban-shoriful-islam-likely-rul",
-      "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
-      "summary": "\"Looks like he has a side strain,\" Bangladesh physio says after the fast bowler could deliver only 4.2 overs on Friday",
-      "url": "https://www.espn.com/cricket/story/_/id/50685611/sa-vs-ban-shoriful-islam-likely-ruled-south-africa-odi-series",
-      "publishedAt": "2026-12-04T18:08:04.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50685491-newcastle-sunderland-tyne-wear-derby",
       "title": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
       "summary": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
       "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
       "publishedAt": "2026-12-04T17:43:40.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50685498-quaid-e-azam-trophy-silver-league-l",
-      "title": "Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final",
-      "summary": "Only nine overs of play has been possible across two days due to Lahore's toxic smog",
-      "url": "https://www.espn.com/cricket/story/_/id/50685498/quaid-e-azam-trophy-silver-league-lahore-smog-nearly-wipes-second-day-final",
-      "publishedAt": "2026-12-04T17:40:36.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50684135-india-leave-sanju-samson-t20is-sri-",
-      "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
-      "summary": "KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer",
-      "url": "https://www.espn.com/cricket/story/_/id/50684135/india-leave-sanju-samson-t20is-sri-lanka-retain-mohammed-siraj-odis",
-      "publishedAt": "2026-12-04T17:08:37.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565678-html",
-      "title": "Aliss Al Islam suspended for illegal bowling action",
-      "summary": "Known more as a mystery spinner, Aliss has been reported for suspect action twice before this",
-      "url": "https://www.cricinfo.com/ci/content/story/1565678.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-04T16:55:55.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50685296-switch-hit-aus-vs-eng-england-get-u",
-      "title": "Switch Hit: England get up down under",
-      "summary": "After Harry Brook's white-ball side continued their run of success by winning the T20Is in Australia, Alan Gardner is joined by Andrew Miller and Vish Ehantharajah to look back on the series",
-      "url": "https://www.espn.com/cricket/story/_/id/50685296/switch-hit-aus-vs-eng-england-get-under",
-      "publishedAt": "2026-12-04T16:54:57.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
