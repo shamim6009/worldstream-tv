@@ -1,22 +1,103 @@
 {
-  "generatedAt": "2026-12-05T08:47:20.700Z",
+  "generatedAt": "2026-12-05T17:45:17.748Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50693083-chelsea-liverpool-premier-league-xab",
+      "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
+      "summary": "In an alternate universe, Xabi Alonso would've be standing in the Liverpool dugout at Stamford Bridge. Instead, he had his best day yet as Chelsea manager.",
+      "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
+      "publishedAt": "2026-12-05T17:40:14.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50693161-alonso-labels-chelsea-win-vs-liverpool",
+      "title": "Alonso labels Chelsea's win vs. Liverpool as 'complete'",
+      "summary": "Chelsea manager Xabi Alonso has praised their dominant performance against Liverpool in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50693161/alonso-labels-chelsea-win-vs-liverpool-complete",
+      "publishedAt": "2026-12-05T17:35:33.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50692902-mauricio-pochettino-man-united",
+      "title": "Mauricio Pochettino asks Man United protestor for unity as talk posted online",
+      "summary": "Mauricio Pochettino told furious Manchester United fans he understood their protest but called for unity with the relegation-threatened side \"in the middle of the storm.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50692902/mauricio-pochettino-man-united",
+      "publishedAt": "2026-12-05T17:19:16.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50692784-from-plumbing-work-shot-ipl-safvan-",
+      "title": "Plumber, slinger with a shot at SMAT: Safvan Patel's unlikely rise",
+      "summary": "From earning INR 160 a day to standing on the brink of an IPL opportunity, Patel's story is one of grit, sacrifice and an unwavering cricketing dream",
+      "url": "https://www.espn.com/cricket/story/_/id/50692784/from-plumbing-work-shot-ipl-safvan-patel-long-road-recognition",
+      "publishedAt": "2026-12-05T16:52:22.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50692703-chelsea-xabi-alonso-liverpool-premie",
+      "title": "Alonso calls Chelsea win over Liverpool best of his tenure but demands consistency",
+      "summary": "Xabi Alonso has hailed Chelsea's 3-0 victory over Liverpool as the best of his tenure but insists they must repeat those performance levels if they are to be successful.",
+      "url": "https://www.espn.com/soccer/story/_/id/50692703/chelsea-xabi-alonso-liverpool-premier-league",
+      "publishedAt": "2026-12-05T16:47:02.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50677506-premier-league-live-updates-chelsea-",
+      "title": "Premier League live updates: Man United kick off vs. Coventry after protests",
+      "summary": "Manchester United's clash with Coventry was delayed over fan protests at the club's training ground. Follow live updates with ESPN.",
+      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+      "publishedAt": "2026-12-05T16:46:38.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1565705-html",
       "title": "Weatherald makes it four tons in six innings ahead of Test decision",
       "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
       "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T08:24:00.000Z",
+      "publishedAt": "2026-12-05T14:02:39.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565754-html",
+      "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
+      "summary": "Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare",
+      "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-05T13:39:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50690962-ipl-2027-punjab-kings-trade-suryans",
+      "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
+      "summary": "Both players were bought in the 2025 mega auction when they were uncapped at the international level",
+      "url": "https://www.espn.com/cricket/story/_/id/50690962/ipl-2027-punjab-kings-trade-suryansh-shedge-gt-gurnoor-brar",
+      "publishedAt": "2026-12-05T12:57:17.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50690543-aus-vs-nz-daryl-mitchell-back-perth",
       "title": "Daryl Mitchell back in Perth, but as a Black Cap",
       "summary": "He spent a quarter of his youth in the Western Australia capital and played alongside Mitch Marsh for WA Under-19",
       "url": "https://www.espn.com/cricket/story/_/id/50690543/aus-vs-nz-daryl-mitchell-back-perth-black-cap",
-      "publishedAt": "2026-12-05T08:07:40.000Z",
+      "publishedAt": "2026-12-05T09:07:20.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50690680-lhuan-dre-pretorius-too-busy-scorin",
+      "title": "Pretorius is too busy scoring runs in different formats and positions to overthink",
+      "summary": "Riding high on his recall to the Test side, Lhuan-dre Pretorius was asked to bat at different position in ODIs and he continued to pile on the runs",
+      "url": "https://www.espn.com/cricket/story/_/id/50690680/lhuan-dre-pretorius-too-busy-scoring-runs-different-formats-positions-overthink",
+      "publishedAt": "2026-12-05T08:56:15.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
@@ -39,110 +120,29 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50690114-why-sanju-samson-dropped-again-why-",
-      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
-      "summary": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
-      "url": "https://www.espn.com/cricket/story/_/id/50690114/why-sanju-samson-dropped-again-why-ravindra-jadeja-axar-patel-odis",
-      "publishedAt": "2026-12-05T07:03:25.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565630-html",
-      "title": "Australia's selections for New Zealand make sense, but not all have done",
-      "summary": "Corey Rocchiccioli and Jack Clayton are backed by weight of numbers, but some other recent decisions have raised eyebrows",
-      "url": "https://www.cricinfo.com/ci/content/story/1565630.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T06:48:24.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565715-html",
-      "title": "Samarawickrama replaces Athapaththu as Sri Lanka white-ball captain",
-      "summary": "Samarawickrama, 28, is among Sri Lanka's most experienced players, having played 107 T20Is and 56 ODIs",
-      "url": "https://www.cricinfo.com/ci/content/story/1565715.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T06:33:42.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565689-html",
-      "title": "Quaid-e-Azam Silver League final abandoned due to Lahore smog",
-      "summary": "Game to be staged in Islamabad after only nine overs possible across first two days",
-      "url": "https://www.cricinfo.com/ci/content/story/1565689.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T06:33:40.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50682709-transfer-rumors-news-premier-league-",
-      "title": "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-      "summary": "Several clubs in the Premier League are reportedly looking to sign USMNT and Bayer Leverkusen's Malik Tillman. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
-      "publishedAt": "2026-12-04T21:50:33.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50673839-mesut-ozil-jose-mourinho-real-madrid",
+      "title": "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
+      "summary": "Mesut Özil has heaped praised on José Mourinho's coaching skills even though the Portuguese once told him that he \"went into challenges like a softie.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "publishedAt": "2026-12-03T10:46:25.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50685491-newcastle-sunderland-tyne-wear-derby",
-      "title": "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-      "summary": "Mattias Jaissle has revealed how Newcastle fans stressed the importance of his first Tyne-Wear derby to him at the petrol station.",
-      "url": "https://www.espn.com/soccer/story/_/id/50685491/newcastle-sunderland-tyne-wear-derby",
-      "publishedAt": "2026-12-04T17:43:40.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-46407078-celebrating-olimpico-one-soccers-mos",
+      "title": "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals",
+      "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
+      "url": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
+      "publishedAt": "2026-11-29T18:50:07.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-video-clip-id-50685164-arteta-frustrated-arsenal-run-draws-ah",
-      "title": "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash",
-      "summary": "Arteta shares his frustration with Arsenal's run of four straight draws in all competitions as they prepare for the North London Derby with Tottenham in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50685164/arteta-frustrated-arsenal-run-draws-ahead-spurs-clash",
-      "publishedAt": "2026-12-04T16:23:11.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50684819-chelsea-xabi-alonso-premier-league-m",
-      "title": "Chelsea boss Xabi Alonso dismisses job under threat: 'Paper talk than real talk'",
-      "summary": "Xabi Alonso dismissed as \"paper talk\" any suggestion that his job could be under threat if Wednesday's win over Crystal Palace fails to spark an upturn in form.",
-      "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager",
-      "publishedAt": "2026-12-04T16:01:24.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50684750-bruno-fernandes-man-united-mauricio-",
-      "title": "Mauricio Pochettino warns Bruno Fernandes to watch his 'manners' with referees",
-      "summary": "Mauricio Pochettino suggested Manchester United skipper Bruno Fernandes needs to improve his \"manners\" after nearly getting himself into trouble with officials this week.",
-      "url": "https://www.espn.com/soccer/story/_/id/50684750/bruno-fernandes-man-united-mauricio-pochettino",
-      "publishedAt": "2026-12-04T15:46:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50684410-pochettino-no-magic-touch-turn-manch",
-      "title": "Pochettino says he doesn't have 'magic touch' to turn Man United around",
-      "summary": "Mauricio Pochettino has said he doesn't have a \"magic touch\" and insists it will take time to turn things around at Manchester United.",
-      "url": "https://www.espn.com/soccer/story/_/id/50684410/pochettino-no-magic-touch-turn-manchester-united-around",
-      "publishedAt": "2026-12-04T14:51:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50683882-james-maddison-tottenham-arsenal-nor",
-      "title": "James Maddison set to return for Tottenham in north London derby",
-      "summary": "James Maddison should return to boost Tottenham for Sunday's north London derby with Arsenal.",
-      "url": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby",
-      "publishedAt": "2026-12-04T12:55:54.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50683669-fabian-hurzeler-brighton-premier-lea",
-      "title": "Fabian Hürzeler calls for Premier League clarity over handball 'grey zone'",
-      "summary": "Brighton boss Fabian Hürzeler has called on the Premier League to address inconsistencies in the application of handball decisions, saying there is a lack of clarity over incidents in the \"grey zone.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
-      "publishedAt": "2026-12-04T12:15:21.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50610604-jose-mourinho-jude-bellingham-zidane",
+      "title": "José Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
+      "summary": "José Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Real Madrid legend Zinedine Zidane.",
+      "url": "https://www.espn.com/soccer/story/_/id/50610604/jose-mourinho-jude-bellingham-zidane",
+      "publishedAt": "2026-11-27T14:59:16.000Z",
       "sport": "football",
       "source": "ESPN"
     }
