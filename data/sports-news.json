@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-05T23:51:14.827Z",
+  "generatedAt": "2026-12-06T05:51:12.047Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565779-html",
+      "title": "Malajczuk spins Western Australia to victory on first-class debut",
+      "summary": "Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs",
+      "url": "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T05:47:25.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50699764-aus-vs-nz-orourke-huge-engine-ready",
+      "title": "O'Rourke's 'huge engine' is ready to make things awkward for Australia again",
+      "summary": "He is returning from an injury he picked up in June and could ask the Australia batters some difficult questions as part of the pace attack in Perth",
+      "url": "https://www.espn.com/cricket/story/_/id/50699764/aus-vs-nz-orourke-huge-engine-ready-make-things-awkward-australia-again",
+      "publishedAt": "2026-12-06T04:38:50.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50699286-alzarri-joseph-expensive-art-taking",
+      "title": "Alzarri Joseph's expensive art of taking wickets",
+      "summary": "Joseph may concede runs, but his aggressive, back-of-a-length bowling keeps bringing him success",
+      "url": "https://www.espn.com/cricket/story/_/id/50699286/alzarri-joseph-expensive-art-taking-wickets",
+      "publishedAt": "2026-12-06T03:44:45.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565777-html",
+      "title": "Gardner on WBBL final nerves: 'I felt like I could have vomited'",
+      "summary": "Gardner admitted she felt sick during Sixers' tense WBBL final win, but took pride in her calm captaincy after a record-breaking season",
+      "url": "https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T03:42:21.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50698481-bbl-2026-27-jhye-richardson-ready-g",
+      "title": "Richardson ready to go to 'another gear' in BBL",
+      "summary": "The quick bowler has played five first-class games since late September and now has his sights on a full BBL campaign for Perth Scorchers",
+      "url": "https://www.espn.com/cricket/story/_/id/50698481/bbl-2026-27-jhye-richardson-ready-go-another-gear-bbl",
+      "publishedAt": "2026-12-06T02:23:31.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50697413-wayne-rooney-manchester-united-im-ce",
+      "title": "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
+      "summary": "Wayne Rooney has been cut off from any news in the past three weeks, and it's fair to say he's missed out on A LOT of things that have happened at his beloved Manchester United.",
+      "url": "https://www.espn.com/soccer/story/_/id/50697413/wayne-rooney-manchester-united-im-celebrity",
+      "publishedAt": "2026-12-06T01:20:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50697421-manchester-city-brentford-marc-guehi",
+      "title": "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+      "summary": "Enzo Maresca absolved Manchester City defender Marc Guéhi of any blame after his part in an \"unlucky moment\" proved costly in a 1-1 draw at Brentford.",
+      "url": "https://www.espn.com/soccer/story/_/id/50697421/manchester-city-brentford-marc-guehi-premier-league",
+      "publishedAt": "2026-12-06T01:06:19.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50697379-man-united-claim-much-needed-win-fan-p",
+      "title": "Man United claim much-needed win after fan protests",
+      "summary": "After furious Manchester United fan protests delayed kick-off, three goals within the space of 30 minutes lift the Red Devils to victory over Coventry.",
+      "url": "https://www.espn.com/video/clip/_/id/50697379/man-united-claim-much-needed-win-fan-protests",
+      "publishedAt": "2026-12-06T00:43:27.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50696658-are-man-city-premier-league-title-race",
       "title": "Are Man City out of the Premier League title race after draw vs. Brentford?",
@@ -48,33 +120,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50694959-man-united-fan-protests-mauricio-poc",
-      "title": "Pochettino seeks 'bridge' with Man United fans after day of protests, 1st win",
-      "summary": "Mauricio Pochettino said he wants to \"build a bridge\" with Man United fans after protests forced a delay to their Premier League fixture against Coventry.",
-      "url": "https://www.espn.com/soccer/story/_/id/50694959/man-united-fan-protests-mauricio-pochettino-coventry",
-      "publishedAt": "2026-12-05T22:15:19.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50693899-man-united-coventry-premier-league-f",
-      "title": "Man United stormed past Coventry, but one win won't stop fan protests",
-      "summary": "Mauricio Pochettino's Manchester United reign can finally begin after his first win in charge, but it's unlikely to be the end of the fan protests that threatened to postpone the game.",
-      "url": "https://www.espn.com/soccer/story/_/id/50693899/man-united-coventry-premier-league-fan-protests-carrington",
-      "publishedAt": "2026-12-05T20:22:57.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50691496-man-united-carrington-protest-covent",
-      "title": "1 arrest, 2 police officers injured after Man United fans block team bus",
-      "summary": "One man was arrested and two police officers were injured, police said, after protesting fans blocked Manchester United's bus from leaving the team's training base.",
-      "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
-      "publishedAt": "2026-12-05T20:17:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50690114-why-sanju-samson-dropped-again-why-",
       "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
       "summary": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
@@ -98,51 +143,6 @@
       "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
       "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
       "publishedAt": "2026-12-05T14:02:39.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565754-html",
-      "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
-      "summary": "Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare",
-      "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T13:39:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50690962-ipl-2027-punjab-kings-trade-suryans",
-      "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
-      "summary": "Both players were bought in the 2025 mega auction when they were uncapped at the international level",
-      "url": "https://www.espn.com/cricket/story/_/id/50690962/ipl-2027-punjab-kings-trade-suryansh-shedge-gt-gurnoor-brar",
-      "publishedAt": "2026-12-05T12:57:17.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50690543-aus-vs-nz-daryl-mitchell-back-perth",
-      "title": "Daryl Mitchell back in Perth, but as a Black Cap",
-      "summary": "He spent a quarter of his youth in the Western Australia capital and played alongside Mitch Marsh for WA Under-19",
-      "url": "https://www.espn.com/cricket/story/_/id/50690543/aus-vs-nz-daryl-mitchell-back-perth-black-cap",
-      "publishedAt": "2026-12-05T09:07:20.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50690680-lhuan-dre-pretorius-too-busy-scorin",
-      "title": "Pretorius is too busy scoring runs in different formats and positions to overthink",
-      "summary": "Riding high on his recall to the Test side, Lhuan-dre Pretorius was asked to bat at different position in ODIs and he continued to pile on the runs",
-      "url": "https://www.espn.com/cricket/story/_/id/50690680/lhuan-dre-pretorius-too-busy-scoring-runs-different-formats-positions-overthink",
-      "publishedAt": "2026-12-05T08:56:15.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565703-html",
-      "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
-      "summary": "The WA lower order earned them a handy lean and they took four wickets before the close",
-      "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T07:47:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     }
