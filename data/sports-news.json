@@ -1,51 +1,114 @@
 {
-  "generatedAt": "2026-12-06T05:51:12.047Z",
+  "generatedAt": "2026-12-06T15:15:12.187Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565779-html",
-      "title": "Malajczuk spins Western Australia to victory on first-class debut",
-      "summary": "Kieran Elliott also completed an outstanding all-round performance with nine wickets in the match alongside vital runs",
-      "url": "https://www.cricinfo.com/ci/content/story/1565779.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-06T05:47:25.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50702197-manchester-city-were-unlucky-concede-l",
+      "title": "Maresca: Manchester City were 'unlucky' to concede late",
+      "summary": "Enzo Maresca reflects on Manchester City's 1-1 draw with Brentford after a late equaliser, following Marc Guehi's clearance error.",
+      "url": "https://www.espn.com/video/clip/_/id/50702197/manchester-city-were-unlucky-concede-late",
+      "publishedAt": "2026-12-06T14:51:34.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50702196-liam-patterson-white-pride-huge-vol",
+      "title": "Liam Patterson-White: 'I pride myself on a huge volume of overs'",
+      "summary": "Left-arm spinner is on the verge of a Test debut after knuckling down at Nottinghamshire",
+      "url": "https://www.espn.com/cricket/story/_/id/50702196/liam-patterson-white-pride-huge-volume-overs",
+      "publishedAt": "2026-12-06T14:50:48.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50701634-bcb-cancels-bangladesh-players-nocs",
+      "title": "BCB cancels nine Bangladesh players' NOCs for Super 90 League",
+      "summary": "\"There is no use for our cricketers playing these tournaments. We have said that we will show zero-tolerance with such matters,\" a BCB director said",
+      "url": "https://www.espn.com/cricket/story/_/id/50701634/bcb-cancels-bangladesh-players-nocs-kenya-super-90-league",
+      "publishedAt": "2026-12-06T14:43:17.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50700920-transfer-rumors-news-phil-foden-man-",
+      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
+      "summary": "Phil Foden is facing an increasingly uncertain future at Man City, and AC Milan are still interested in Man United's Bruno Fernandes. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes",
+      "publishedAt": "2026-12-06T14:32:46.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50701853-premier-league-man-city-guilty-verdi",
+      "title": "Premier League releases 958-page document detailing Man City guilty verdict",
+      "summary": "The Premier League has published a 958-page document that details how Manchester City were found guilty of the vast majority of charges related to breaches of the league's financial rules.",
+      "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
+      "publishedAt": "2026-12-06T14:26:21.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50701641-man-united-glazers-avram-glazer-prot",
+      "title": "Man United co-chair Avram Glazer 'doesn't blame' fans for frustration",
+      "summary": "Manchester United co-chairman Avram Glazer has said he was disappointed by fan protests which delayed Saturday's match against Coventry and left two police officers injured.",
+      "url": "https://www.espn.com/soccer/story/_/id/50701641/man-united-glazers-avram-glazer-protests-ratcliffe",
+      "publishedAt": "2026-12-06T13:50:34.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565882-html",
+      "title": "Deflated Bangladesh desperate to get on the board",
+      "summary": "South Africa have dominated the ODI series, and will be confident of securing a 3-0 sweep",
+      "url": "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T13:22:16.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50699764-aus-vs-nz-orourke-huge-engine-ready",
-      "title": "O'Rourke's 'huge engine' is ready to make things awkward for Australia again",
-      "summary": "He is returning from an injury he picked up in June and could ask the Australia batters some difficult questions as part of the pace attack in Perth",
-      "url": "https://www.espn.com/cricket/story/_/id/50699764/aus-vs-nz-orourke-huge-engine-ready-make-things-awkward-australia-again",
-      "publishedAt": "2026-12-06T04:38:50.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565881-html",
+      "title": "Devine, Burns retire from the WBBL",
+      "summary": "Devine captained Scorchers to their only title in 2021 while Burns was part of two winning campaigns with Sixers",
+      "url": "https://www.cricinfo.com/ci/content/story/1565881.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T12:12:40.000Z",
       "sport": "cricket",
-      "source": "ESPN"
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50699286-alzarri-joseph-expensive-art-taking",
       "title": "Alzarri Joseph's expensive art of taking wickets",
       "summary": "Joseph may concede runs, but his aggressive, back-of-a-length bowling keeps bringing him success",
       "url": "https://www.espn.com/cricket/story/_/id/50699286/alzarri-joseph-expensive-art-taking-wickets",
-      "publishedAt": "2026-12-06T03:44:45.000Z",
+      "publishedAt": "2026-12-06T12:01:55.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565777-html",
-      "title": "Gardner on WBBL final nerves: 'I felt like I could have vomited'",
-      "summary": "Gardner admitted she felt sick during Sixers' tense WBBL final win, but took pride in her calm captaincy after a record-breaking season",
-      "url": "https://www.cricinfo.com/ci/content/story/1565777.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-06T03:42:21.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50701011-tongue-ruled-south-africa-series-lo",
+      "title": "Tongue ruled out of South Africa series with long-term toe injury",
+      "summary": "Jack Leach called into Lions squad in potential change of heart from selectors ahead of three-Test series",
+      "url": "https://www.espn.com/cricket/story/_/id/50701011/tongue-ruled-south-africa-series-long-term-toe-injury",
+      "publishedAt": "2026-12-06T10:30:49.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565875-html",
+      "title": "Perth pitch set for a different look as curator braces for extreme heat",
+      "summary": "There has never been a drawn Test at Perth Stadium, but this one looks batting friendly",
+      "url": "https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T09:38:21.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50698481-bbl-2026-27-jhye-richardson-ready-g",
-      "title": "Richardson ready to go to 'another gear' in BBL",
-      "summary": "The quick bowler has played five first-class games since late September and now has his sights on a full BBL campaign for Perth Scorchers",
-      "url": "https://www.espn.com/cricket/story/_/id/50698481/bbl-2026-27-jhye-richardson-ready-go-another-gear-bbl",
-      "publishedAt": "2026-12-06T02:23:31.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565790-html",
+      "title": "Du Plessis: Jansen has put value on international cricket and ODI World Cup",
+      "summary": "Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose",
+      "url": "https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-06T09:08:15.000Z",
       "sport": "cricket",
-      "source": "ESPN"
+      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50697413-wayne-rooney-manchester-united-im-ce",
@@ -82,69 +145,6 @@
       "publishedAt": "2026-12-05T23:17:05.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50696491-antonin-kinsky-tottenham-arsenal",
-      "title": "Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions'",
-      "summary": "Tottenham goalkeeper Antonín Kinsky has insisted Arsenal's status as Premier League champions and last season's one-sided encounters will count for nothing on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
-      "publishedAt": "2026-12-05T23:15:17.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50684948-raphinha-barcelona-100-goals-laliga-",
-      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
-      "summary": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goals.",
-      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-      "publishedAt": "2026-12-05T23:15:06.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50696623-will-man-united-face-punishment-premie",
-      "title": "Will Man United face punishment from the Premier League after fan protest?",
-      "summary": "ESPN's Rob Dawson, Craig Burley and Steve Nicol join Dan Thomas to react to Manchester United beating Coventry City 3-1 in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50696623/will-man-united-face-punishment-premier-league-fan-protest",
-      "publishedAt": "2026-12-05T23:11:59.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50696088-want-bridge-man-united-fans",
-      "title": "Pochettino: I want to be the bridge between Man United and the fans",
-      "summary": "Mauricio Pochettino reacts to Manchester United beating Coventry City 3-1 in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50696088/want-bridge-man-united-fans",
-      "publishedAt": "2026-12-05T22:23:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50690114-why-sanju-samson-dropped-again-why-",
-      "title": "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?",
-      "summary": "The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out",
-      "url": "https://www.espn.com/cricket/story/_/id/50690114/why-sanju-samson-dropped-again-why-ravindra-jadeja-axar-patel-odis",
-      "publishedAt": "2026-12-05T17:57:13.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50692784-from-plumbing-work-shot-ipl-safvan-",
-      "title": "Plumber, slinger with a shot at SMAT: Safvan Patel's unreal journey takes flight",
-      "summary": "From earning INR 160 a day to standing on the brink of an IPL opportunity, Patel's story is one of grit, sacrifice and an unwavering cricketing dream",
-      "url": "https://www.espn.com/cricket/story/_/id/50692784/from-plumbing-work-shot-ipl-safvan-patel-unreal-journey-takes-flight",
-      "publishedAt": "2026-12-05T17:50:56.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565705-html",
-      "title": "Weatherald makes it four tons in six innings ahead of Test decision",
-      "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
-      "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-05T14:02:39.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
