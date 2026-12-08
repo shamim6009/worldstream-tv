@@ -1,13 +1,121 @@
 {
-  "generatedAt": "2026-12-07T14:41:47.949Z",
+  "generatedAt": "2026-12-08T03:59:42.711Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50713419-independent-football-regulator-man-c",
-      "title": "Man City officials assessed for 'suitability' by Independent Football Regulator",
-      "summary": "Man City officials are being investigated by the IFR and could be expelled from the game if the club fails to win its appeal to overturn the guilty verdict.",
-      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
-      "publishedAt": "2026-12-07T14:33:43.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566008-html",
+      "title": "Jacob Oram appointed New Zealand women's head coach",
+      "summary": "Oram's contract will run from January 11, 2027 to October 2029, as he will work with captain Melie Kerr",
+      "url": "https://www.cricinfo.com/ci/content/story/1566008.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-08T03:53:16.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566013-html",
+      "title": "Jansen's IPL retirement puts spotlight on current league model",
+      "summary": "Paid handsomely in SA20, Jansen is now less reliant on IPL, whose contract system doesn't allow bargaining on a year-on-year basis",
+      "url": "https://www.cricinfo.com/ci/content/story/1566013.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-08T03:45:42.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565993-html",
+      "title": "Heather Knight retires from professional cricket",
+      "summary": "Former England Women's captain confirms ends of playing career after final WBBL stint",
+      "url": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-08T01:48:54.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50117156-manchester-city-guilty-verdict-premi",
+      "title": "Manchester City charges: Features, explainers, what's next after guilty verdict",
+      "summary": "ESPN has you covered with everything you need to know about the latest in the Manchester City scandal.",
+      "url": "https://www.espn.com/soccer/story/_/id/50117156/manchester-city-guilty-verdict-premier-league-financial-charges-features-explainers",
+      "publishedAt": "2026-12-07T23:36:13.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50717369-arteta-made-arsenal-too-robotic",
+      "title": "Burley: Arteta has made Arsenal too robotic",
+      "summary": "Craig Burley believes Arsenal have become too robotic under Mikel Arteta, whose approach is restricting some of the team's key players.",
+      "url": "https://www.espn.com/video/clip/_/id/50717369/arteta-made-arsenal-too-robotic",
+      "publishedAt": "2026-12-07T23:24:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50717363-how-pochettino-manage-man-united-fans-",
+      "title": "How must Pochettino manage Man United's fans and players during this difficult period?",
+      "summary": "Rob Dawson discusses the challenges facing Mauricio Pochettino as tensions grow between Manchester United and their supporters, with the club still sitting in the relegation zone.",
+      "url": "https://www.espn.com/video/clip/_/id/50717363/how-pochettino-manage-man-united-fans-players-difficult-period",
+      "publishedAt": "2026-12-07T23:22:19.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50717355-end-looking-silly-man-city-case",
+      "title": "Onuoha: Someone will end up looking silly over Man City case",
+      "summary": "Nedum Onuoha reacts to the ongoing discussions surrounding Manchester City's case against the Premier League and believes someone will ultimately be left looking foolish.",
+      "url": "https://www.espn.com/video/clip/_/id/50717355/end-looking-silly-man-city-case",
+      "publishedAt": "2026-12-07T23:22:11.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50712374-transfer-rumors-news-igor-thiago-ray",
+      "title": "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
+      "summary": "Both Liverpool and Bayern Munich are reportedly competing to sign Cruzeiro midfielder Eduardo Pape, Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
+      "publishedAt": "2026-12-07T22:47:14.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565979-html",
+      "title": "Qeshile, van Vuuren, Stubbs star as South Africa hold nerve",
+      "summary": "Naim century in vain for Bangladesh as injury-hit hosts prevail",
+      "url": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-07T19:59:39.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50715425-psg-aston-villa-ibrahim-mbaye-luis-e",
+      "title": "Luis Enrique ahead of Aston Villa Champions League clash: 'Pity' to lose Ibrahim Mbaye",
+      "summary": "Paris Saint-Germain head coach Luis Enrique admitted he was sorry to let Ibrahim Mbaye leave this summer as he prepares to come up against Aston Villa's young star in the Champions League on Tuesday night.",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "publishedAt": "2026-12-07T18:23:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565983-html",
+      "title": "Courtney Walsh appointed Zimbabwe men's head coach",
+      "summary": "Dave Houghton has meanwhile been named the Zimbabwe women's head coach, succeeding Mark Coles in the role",
+      "url": "https://www.cricinfo.com/ci/content/story/1565983.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-07T17:13:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50710426-arsenal-tottenham-man-united-protest",
+      "title": "Tottenham rising, Arsenal waning? PLUS: Man United win wasn't due to fan protest",
+      "summary": "Arsenal are still overwhelming title faves again this season, but Tottenham showed that they are very much on the way back up. Plus: an 11-goal LaLiga thriller and a Man United fan protest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges",
+      "publishedAt": "2026-12-07T15:47:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50714433-mauricio-pochettino-man-united-match",
+      "title": "Mauricio Pochettino: Man United pre-match plans unchanged after fan protest",
+      "summary": "Mauricio Pochettino has said Manchester United will stick to their pre-match plans before facing RB Leipzig despite having their preparations disrupted before playing Coventry.",
+      "url": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
+      "publishedAt": "2026-12-07T15:36:58.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -30,33 +138,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50712374-transfer-rumors-news-igor-thiago-ray",
-      "title": "Transfer rumors, news: Igor Thiago, Rayan on Manchester United short list",
-      "summary": "Manchester United have a seven-man short list for the January transfer window. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50712374/transfer-rumors-news-igor-thiago-rayan-manchester-united",
-      "publishedAt": "2026-12-07T13:31:39.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50712567-manchester-united-city-protest-glaze",
-      "title": "Welcome to Manchester: The Premier League's capital of chaos",
-      "summary": "\"Madchester United\" and \"Shamchester City\" are living through a period that has tarnished their reputations. They are two completely different stories, but both are rooted in money and the actions of their senior officials and owners.",
-      "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league",
-      "publishedAt": "2026-12-07T13:22:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50713322-leny-yoro-man-united-injury",
-      "title": "Man United blame Leny Yoro injury on Premier League decision for short warm-up",
-      "summary": "Manchester United are unhappy that a request for a longer warm up ahead of the delayed kick-off against Coventry was rejected by the Premier League and believe the decision contributed to the injury suffered by Leny Yoro.",
-      "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
-      "publishedAt": "2026-12-07T13:06:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50712084-change-cards-sri-lanka-cricket-cric",
       "title": "Change on the cards at Sri Lanka Cricket after national Cricket Bill is passed",
       "summary": "The new law is set to streamline SLC's election process, which for long has allowed defunct clubs and archaic, non-performing district organisations to vote for office-bearers",
@@ -64,87 +145,6 @@
       "publishedAt": "2026-12-07T12:59:54.000Z",
       "sport": "cricket",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50684948-raphinha-barcelona-100-goals-laliga-",
-      "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
-      "summary": "Raphinha's legacy at Barcelona continues to grow as he reached 100 goals for the LaLiga champions. Here is a selection of his five best goals.",
-      "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-      "publishedAt": "2026-12-07T11:47:24.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50712806-gary-neville-man-united-fan-protest-",
-      "title": "Gary Neville: Man United fan protest 'will be remembered for 50 or 100 years'",
-      "summary": "Gary Neville has said that Manchester United fans delaying their team's kick-off on Saturday \"will go down in folklore and legend.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training",
-      "publishedAt": "2026-12-07T11:34:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50713178-man-united-leipzig-antonio-nusa",
-      "title": "Man United still have 'quality' - Leipzig's Arsenal-linked Antonio Nusa",
-      "summary": "Antonio Nusa is not getting caught up in the chaos surrounding Manchester United or reports linking him to Arsenal as the RB Leipzig talent looks to light up Old Trafford in the Champions League.",
-      "url": "https://www.espn.com/soccer/story/_/id/50713178/man-united-leipzig-antonio-nusa",
-      "publishedAt": "2026-12-07T11:31:29.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565946-html",
-      "title": "Bangladesh opt to bat and hand Ripon Mondol debut",
-      "summary": "The visitors made four changes, also bringing in Mohammad Naim, Jaker Ali and Taskin Ahmed",
-      "url": "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-07T11:31:25.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50712363-arsenal-declan-rice-premier-league-s",
-      "title": "Arsenal's Declan Rice: This Premier League season 'hardest it's been'",
-      "summary": "Arsenal talisman Declan Rice has said the standard in the Premier League this season is making it the \"hardest it's been\" after Arsenal drew their fourth top-flight game in a row.",
-      "url": "https://www.espn.com/soccer/story/_/id/50712363/arsenal-declan-rice-premier-league-season-hardest",
-      "publishedAt": "2026-12-07T10:47:01.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565940-html",
-      "title": "Ben Mayes 175 from 158 seals series for England Lions",
-      "summary": "Target of 320 chased from final ball as visitors secure 2-1 win over South Africa A",
-      "url": "https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-07T10:46:53.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50712566-lauren-filer-batters-want-face-spee",
-      "title": "Lauren Filer: 'Batters don't want to face speed, because they get hit'",
-      "summary": "Fast bowler targets 2027 Ashes after undergoing tweaks to her bowling technique",
-      "url": "https://www.espn.com/cricket/story/_/id/50712566/lauren-filer-batters-want-face-speed-get-hit",
-      "publishedAt": "2026-12-07T10:09:11.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50712564-aus-vs-nz-1st-wtc-test-new-zealand-",
-      "title": "New Zealand quicks 'chuffed' with Perth Stadium conditions but the joy might not last",
-      "summary": "The pitch for the first Test in Perth is expected to be flat, but with seven quicks in their line-up, New Zealand will hope to exploit whatever the conditions offer",
-      "url": "https://www.espn.com/cricket/story/_/id/50712564/aus-vs-nz-1st-wtc-test-new-zealand-quicks-chuffed-perth-stadium-conditions-joy-not-last",
-      "publishedAt": "2026-12-07T10:08:00.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565649-html",
-      "title": "Trott to take over as Bangladesh coach after South Africa tour",
-      "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-      "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-07T10:05:43.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
