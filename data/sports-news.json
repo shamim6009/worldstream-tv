@@ -1,23 +1,131 @@
 {
-  "generatedAt": "2026-12-09T01:25:14.436Z",
+  "generatedAt": "2026-12-09T13:17:27.549Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50726016-bayern-munich-humiliated-home-champi",
-      "title": "Bayern humiliated 5-3 by Slavia Prague as historic UCL marks crumble",
-      "summary": "Bayern Munich's Champions League home unbeaten record ended Tuesday after Slavia Prague stunned the European powerhouse 5-3 at the Allianz Arena.",
-      "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
-      "publishedAt": "2026-12-09T01:09:14.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566242-html",
+      "title": "Jet-lagged Jake Fraser-McGurk eyes BBL hit-out in Chennai opener",
+      "summary": "'The last 24 months have been [full of] ups and downs, for sure,' said the big-hitting Australia opener who is eyeing a return to runs in the BBL, which starts on December 12",
+      "url": "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-09T13:10:42.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50683796-ranking-european-team-squad-depth-tr",
+      "title": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?",
+      "summary": "Which positions are some of Europe's top clubs strongest and weakest in? We put that question to the test and explore why Arsenal struggle up front and Barcelona need more defensive quality.",
+      "url": "https://www.espn.com/soccer/story/_/id/50683796/ranking-european-team-squad-depth-transfers",
+      "publishedAt": "2026-12-09T12:59:53.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50726776-bbl-2026-27-aneurin-donald-hopes-re",
-      "title": "Donald hopes to replicate Allen and Marsh to launch Perth Scorchers",
-      "summary": "The England opener's next few months are suddenly very full with a slew of T20 franchise deals",
-      "url": "https://www.espn.com/cricket/story/_/id/50726776/bbl-2026-27-aneurin-donald-hopes-replicate-allen-marsh-launch-perth-scorchers",
-      "publishedAt": "2026-12-09T00:48:05.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566244-html",
+      "title": "Stokes: Entering IPL auction was last-minute call",
+      "summary": "\"I left it as late as possible to make sure that I wanted to do it, and then it got down to the last couple of hours, and I was like, 'Yeah, I'm in'\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1566244.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-09T12:44:53.000Z",
       "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50730944-aus-vs-nz-personifies-rachin-ravind",
+      "title": "'It personifies what we're about' - Ravindra hails 'the Kiwi way'",
+      "summary": "Ravindra was \"super pleased\" with New Zealand's fightback on the opening day on a surface that looked \"decent to bat on\"",
+      "url": "https://www.espn.com/cricket/story/_/id/50730944/aus-vs-nz-personifies-rachin-ravindra-hails-kiwi-way",
+      "publishedAt": "2026-12-09T12:33:32.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50730734-south-africa-connor-esterhuizen-joi",
+      "title": "Derbyshire bring in Connor Esterhuizen for 2027 season",
+      "summary": "South Africa wicketkeeper-batter will be available across formats",
+      "url": "https://www.espn.com/cricket/story/_/id/50730734/south-africa-connor-esterhuizen-joins-derbyshire-2027-season",
+      "publishedAt": "2026-12-09T12:26:30.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50731019-every-game-step-closer-pochettino-manc",
+      "title": "Klinsmann: Every game is a step closer for Pochettino at Manchester United",
+      "summary": "Jürgen Klinsmann explains why Mauricio Pochettino must convince those around him that progress is being made at Manchester United, game by game.",
+      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
+      "publishedAt": "2026-12-09T12:24:55.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50730289-leah-poulton-england-women-gap-aust",
+      "title": "Leah Poulton: 'The gap to Australia is closable'",
+      "summary": "England Women's new managing director is optimistic about the upcoming home Ashes",
+      "url": "https://www.espn.com/cricket/story/_/id/50730289/leah-poulton-england-women-gap-australia-closable",
+      "publishedAt": "2026-12-09T12:03:19.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50730508-aus-vs-nz-1st-test-2026-27-pat-cumm",
+      "title": "Cummins booed to the crease, but runs bring cheers",
+      "summary": "There was a mixed reaction for the Australia captain in Perth, but after some jeers the crowd appeared pleased by his boundaries",
+      "url": "https://www.espn.com/cricket/story/_/id/50730508/aus-vs-nz-1st-test-2026-27-pat-cummins-booed-crease-perth-runs-bring-cheers",
+      "publishedAt": "2026-12-09T11:39:43.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50730221-ipl-2027-auction-how-ten-teams-look",
+      "title": "IPL 2027 auction: how the ten teams look, and what they need",
+      "summary": "Champions RCB look quite settled, while the likes of KKR, MI and CSK have a lot to do",
+      "url": "https://www.espn.com/cricket/story/_/id/50730221/ipl-2027-auction-how-ten-teams-look-need",
+      "publishedAt": "2026-12-09T10:45:38.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566163-html",
+      "title": "Clayton's debut hundred gives Australia the edge in Perth heat",
+      "summary": "New Zealand, who lost Matt Henry to injury, toiled hard with Rachin Ravindra becoming an unlikely bowling star with two vital wickets",
+      "url": "https://www.cricinfo.com/ci/content/story/1566163.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-09T10:10:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50730224-mourinho-addresses-man-city-title-cont",
+      "title": "Mourinho addresses Man City title controversy with playful comment",
+      "summary": "Jose Mourinho joked that Bernardo Silva could hand him his Premier League medal if Manchester United were awarded the title due to Manchester City's charges.",
+      "url": "https://www.espn.com/video/clip/_/id/50730224/mourinho-addresses-man-city-title-controversy-playful-comment",
+      "publishedAt": "2026-12-09T09:30:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50729877-transfer-rumors-news-man-united-live",
+      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+      "summary": "Liverpool and Manchester United have been alerted to a potential move for Tottenham Hotspur defender Destiny Udogie. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
+      "publishedAt": "2026-12-09T08:36:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50728747-melbourne-city-distracted-manchester",
+      "title": "Melbourne City refuse to be distracted by Manchester City saga: 'Business as usual'",
+      "summary": "Melbourne City coach Aurelio Vidmar has said the Premier League's findings against sister-club Manchester City won't affect his side, calling it \"business as usual\" for the A-League Men outfit.",
+      "url": "https://www.espn.com/soccer/story/_/id/50728747/melbourne-city-distracted-manchester-city-simon-pearce",
+      "publishedAt": "2026-12-09T05:06:42.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50720518-transfer-rumors-news-vinicius-junior",
+      "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
+      "summary": "Two Premier League giants are looking to boost their midfield by signing Como's Martin Baturina. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "publishedAt": "2026-12-09T02:11:32.000Z",
+      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -36,114 +144,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50724810/rodri-man-city-barcelona-champions-league",
       "publishedAt": "2026-12-08T23:51:02.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-43810752-who-most-champions-league-goals-assi",
-      "title": "Who has the most Champions League goals, assists all time?",
-      "summary": "Cristiano Ronaldo leads the Champions League in all-time goals and assists. Check out which other soccer stars are behind him.",
-      "url": "https://www.espn.com/soccer/story/_/id/43810752/who-most-champions-league-goals-assists-all",
-      "publishedAt": "2026-12-08T23:50:54.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50726044-enzo-fernandez-man-city-chelsea-cele",
-      "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
-      "summary": "Manchester City midfielder Enzo Fernández has said he will not celebrate if he scores against former team Chelsea on Saturday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate",
-      "publishedAt": "2026-12-08T23:48:36.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50726139-unai-emery-aston-villa-psg-uefa-cham",
-      "title": "Unai Emery 'confused' by Aston Villa's form after matching European champs PSG",
-      "summary": "Aston Villa boss Unai Emery says he is \"confused\" by his side's inconsistency after they were denied a famous Champions League win over Paris Saint-Germain.",
-      "url": "https://www.espn.com/soccer/story/_/id/50726139/unai-emery-aston-villa-psg-uefa-champions-league",
-      "publishedAt": "2026-12-08T23:42:17.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50726043-rodri-barcelona-manchester-city-cham",
-      "title": "Rodri calls Barça win over former team Man City 'special' and 'emotional'",
-      "summary": "",
-      "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
-      "publishedAt": "2026-12-08T23:41:50.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50726144-man-united-draw-vs-rb-leipzig-very-pos",
-      "title": "Pochettino: Man United draw vs. RB Leipzig 'very positive given the circumstances'",
-      "summary": "Manchester United head coach Mauricio Pochettino thinks his team gave a 'good performance' after drawing 1-1 at home vs. RB Leipzig in the UEFA Champions League.",
-      "url": "https://www.espn.com/video/clip/_/id/50726144/man-united-draw-vs-rb-leipzig-very-positive-given-circumstances",
-      "publishedAt": "2026-12-08T23:32:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50724786-tephen-fleming-leads-england-pursui",
-      "title": "Fleming leads England's pursuit of fresh start in South African bush",
-      "summary": "Head coach looking to establish new blueprint for Test team after Bazball's walk on the wild side",
-      "url": "https://www.espn.com/cricket/story/_/id/50724786/tephen-fleming-leads-england-pursuit-fresh-start-south-african-bush",
-      "publishedAt": "2026-12-08T21:23:49.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50719946-perth-scorchers-melbourne-stars-sta",
-      "title": "Perth Scorchers start sales process, to meet an IPL club in Chennai",
-      "summary": "Melbourne Stars have also confirmed they will explore private investment, meaning four clubs are now involved in the process",
-      "url": "https://www.espn.com/cricket/story/_/id/50719946/perth-scorchers-melbourne-stars-start-sales-process-scorchers-meet-ipl-club-chennai",
-      "publishedAt": "2026-12-08T18:39:36.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50723060-ben-stokes-signs-flexible-contract-",
-      "title": "Ben Stokes signs 'flexible' contract with Durham for 2027 season",
-      "summary": "One-year deal allows Stokes to \"tailor his availability\" around expected franchise commitments",
-      "url": "https://www.espn.com/cricket/story/_/id/50723060/ben-stokes-signs-flexible-contract-durham-2027-season",
-      "publishedAt": "2026-12-08T18:25:44.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50723229-brydon-carse-henry-crocombe-england",
-      "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
-      "summary": "Stephen Fleming urges Test candidates to \"put their hand up\" at start of South Africa tour",
-      "url": "https://www.espn.com/cricket/story/_/id/50723229/brydon-carse-henry-crocombe-england-lions-pace-pack-pushing-test-spots",
-      "publishedAt": "2026-12-08T18:25:04.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1565576-html",
-      "title": "Stokes warns sandpaper saga is entering 'dangerous territory'",
-      "summary": "Ben Stokes says the renewed scrutiny of the 2018 scandal risks taking a toll on people who were not responsible and calls for the issue to be resolved",
-      "url": "https://www.cricinfo.com/ci/content/story/1565576.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-08T16:40:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566089-html",
-      "title": "Wolvaardt: 'I feel like I would be well-suited to Test cricket'",
-      "summary": "Laura Wolvaardt believes Test cricket brings out her natural batting instincts as she prepares to lead an inexperienced side against India",
-      "url": "https://www.cricinfo.com/ci/content/story/1566089.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-08T15:58:04.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50722484-i-only-control-control-yashasvi-jai",
-      "title": "'I can only control what I can control' - Jaiswal stresses 'patience' amid white-ball uncertainty",
-      "summary": "\"I need to keep in my mind whenever I go out that I will enjoy and fight, and find my way to come out.\"",
-      "url": "https://www.espn.com/cricket/story/_/id/50722484/i-only-control-control-yashasvi-jaiswal-stresses-patience-amid-white-ball-uncertainty",
-      "publishedAt": "2026-12-08T15:56:35.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     }
   ]
