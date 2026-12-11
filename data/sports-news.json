@@ -1,7 +1,97 @@
 {
-  "generatedAt": "2026-12-10T20:01:15.922Z",
+  "generatedAt": "2026-12-11T10:31:44.011Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566519-html",
+      "title": "Phillips, Blundell push New Zealand ahead after Nicholls hundred",
+      "summary": "Pat Cummins claimed one of the great catches but ended the day wicketless after overstepping when he removed Phillips",
+      "url": "https://www.cricinfo.com/ci/content/story/1566519.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-11T10:08:11.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50750245-transfer-rumors-news-man-united-chel",
+      "title": "Transfer rumors, news: Could Man United stop Rüdiger returning to Chelsea?",
+      "summary": "Manchester United and Chelsea could be set to battle it out to sign Real Madrid defender Antonio Rüdiger. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
+      "publishedAt": "2026-12-11T09:27:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50740239-ranking-first-season-premier-league-",
+      "title": "Ranking first-season Premier League managers: Chelsea's Alonso, Liverpool's Iraola",
+      "summary": "Of the eight current Premier League bosses who began their jobs in the summer, who is making their team better? And who is actively making them worse?",
+      "url": "https://www.espn.com/soccer/story/_/id/50740239/ranking-first-season-premier-league-managers",
+      "publishedAt": "2026-12-11T08:34:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50713708-scoutcenter-arsenal-left-winger-tran",
+      "title": "ESPN ScoutCenter: Who's the left winger Arsenal need instead of Vinícius Júnior?",
+      "summary": "Arsenal are looking to sign a left winger in January, but given that Real Madrid's Vinícius Júnior is unlikely to arrive, who should the club target instead?",
+      "url": "https://www.espn.com/soccer/story/_/id/50713708/scoutcenter-arsenal-left-winger-transfer-options-vini-jr",
+      "publishedAt": "2026-12-11T08:33:13.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566515-html",
+      "title": "Pakistan level series after Shamas' 53 and three-wicket final over",
+      "summary": "Shemaine Campbelle kept West Indies in the contest with a 40-ball 69, but panic set in the ranks with the target not far away and Pakistan ran out three-run victors",
+      "url": "https://www.cricinfo.com/ci/content/story/1566515.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-11T05:04:36.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566521-html",
+      "title": "Paine: Sandpaper saga has 'harmed the game' in Australia",
+      "summary": "Former Australia captain says he will participate in the independent forum into ball tampering but did not want to comment on recent public allegations",
+      "url": "https://www.cricinfo.com/ci/content/story/1566521.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-11T04:50:51.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50748233-bbl-meet-melbourne-renegades-matt-h",
+      "title": "Meet Matt Hennig, the insurance adviser gunning for 150kph on BBL debut",
+      "summary": "Having already made headlines with twin three-wicket overs in a One-Day Cup game, this late bloomer hopes to set the speedgun on fire in Chennai",
+      "url": "https://www.espn.com/cricket/story/_/id/50748233/bbl-meet-melbourne-renegades-matt-hennig-insurance-adviser-gunning-150kph-debut",
+      "publishedAt": "2026-12-11T03:39:26.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50747829-simon-harmer-wants-south-africa-ren",
+      "title": "Simon Harmer wants to be South Africa's Renaissance man",
+      "summary": "The spinner came back from the wilderness to find unprecedented success late in his career, and he's determined to prove there's a lot more gas in the tank",
+      "url": "https://www.espn.com/cricket/story/_/id/50747829/simon-harmer-wants-south-africa-renaissance-man",
+      "publishedAt": "2026-12-11T02:50:31.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50745535-thomas-frank-crystal-palace-jean-phi",
+      "title": "Crystal Palace boss Frank insists club will not sell Mateta in January",
+      "summary": "Crystal Palace boss Thomas Frank insisted Jean-Philippe Mateta will not be sold in January providing the assist for Eddie Nketiah's equaliser in their 2-2 Europa League draw at Jagiellonia Bialystok.",
+      "url": "https://www.espn.com/soccer/story/_/id/50745535/thomas-frank-crystal-palace-jean-philippe-mateta-january-transfers",
+      "publishedAt": "2026-12-10T22:30:13.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566502-html",
+      "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+      "summary": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley",
+      "url": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-10T20:04:38.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1566487-html",
       "title": "Gay finger injury mars England progress in Durban warm-up",
@@ -53,96 +143,6 @@
       "summary": "Real Madrid coach José Mourinho described Kylian Mbappé's stunning second goal in his side's 4-2 Champions League win over Arsenal as \"crazy.\"",
       "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
       "publishedAt": "2026-12-10T18:20:47.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50741454-bbl-2026-27-jonny-bairstow-ashes-an",
-      "title": "Ashes antagonist to Renegade: Bairstow ready for maiden BBL stint",
-      "summary": "Bairstow has been a central figure in Ashes flashpoints over the years",
-      "url": "https://www.espn.com/cricket/story/_/id/50741454/bbl-2026-27-jonny-bairstow-ashes-antagonist-renegade-ready-maiden-bbl-stint",
-      "publishedAt": "2026-12-10T17:52:56.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50742402-sa-vs-ban-south-africa-opt-field-ha",
-      "title": "South Africa opt to field, hand van Vuuren his debut",
-      "summary": "Bangladesh have rested Taskin Ahmed, Najmul Hossain Shanto and Mahedi Hasan",
-      "url": "https://www.espn.com/cricket/story/_/id/50742402/sa-vs-ban-south-africa-opt-field-hand-tiaan-van-vuuren-debut",
-      "publishedAt": "2026-12-10T17:32:35.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50742787-sa-vs-ind-women-test-all-little-way",
-      "title": "All the little ways in which South Africa lost control of the Gqeberha Test to India",
-      "summary": "They created chances, but couldn't capitalise on them and have now fallen well behind",
-      "url": "https://www.espn.com/cricket/story/_/id/50742787/sa-vs-ind-women-test-all-little-ways-which-south-africa-lost-control-gqeberha-test-india",
-      "publishedAt": "2026-12-10T17:04:23.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50742452-newcastle-sunderland-premier-league-",
-      "title": "Newcastle boss Matthias Jaissle admits side will find it hard to shrug off Sunderland defeat",
-      "summary": "Newcastle boss Matthias Jaissle admits his side will find it hard to shrug off the memory of last week's painful derby day defeat to Sunderland.",
-      "url": "https://www.espn.com/soccer/story/_/id/50742452/newcastle-sunderland-premier-league-matthias-jaissle",
-      "publishedAt": "2026-12-10T16:24:48.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566483-html",
-      "title": "Harmanpreet hundred carries India into the lead",
-      "summary": "Mandhana made 95 on Test captaincy debut and Ghosh hit 88 off 110 as South Africa faded away in Gqeberha",
-      "url": "https://www.cricinfo.com/ci/content/story/1566483.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-10T16:14:48.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50739315-transfer-rumors-news-arsenal-nusa-vi",
-      "title": "Transfer rumors, news: Arsenal turn to Antonio Nusa as Vinicius Jr pursuit ends",
-      "summary": "Arsenal are ahead of Manchester United in the race to land RB Leipzig winger Antonio Nusa. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50739315/transfer-rumors-news-arsenal-nusa-vinicius-jr-leipzig-madrid",
-      "publishedAt": "2026-12-10T15:02:30.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50740699-antonio-nusa-rb-leipzig-arsenal",
-      "title": "RB Leipzig demand nine-figure offer to discuss Antonio Nusa exit - sources",
-      "summary": "RB Leipzig are adamant Antonio Nusa will be going nowhere in January, and sources have told ESPN it would take an offer in the region of nine figures to even tempt them to come to the table.",
-      "url": "https://www.espn.com/soccer/story/_/id/50740699/antonio-nusa-rb-leipzig-arsenal",
-      "publishedAt": "2026-12-10T15:01:33.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50741709-uncapped-players-watch-the-ipl-2027",
-      "title": "Uncapped players to watch out for at the IPL 2027 auction",
-      "summary": "An explosive middle-order batter from Punjab, an unconventional legspinner from Andhra, and the youngest player at the auction - a 17-year-old from Chhattisgarh - are just some of the talented India players who are going to go under the ham",
-      "url": "https://www.espn.com/cricket/story/_/id/50741709/uncapped-players-watch-the-ipl-2027-auction",
-      "publishedAt": "2026-12-10T14:20:29.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566309-html",
-      "title": "Nicholls and Conway lead New Zealand's fight, Rocchiccioli claims first Test wicket",
-      "summary": "The visitors responded strongly to Australia's 379 after Mitchell Starc had struck in the first over of their innings",
-      "url": "https://www.cricinfo.com/ci/content/story/1566309.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-10T13:38:41.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50740875-david-beckham-psg-luis-enrique-champ",
-      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
-      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
-      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
-      "publishedAt": "2026-12-10T12:51:56.000Z",
       "sport": "football",
       "source": "ESPN"
     }
