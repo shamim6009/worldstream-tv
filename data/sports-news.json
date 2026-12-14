@@ -1,148 +1,148 @@
 {
-  "generatedAt": "2026-12-13T08:07:05.493Z",
+  "generatedAt": "2026-12-14T00:00:41.163Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50767713-ipl-2027-australia-mitchell-marsh-r",
-      "title": "Mitchell Marsh retires from IPL to play PSL",
-      "summary": "\"The 11 weeks of the IPL has become too much for me to commit to at this stage of my career,\" Mitchell Marsh says about the reason for his decision",
-      "url": "https://www.espn.com/cricket/story/_/id/50767713/ipl-2027-australia-mitchell-marsh-retires-ipl-play-psl",
-      "publishedAt": "2026-12-13T07:47:52.000Z",
-      "sport": "cricket",
+      "id": "football-https-www-espn-com-video-clip-id-50774461-man-united-crisis-deepens-2-1-loss-cry",
+      "title": "Man United's crisis deepens in 2-1 loss to Crystal Palace",
+      "summary": "Manchester United's relegation fears intensify after a catastrophic 2-1 defeat to bottom club Crystal Palace.",
+      "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
+      "publishedAt": "2026-12-13T23:12:52.000Z",
+      "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50767997-vijay-hazare-trophy-faqs-vaibhav-so",
-      "title": "Vijay Hazare Trophy FAQs: The when, the where, and Sooryavanshi, Jaiswal and Pant",
-      "summary": "All you need to know about India's 50-overs domestic tournament, which begins on Monday",
-      "url": "https://www.espn.com/cricket/story/_/id/50767997/vijay-hazare-trophy-faqs-vaibhav-sooryavanshi-yashasvi-jaiswal-rishabh-pant-headline-odi-audition",
-      "publishedAt": "2026-12-13T07:35:37.000Z",
-      "sport": "cricket",
+      "id": "football-https-www-espn-com-video-clip-id-50774352-needs-change-19th-table",
+      "title": "Pochettino: Something needs to change when you are 19th in the table",
+      "summary": "Manchester United head coach Mauricio Pochettino insists they need to \"keep believing\" to move out of the Premier League relegation zone.",
+      "url": "https://www.espn.com/video/clip/_/id/50774352/needs-change-19th-table",
+      "publishedAt": "2026-12-13T23:04:39.000Z",
+      "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566784-html",
-      "title": "Stonewalling Carey and Cummins take Test towards draw",
-      "summary": "New Zealand would have hoped differently after Will O'Rourke completed his five-for in the morning, but Alex Carey and Pat Cummins have been resolute since then",
-      "url": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-13T07:27:03.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50771893-man-united-defense-relegation-premie",
+      "title": "If Man United keep defending this way, relegation from Premier League is certain",
+      "summary": "Man United's awful back line has the team right where it belongs: On track to be relegated out of the Premier League.",
+      "url": "https://www.espn.com/soccer/story/_/id/50771893/man-united-defense-relegation-premier-league-stats-analysis",
+      "publishedAt": "2026-12-13T22:50:38.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50774074-hislop-leboeuf-disagree-light-arsenal-",
+      "title": "Hislop and Leboeuf disagree over 'light' Arsenal penalty",
+      "summary": "Shaka Hislop and Frank Lebouef are unable to agree on whether Arsenal's first penalty vs. Bournemouth was the correct decision.",
+      "url": "https://www.espn.com/video/clip/_/id/50774074/hislop-leboeuf-disagree-light-arsenal-penalty",
+      "publishedAt": "2026-12-13T22:46:20.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50773904-manchester-united-made-crystal-palace-",
+      "title": "Leboeuf: Manchester United made Crystal Palace look like Barcelona",
+      "summary": "Frank Leboeuf criticizes Manchester United's squad for not \"wanting to work together\" after their loss to Crystal Palace.",
+      "url": "https://www.espn.com/video/clip/_/id/50773904/manchester-united-made-crystal-palace-look-barcelona",
+      "publishedAt": "2026-12-13T22:31:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50772220-man-united-crystal-palace-premier-le",
+      "title": "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
+      "summary": "Manchester United's relegation fears deepened on Sunday as Mauricio Pochettino's side suffered a catastrophic 2-1 defeat to bottom club Crystal Palace at Selhurst Park.",
+      "url": "https://www.espn.com/soccer/story/_/id/50772220/man-united-crystal-palace-premier-league",
+      "publishedAt": "2026-12-13T21:45:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50768278-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Chelsea eye Como's Ramón to strengthen back line",
+      "summary": "Chelsea have sights on Como's Jacobo Ramón to strengthen their back line. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50768278/transfer-rumors-news-manchester-united-verbruggen-brighton-lammens",
+      "publishedAt": "2026-12-13T19:58:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566907-html",
+      "title": "Rain has final say as South Africa secure series in five-over washout",
+      "summary": "Lightning and persistent rain in Centurion condemns series to soggy conclusion",
+      "url": "https://www.cricinfo.com/ci/content/story/1566907.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-13T19:37:44.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566759-html",
-      "title": "Mandhana: Would be fascinating to have a World Test Championship for women",
-      "summary": "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points on the line",
-      "url": "https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-13T07:10:28.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50769374-ind-vs-sl-1st-odi-stats-rohit-sharm",
+      "title": "Stats: Rohit, Kohli prove to be unstoppable once again",
+      "summary": "Rohit and Kohli scored a hundred each and added 230 for the second wicket in the first ODI against Sri Lanka in Visakhapatnam",
+      "url": "https://www.espn.com/cricket/story/_/id/50769374/ind-vs-sl-1st-odi-stats-rohit-sharma-virat-kohli-prove-unstoppable-once-again",
+      "publishedAt": "2026-12-13T18:31:40.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50770923-ind-vs-sl-1st-odi-virat-kohli-alway",
+      "title": "Kohli, as always, lets his bat be his spokesperson",
+      "summary": "His celebration overshadowed his rollicking hundred and even the fact that India went on to lose the match",
+      "url": "https://www.espn.com/cricket/story/_/id/50770923/ind-vs-sl-1st-odi-virat-kohli-always-lets-bat-spokesperson",
+      "publishedAt": "2026-12-13T18:30:04.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50769243-ipl-2027-auction-kusal-mendis-consi",
+      "title": "Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi",
+      "summary": "SLC has requested him to re-enter the auction after Mendis withdrew his name recently",
+      "url": "https://www.espn.com/cricket/story/_/id/50769243/ipl-2027-auction-kusal-mendis-considering-re-entering-ipl-auction-psl-deal-zalmi",
+      "publishedAt": "2026-12-13T18:28:38.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566894-html",
+      "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
+      "summary": "Sri Lanka pulled India back in the latter-half of the first innings before putting on a masterclass in the chase",
+      "url": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-13T18:19:08.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50767522-daryl-cullinan-whether-kagiso-rabad",
-      "title": "Who is South Africa's greatest fast bowler: Allan Donald, Dale Steyn or Kagiso Rabada?",
-      "summary": "High pace, accuracy, durability and natural athleticism - they have and had it all. Which of them would you pick to win you a Test?",
-      "url": "https://www.espn.com/cricket/story/_/id/50767522/daryl-cullinan-whether-kagiso-rabada-surpass-allan-donald-dale-steyn",
-      "publishedAt": "2026-12-13T05:35:55.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566789-html",
-      "title": "Matthews tops Zulfiqar to take West Indies to T20I series win",
-      "summary": "The win was set up for West Indies by their bowlers: Chinelle Henry struck twice in the powerplay, and Deandra Dottin and Jahzara Claxton picked up two wickets each",
-      "url": "https://www.cricinfo.com/ci/content/story/1566789.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-13T05:28:04.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566873-html",
+      "title": "PSL-IPL tussle over players heats up",
+      "summary": "Several deals are being feverishly worked on behind the scenes, as the proxy tussle between the two leagues intensifies",
+      "url": "https://www.cricinfo.com/ci/content/story/1566873.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-13T18:02:24.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50766528-mr-vs-ps-bbl-sales-pitch-finds-enth",
-      "title": "BBL sales pitch finds enthusiastic takers at Chepauk",
-      "summary": "With 24,731 fans filling the seats at Chepauk for the Melbourne Renegades vs Perth Scorchers game, the BBL's bosses should have reason to be hopeful of a future in India",
-      "url": "https://www.espn.com/cricket/story/_/id/50766528/mr-vs-ps-bbl-sales-pitch-finds-enthusiastic-takers-chepauk-24731-fans-fill-stands",
-      "publishedAt": "2026-12-13T03:19:10.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566893-html",
+      "title": "Gill: Not being able to build on a strong start a 'major dent'",
+      "summary": "Gill acknowledged the team had anticipated the dew factor while chasing, and thought India would score around 400",
+      "url": "https://www.cricinfo.com/ci/content/story/1566893.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-13T17:54:36.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50770323-wtc-scenarios-sa-lead-race-tough-ro",
+      "title": "WTC scenarios: South Africa favourites; tough road ahead for India, Australia",
+      "summary": "While India are not currently favourites to make the final, they can still get there if they have a bumper home series against Australia, and if other results go in their favour",
+      "url": "https://www.espn.com/cricket/story/_/id/50770323/wtc-scenarios-sa-lead-race-tough-road-ahead-india-australia",
+      "publishedAt": "2026-12-13T16:57:07.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50765592-bbl-2026-27-previews-brisbane-heat-",
-      "title": "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
-      "summary": "Both teams have new captains this season with Nathan McSweeney taking over full time at Heat and Jack Edwards in charge at Sixers",
-      "url": "https://www.espn.com/cricket/story/_/id/50765592/bbl-2026-27-previews-brisbane-heat-sydney-sixers",
-      "publishedAt": "2026-12-13T01:19:55.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50764264-man-city-snatch-late-point-contentious",
-      "title": "Man City snatch late point in contentious draw with Chelsea",
-      "summary": "Headlined by VAR controversy and a bizarre Levi Colwill own goal, Manchester City salvage a point in a chaotic 3-3 draw with Chelsea.",
-      "url": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
-      "publishedAt": "2026-12-12T22:42:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50763322-enzo-maresca-erling-haaland-chelsea",
-      "title": "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
-      "summary": "Manchester City manager Enzo Maresca has said Erling Haaland is \"alive\" to score goals after the forward missed two crucial chances during a 3-3 draw against Chelsea at the Etihad.",
-      "url": "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea",
-      "publishedAt": "2026-12-12T21:51:38.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50763442-man-city-chelsea-var-premier-league-",
-      "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
-      "summary": "Elliot Anderson has said he will not \"sit here and cry\" about VAR decisions, while Xabi Alonso also played down any controversy after Manchester City's 3-3 draw with Chelsea.",
-      "url": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
-      "publishedAt": "2026-12-12T21:37:51.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50762439-manchester-city-chelsea-var-premier-",
-      "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
-      "summary": "Man City and Chelsea can each take positives from their frenetic draw, which saw five second-half goals and VAR fall under the microscope once more.",
-      "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
-      "publishedAt": "2026-12-12T21:31:02.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50758796-transfer-rumors-news-erling-haaland-",
-      "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
-      "summary": "Erling Haaland would be interested in a move to Barcelona if he was to leave Manchester City. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
-      "publishedAt": "2026-12-12T21:09:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50762950-cole-palmer-morgan-rogers-chelsea",
-      "title": "Morgan Rogers explains handcuffs celebration with Cole Palmer after hotel incident",
-      "summary": "Chelsea duo Cole Palmer and Morgan Rogers mimed being handcuffed during a celebration in Saturday's 3-3 draw with Manchester City.",
-      "url": "https://www.espn.com/soccer/story/_/id/50762950/cole-palmer-morgan-rogers-chelsea",
-      "publishedAt": "2026-12-12T21:01:26.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50763211-nicol-slams-isak-liverpool-goalless-le",
-      "title": "Nicol slams Isak after Liverpool's goalless Leeds draw",
-      "summary": "Steve Nicol says Alexander Isak is \"struggling big time\" after the Liverpool forward failed to score for the fifth match in a row.",
-      "url": "https://www.espn.com/video/clip/_/id/50763211/nicol-slams-isak-liverpool-goalless-leeds-draw",
-      "publishedAt": "2026-12-12T20:50:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50763048-chelsea-become-terrible-defending",
-      "title": "Fjortoft: Chelsea have become 'terrible' at defending",
-      "summary": "Jan Aage Fjortoft says Chelsea's inability to defend will stop them from challenging at the top of the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50763048/chelsea-become-terrible-defending",
-      "publishedAt": "2026-12-12T20:41:01.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50739884-kylian-mbappe-ballon-dor-real-madrid",
+      "title": "Kylian Mbappé: Harry Kane 'deserved' Ballon d'Or but 'I was sad'",
+      "summary": "Kylian Mbappé has admitted that he was \"sad\" after missing out to Harry Kane for the 2026 Men's Ballon d'Or, but insisted he'll \"go for the next one\" after starring in Wednesday's 4-2 rout of Arsenal in the Champions League.",
+      "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid",
+      "publishedAt": "2026-12-10T19:27:01.000Z",
       "sport": "football",
       "source": "ESPN"
     }
