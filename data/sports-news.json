@@ -1,69 +1,123 @@
 {
-  "generatedAt": "2026-12-16T05:09:58.948Z",
+  "generatedAt": "2026-12-16T16:14:53.197Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567168-html",
-      "title": "Hamstring injury rules O'Rourke out, Henry doubtful for Adelaide Test",
-      "summary": "New Zealand will have to ring in the changes for the Adelaide Test against Australia, with Matt Henry also unlikely to be fit after his disc injury",
-      "url": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T05:04:47.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567338-html",
+      "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
+      "summary": "More upheaval in England squad as Bethell's replacement is ruled out through injury",
+      "url": "https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T16:13:47.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567173-html",
-      "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
-      "summary": "There will be at least two changes for each team after the effects of Perth took their toll with more warm work ahead for the bowlers",
-      "url": "https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T04:50:01.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567348-html",
+      "title": "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss",
+      "summary": "South Africa allrounder available across formats throughout summer",
+      "url": "https://www.cricinfo.com/ci/content/story/1567348.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T16:12:51.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567174-html",
-      "title": "IPL 2027 to be played from March 27 to May 30",
-      "summary": "The Border-Gavaskar Trophy will be over by March 3 and the WTC final will begin on June 9",
-      "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T04:22:39.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567339-html",
+      "title": "How Sonny Baker became the IPL's highest-paid Englishman",
+      "summary": "The fast bowler was hesitant to sign up for the auction because of concerns over his workload, but took the plunge and ended up signed for an eye-watering INR 24 crore",
+      "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T15:58:13.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50795273-aus-vs-nz-2nd-test-hamstring-injury",
-      "title": "Hamstring injury puts O'Rourke out of remainder of Australia Test series",
-      "summary": "New Zealand will have to ring in the changes for the Adelaide Test against Australia, with Matt Henry also unlikely to be fit after his disc injury",
-      "url": "https://www.espn.com/cricket/story/_/id/50795273/aus-vs-nz-2nd-test-=-hamstring-injury-puts-orourke-remainder-australia-test-series",
-      "publishedAt": "2026-12-16T03:48:55.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567340-html",
+      "title": "Harmanpreet Kaur century puts India 1-0 up",
+      "summary": "N Shree Charani and Sayali Satghare then starred with the ball, picking three wickets apiece",
+      "url": "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T15:55:10.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50799473-worlds-collide-sa-vs-eng-test-back-",
+      "title": "Worlds collide as Test takes back seat to franchise cash clash",
+      "summary": "Root insists lucrative IPL deals for Baker, Lawrence a good thing as England and South Africa attempt to balance books",
+      "url": "https://www.espn.com/cricket/story/_/id/50799473/worlds-collide-sa-vs-eng-test-back-seat-franchise-cash-clash",
+      "publishedAt": "2026-12-16T15:46:57.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50795030-explainer-going-harry-brook-psl",
-      "title": "Explainer - what's going on with Harry Brook and the PSL?",
-      "summary": "It appears that PSL teams had approached Harry Brook with a seven-figure salary offer, but his England schedule and an ECB rule about NOCs prevent him from signing up",
-      "url": "https://www.espn.com/cricket/story/_/id/50795030/explainer-going-harry-brook-psl",
-      "publishedAt": "2026-12-16T03:19:38.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50796221-ipl-auction-2027-kkr-buy-ben-stokes",
+      "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
+      "summary": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore",
+      "url": "https://www.espn.com/cricket/story/_/id/50796221/ipl-auction-2027-kkr-buy-ben-stokes-inr-14-crore",
+      "publishedAt": "2026-12-16T15:13:47.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50794643-temba-bavuma-learned-grown-holds-ow",
-      "title": "Temba's time: Bavuma has learned, grown, and holds his own",
-      "summary": "The South Africa captain produced a modern batting classic against Australia, and leads a team that sets standards",
-      "url": "https://www.espn.com/cricket/story/_/id/50794643/temba-bavuma-learned-grown-holds-own",
-      "publishedAt": "2026-12-16T02:42:13.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50799298-bairstow-joins-islamabad-united-mul",
+      "title": "Bairstow joins Islamabad United, two-year deal worth USD 600,000",
+      "summary": "The England keeper-batter represented Peshawar Zalmi in his maiden appearance in the PSL, in the inaugural season",
+      "url": "https://www.espn.com/cricket/story/_/id/50799298/bairstow-joins-islamabad-united-multi-year-deal-worth-usd-600000",
+      "publishedAt": "2026-12-16T15:11:03.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567154-html",
-      "title": "Cummins ruled out of Adelaide Test, Smith to captain",
-      "summary": "Cummins picked up a shoulder injury during the first Test in Perth but is confident of being fit for Boxing Day",
-      "url": "https://www.cricinfo.com/ci/content/story/1567154.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T02:42:01.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50798604-how-squads-stack-ipl-2027-auction",
+      "title": "How the squads stack up after the IPL 2027 auction",
+      "summary": "A look at how the ten teams fared in the mini-auction in Goa",
+      "url": "https://www.espn.com/cricket/story/_/id/50798604/how-squads-stack-ipl-2027-auction",
+      "publishedAt": "2026-12-16T15:07:10.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50796709-transfer-rumors-news-liverpool-man-u",
+      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
+      "summary": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "publishedAt": "2026-12-16T14:42:17.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50798059-newcastle-st-james-park-new-stadium",
+      "title": "Newcastle plan to build new stadium and knock down St James' Park",
+      "summary": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
+      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+      "publishedAt": "2026-12-16T13:09:53.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50797212-jurrien-timber-arsenal-new-contract-",
+      "title": "Jurriën Timber signs new Arsenal contract through to 2031",
+      "summary": "Arsenal defender Jurriën Timber has signed a new five-year contract with the Premier League champions.",
+      "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
+      "publishedAt": "2026-12-16T10:40:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50796799-rayan-ait-nouri-man-city-exit",
+      "title": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
+      "summary": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
+      "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
+      "publishedAt": "2026-12-16T09:22:41.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50788188-transfers-spurs-middlesbrough-lanksh",
+      "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
+      "summary": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
+      "url": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
+      "publishedAt": "2026-12-16T08:49:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50792237-man-city-efl-cup-carabao-premier-lea",
@@ -84,65 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50788679-aus-vs-nz-little-nibble-runs-spin-a",
-      "title": "A little nibble, then runs, then spin: Adelaide curator's recipe for balanced Test",
-      "summary": "Amid growing scrutiny of Australian pitches, Adelaide curator Damien Hough backs his tried-and-tested formula to ensure an even contest between bat and ball",
-      "url": "https://www.espn.com/cricket/story/_/id/50788679/aus-vs-nz-little-nibble-runs-spin-adelaide-curator-recipe-balanced-test",
-      "publishedAt": "2026-12-15T22:11:57.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50787460-transfer-rumors-news-bayern-arsenal-",
       "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
       "summary": "Arsenal are keeping close tabs on U.S. international Alex Freeman. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
       "publishedAt": "2026-12-15T21:45:22.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50791302-prince-william-premier-league-financ",
-      "title": "Prince William says Premier League financial rules 'not fit for purpose'",
-      "summary": "The Prince of Wales says Premier League financial rules are \"not fit for purpose\" after growing \"frustrated\" by Aston Villa's restrictions in the transfer market.",
-      "url": "https://www.espn.com/soccer/story/_/id/50791302/prince-william-premier-league-financial-rules-aston-villa",
-      "publishedAt": "2026-12-15T19:52:07.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50788899-glazers-manchester-united-ratcliffe-",
-      "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
-      "summary": "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
-      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
-      "publishedAt": "2026-12-15T15:44:02.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50788782-mateus-fernandes-tottenham-de-zerbi-",
-      "title": "De Zerbi challenges Fernandes to produce 'more' and regain Tottenham place",
-      "summary": "Roberto De Zerbi has demanded more from marquee signing Mateus Fernandes, as the Portuguese midfielder was left on the bench for the defeat to Hull City.",
-      "url": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
-      "publishedAt": "2026-12-15T13:29:25.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50788015-wayne-rooney-man-united-bruno-fernan",
-      "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
-      "summary": "Wayne Rooney has ripped into Manchester United's squad after their latest disastrous defeat, calling them \"big babies,\" an \"absolute embarrassment\" and singling out Bruno Fernandes as a \"liability.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
-      "publishedAt": "2026-12-15T11:28:31.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50787786-steven-gerrard-arne-slot-liverpool-p",
-      "title": "Gerrard on Slot's comments about Liverpool departure: 'Respectfully, don't speak'",
-      "summary": "Steven Gerrard has blasted Arne Slot for the former Liverpool boss' recent comments about his departure from the club this summer.",
-      "url": "https://www.espn.com/soccer/story/_/id/50787786/steven-gerrard-arne-slot-liverpool-premier-league",
-      "publishedAt": "2026-12-15T11:02:28.000Z",
       "sport": "football",
       "source": "ESPN"
     }
