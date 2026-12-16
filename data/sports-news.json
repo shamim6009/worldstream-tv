@@ -1,58 +1,40 @@
 {
-  "generatedAt": "2026-12-16T16:14:53.197Z",
+  "generatedAt": "2026-12-16T23:11:11.028Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567338-html",
-      "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
-      "summary": "More upheaval in England squad as Bethell's replacement is ruled out through injury",
-      "url": "https://www.cricinfo.com/ci/content/story/1567338.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T16:13:47.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567348-html",
-      "title": "Wiaan Mulder signs for 2027 as Essex look to offset Paul Walter loss",
-      "summary": "South Africa allrounder available across formats throughout summer",
-      "url": "https://www.cricinfo.com/ci/content/story/1567348.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T16:12:51.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567339-html",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50799735-how-sonny-baker-became-ipls-highest",
       "title": "How Sonny Baker became the IPL's highest-paid Englishman",
-      "summary": "The fast bowler was hesitant to sign up for the auction because of concerns over his workload, but took the plunge and ended up signed for an eye-watering INR 24 crore",
-      "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T15:58:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567340-html",
-      "title": "Harmanpreet Kaur century puts India 1-0 up",
-      "summary": "N Shree Charani and Sayali Satghare then starred with the ball, picking three wickets apiece",
-      "url": "https://www.cricinfo.com/ci/content/story/1567340.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T15:55:10.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50799473-worlds-collide-sa-vs-eng-test-back-",
-      "title": "Worlds collide as Test takes back seat to franchise cash clash",
-      "summary": "Root insists lucrative IPL deals for Baker, Lawrence a good thing as England and South Africa attempt to balance books",
-      "url": "https://www.espn.com/cricket/story/_/id/50799473/worlds-collide-sa-vs-eng-test-back-seat-franchise-cash-clash",
-      "publishedAt": "2026-12-16T15:46:57.000Z",
+      "summary": "Fast bowler was hesitant to enter auction because of concerns over his workload, but took plunge and ended up signed for eye-watering INR 24 crore",
+      "url": "https://www.espn.com/cricket/story/_/id/50799735/how-sonny-baker-became-ipls-highest-paid-englishman",
+      "publishedAt": "2026-12-16T18:40:45.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50796221-ipl-auction-2027-kkr-buy-ben-stokes",
-      "title": "Matheesha Pathirana becomes most expensive player in IPL auction history",
-      "summary": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore",
-      "url": "https://www.espn.com/cricket/story/_/id/50796221/ipl-auction-2027-kkr-buy-ben-stokes-inr-14-crore",
-      "publishedAt": "2026-12-16T15:13:47.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567361-html",
+      "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+      "summary": "India scored only 125 runs in the last 16 overs but their 397 total eventually proved to be enough despite Wellalage's 94",
+      "url": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T18:15:23.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567362-html",
+      "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
+      "summary": "Shadab has exhausted the number of overseas leagues he is allowed to play as a T20 specialist",
+      "url": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T18:08:53.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50798587-ipl-2027-auction-scenes-mumbai-indi",
+      "title": "From injury-prone reject to record signing: Behind the scenes of MI's Pathirana pursuit",
+      "summary": "Masterstroke or gamble? We don't know yet, but we know that Mumbai Indians' signing of the Sri Lankan slinger was based on hard calculation and months of tracking his fitness",
+      "url": "https://www.espn.com/cricket/story/_/id/50798587/ipl-2027-auction-scenes-mumbai-indians-pursuit-matheesha-pathirana",
+      "publishedAt": "2026-12-16T17:35:41.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
@@ -61,26 +43,35 @@
       "title": "Bairstow joins Islamabad United, two-year deal worth USD 600,000",
       "summary": "The England keeper-batter represented Peshawar Zalmi in his maiden appearance in the PSL, in the inaugural season",
       "url": "https://www.espn.com/cricket/story/_/id/50799298/bairstow-joins-islamabad-united-multi-year-deal-worth-usd-600000",
-      "publishedAt": "2026-12-16T15:11:03.000Z",
+      "publishedAt": "2026-12-16T17:32:30.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50798604-how-squads-stack-ipl-2027-auction",
-      "title": "How the squads stack up after the IPL 2027 auction",
-      "summary": "A look at how the ten teams fared in the mini-auction in Goa",
-      "url": "https://www.espn.com/cricket/story/_/id/50798604/how-squads-stack-ipl-2027-auction",
-      "publishedAt": "2026-12-16T15:07:10.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567350-html",
+      "title": "Abbotabad come from behind to clinch Quaid-e-Azam Silver crown",
+      "summary": "After being bowled out for 100 in the first innings, their bowlers helped stage a memorable comeback",
+      "url": "https://www.cricinfo.com/ci/content/story/1567350.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T16:23:16.000Z",
       "sport": "cricket",
-      "source": "ESPN"
+      "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50796709-transfer-rumors-news-liverpool-man-u",
-      "title": "Transfer rumors, news: Liverpool to rival Man United for Barcelona's Alejandro Balde",
-      "summary": "Liverpool could rival Manchester United for the signature of Barcelona left back Alejandro Balde in January. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "publishedAt": "2026-12-16T14:42:17.000Z",
-      "sport": "football",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567327-html",
+      "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+      "summary": "Tourists looking to defend long unbeaten record in home of reigning World Test champions",
+      "url": "https://www.cricinfo.com/ci/content/story/1567327.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T16:18:44.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50799610-eng-vs-sa-tests-tribe-called-test-s",
+      "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
+      "summary": "More upheaval in England squad as Bethell's replacement is ruled out through injury",
+      "url": "https://www.espn.com/cricket/story/_/id/50799610/eng-vs-sa-tests-tribe-called-test-squad-mckinney-heads-home-fractured-finger",
+      "publishedAt": "2026-12-16T16:15:46.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -143,6 +134,15 @@
       "summary": "Arsenal are keeping close tabs on U.S. international Alex Freeman. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
       "publishedAt": "2026-12-15T21:45:22.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50791302-prince-william-premier-league-financ",
+      "title": "Prince William says Premier League financial rules 'not fit for purpose'",
+      "summary": "The Prince of Wales says Premier League financial rules are \"not fit for purpose\" after growing \"frustrated\" by Aston Villa's restrictions in the transfer market.",
+      "url": "https://www.espn.com/soccer/story/_/id/50791302/prince-william-premier-league-financial-rules-aston-villa",
+      "publishedAt": "2026-12-15T19:52:07.000Z",
       "sport": "football",
       "source": "ESPN"
     }
