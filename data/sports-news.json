@@ -1,15 +1,141 @@
 {
-  "generatedAt": "2026-12-15T11:11:32.076Z",
+  "generatedAt": "2026-12-16T05:09:58.948Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567090-html",
-      "title": "Warner opens up on sandpaper scandal toll and makes 'narratives' claim",
-      "summary": "Warner spoke for the first since being 'rested' from the his broadcast role in the wake of reemergence of the ball-tampering controversy",
-      "url": "https://www.cricinfo.com/ci/content/story/1567090.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T11:07:11.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567168-html",
+      "title": "Hamstring injury rules O'Rourke out, Henry doubtful for Adelaide Test",
+      "summary": "New Zealand will have to ring in the changes for the Adelaide Test against Australia, with Matt Henry also unlikely to be fit after his disc injury",
+      "url": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T05:04:47.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567173-html",
+      "title": "Test of endurance ramps up as injuries hit both Australia and New Zealand",
+      "summary": "There will be at least two changes for each team after the effects of Perth took their toll with more warm work ahead for the bowlers",
+      "url": "https://www.cricinfo.com/ci/content/story/1567173.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T04:50:01.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567174-html",
+      "title": "IPL 2027 to be played from March 27 to May 30",
+      "summary": "The Border-Gavaskar Trophy will be over by March 3 and the WTC final will begin on June 9",
+      "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T04:22:39.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50795273-aus-vs-nz-2nd-test-hamstring-injury",
+      "title": "Hamstring injury puts O'Rourke out of remainder of Australia Test series",
+      "summary": "New Zealand will have to ring in the changes for the Adelaide Test against Australia, with Matt Henry also unlikely to be fit after his disc injury",
+      "url": "https://www.espn.com/cricket/story/_/id/50795273/aus-vs-nz-2nd-test-=-hamstring-injury-puts-orourke-remainder-australia-test-series",
+      "publishedAt": "2026-12-16T03:48:55.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50795030-explainer-going-harry-brook-psl",
+      "title": "Explainer - what's going on with Harry Brook and the PSL?",
+      "summary": "It appears that PSL teams had approached Harry Brook with a seven-figure salary offer, but his England schedule and an ECB rule about NOCs prevent him from signing up",
+      "url": "https://www.espn.com/cricket/story/_/id/50795030/explainer-going-harry-brook-psl",
+      "publishedAt": "2026-12-16T03:19:38.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50794643-temba-bavuma-learned-grown-holds-ow",
+      "title": "Temba's time: Bavuma has learned, grown, and holds his own",
+      "summary": "The South Africa captain produced a modern batting classic against Australia, and leads a team that sets standards",
+      "url": "https://www.espn.com/cricket/story/_/id/50794643/temba-bavuma-learned-grown-holds-own",
+      "publishedAt": "2026-12-16T02:42:13.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567154-html",
+      "title": "Cummins ruled out of Adelaide Test, Smith to captain",
+      "summary": "Cummins picked up a shoulder injury during the first Test in Perth but is confident of being fit for Boxing Day",
+      "url": "https://www.cricinfo.com/ci/content/story/1567154.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-16T02:42:01.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50792237-man-city-efl-cup-carabao-premier-lea",
+      "title": "Man City reach Carabao Cup semifinals, which might mean more than any Premier League result",
+      "summary": "Lifting the Carabao Cup might mean more for Man City than winning the Premier League in a sign of these bizarre times.",
+      "url": "https://www.espn.com/soccer/story/_/id/50792237/man-city-efl-cup-carabao-premier-league-sanctions-punishment",
+      "publishedAt": "2026-12-16T00:13:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50790432-arsenal-man-city-penalty-howard-webb",
+      "title": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
+      "summary": "The Premier League's referees' chief Howard Webb said the officials who failed to award Manchester City a penalty against Arsenal \"know they were wrong.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
+      "publishedAt": "2026-12-15T23:20:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50788679-aus-vs-nz-little-nibble-runs-spin-a",
+      "title": "A little nibble, then runs, then spin: Adelaide curator's recipe for balanced Test",
+      "summary": "Amid growing scrutiny of Australian pitches, Adelaide curator Damien Hough backs his tried-and-tested formula to ensure an even contest between bat and ball",
+      "url": "https://www.espn.com/cricket/story/_/id/50788679/aus-vs-nz-little-nibble-runs-spin-adelaide-curator-recipe-balanced-test",
+      "publishedAt": "2026-12-15T22:11:57.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50787460-transfer-rumors-news-bayern-arsenal-",
+      "title": "Transfer rumors, news: Arsenal join Man United in race for USMNT's Freeman",
+      "summary": "Arsenal are keeping close tabs on U.S. international Alex Freeman. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+      "publishedAt": "2026-12-15T21:45:22.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50791302-prince-william-premier-league-financ",
+      "title": "Prince William says Premier League financial rules 'not fit for purpose'",
+      "summary": "The Prince of Wales says Premier League financial rules are \"not fit for purpose\" after growing \"frustrated\" by Aston Villa's restrictions in the transfer market.",
+      "url": "https://www.espn.com/soccer/story/_/id/50791302/prince-william-premier-league-financial-rules-aston-villa",
+      "publishedAt": "2026-12-15T19:52:07.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50788899-glazers-manchester-united-ratcliffe-",
+      "title": "What next for the Glazers at Man United? Will they sell amid relegation battle or wait until February?",
+      "summary": "Would the Glazer family sell Manchester United amid their battle against Premier League relegation? And why is Feb. 20 such an important date?",
+      "url": "https://www.espn.com/soccer/story/_/id/50788899/glazers-manchester-united-ratcliffe-sell-relegation",
+      "publishedAt": "2026-12-15T15:44:02.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50788782-mateus-fernandes-tottenham-de-zerbi-",
+      "title": "De Zerbi challenges Fernandes to produce 'more' and regain Tottenham place",
+      "summary": "Roberto De Zerbi has demanded more from marquee signing Mateus Fernandes, as the Portuguese midfielder was left on the bench for the defeat to Hull City.",
+      "url": "https://www.espn.com/soccer/story/_/id/50788782/mateus-fernandes-tottenham-de-zerbi-premier-league",
+      "publishedAt": "2026-12-15T13:29:25.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50788015-wayne-rooney-man-united-bruno-fernan",
+      "title": "'An embarrassment': Wayne Rooney rips into Man United, Bruno Fernandes a 'liability'",
+      "summary": "Wayne Rooney has ripped into Manchester United's squad after their latest disastrous defeat, calling them \"big babies,\" an \"absolute embarrassment\" and singling out Bruno Fernandes as a \"liability.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
+      "publishedAt": "2026-12-15T11:28:31.000Z",
+      "sport": "football",
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50787786-steven-gerrard-arne-slot-liverpool-p",
@@ -19,132 +145,6 @@
       "publishedAt": "2026-12-15T11:02:28.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50787460-transfer-rumors-news-bayern-arsenal-",
-      "title": "Transfer rumors, news: Bayern Munich eye Arsenal's Kai Havertz as Harry Kane backup",
-      "summary": "Bayern Munich are lining up a move for Arsenal striker Kai Havertz. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-      "publishedAt": "2026-12-15T10:51:53.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567079-html",
-      "title": "Bracewell signs PSL deal despite being in IPL auction; Brook declines Sultans offer",
-      "summary": "Harry Brook was approached by the PSL with lucrative offers but has made it clear that international cricket was his priority",
-      "url": "https://www.cricinfo.com/ci/content/story/1567079.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T10:06:45.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50787634-usmnt-adams-needs-forget-performance-v",
-      "title": "Keller: USMNT's Adams needs to forget about his performance vs. Arsenal",
-      "summary": "ESPN's Kasey Keller reacts to Tyler Adams' performance for Bournemouth against Arsenal in the Premier League",
-      "url": "https://www.espn.com/video/clip/_/id/50787634/usmnt-adams-needs-forget-performance-vs-arsenal",
-      "publishedAt": "2026-12-15T09:21:31.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567068-html",
-      "title": "India look to restore normalcy as Sri Lanka eye milestone win",
-      "summary": "Ishan Kishan is an injury worry for India, who might also consider rejigging the bowling attack, which went for plenty - with the exception of Jasprit Bumrah - in the first ODI",
-      "url": "https://www.cricinfo.com/ci/content/story/1567068.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T08:23:21.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50787185-hull-tottenham-jamie-ohara-jason-cun",
-      "title": "Why Hull players wore Jamie O'Hara masks -- and why their manager isn't happy",
-      "summary": "Hull's impressive return to the Premier League took a bizarre twist on Monday night as two of their players celebrated goals against Tottenham by wearing a mask of former Spurs midfielder Jamie O'Hara.",
-      "url": "https://www.espn.com/soccer/story/_/id/50787185/hull-tottenham-jamie-ohara-jason-cundy-masks",
-      "publishedAt": "2026-12-15T08:15:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567033-html",
-      "title": "Pathum Nissanka signs for PSL, will remain part of IPL auction",
-      "summary": "Sri Lanka batter to play for Karachi Kings after agreeing three-season deal worth USD 1.2 million",
-      "url": "https://www.cricinfo.com/ci/content/story/1567033.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T07:06:57.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567060-html",
-      "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
-      "summary": "Bangladesh were never in the game after New Zealand put up 177, and went down by 60 runs",
-      "url": "https://www.cricinfo.com/ci/content/story/1567060.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T06:57:28.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566972-html",
-      "title": "Explainer: How PSL has found a way to poach players from IPL",
-      "summary": "Using direct signings and capitalising on a smaller window has given PSL an edge over the IPL",
-      "url": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-15T06:54:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50783751-de-zerbi-hull-city-tottenham-premier",
-      "title": "De Zerbi regrets big Christmas gift to Hull as Spurs sink to 12th in table",
-      "summary": "Tottenham fell to a first defeat in five games after going down at high-flying Hull City 2-0 in the Premier League on Monday in a match Spurs manager called an early Christmas gift to the hosts.",
-      "url": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league",
-      "publishedAt": "2026-12-15T00:00:27.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50783884-are-man-united-players-mentally-prepar",
-      "title": "Are Man United's players mentally prepared for a relegation battle?",
-      "summary": "Alejandro Moreno questions whether Manchester United's players have the mentality to handle a relegation battle, suggesting their chances of going down are 50/50.",
-      "url": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
-      "publishedAt": "2026-12-14T23:29:28.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50783860-man-united-risk-relegation-january-sig",
-      "title": "Ogden: Man United risk relegation without January signings",
-      "summary": "Mark Ogden assesses the quality of Manchester United's squad, arguing that Pochettino needs reinforcements in the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50783860/man-united-risk-relegation-january-signings",
-      "publishedAt": "2026-12-14T23:28:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50783827-there-dynamic-tottenham-attack",
-      "title": "Moreno: There is nothing dynamic about Tottenham's attack",
-      "summary": "Alejandro Moreno criticises Tottenham's attack after they fail to score against Hull, questioning what makes their forward line special.",
-      "url": "https://www.espn.com/video/clip/_/id/50783827/there-dynamic-tottenham-attack",
-      "publishedAt": "2026-12-14T23:26:20.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1566504-html",
-      "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
-      "summary": "The former England captain has brought some star quality while another former England allrounder will coach Thunder",
-      "url": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-14T20:03:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567028-html",
-      "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
-      "summary": "It makes him one of the highest-paid players ever in the T20 franchise world",
-      "url": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-14T17:58:20.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
