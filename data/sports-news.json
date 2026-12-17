@@ -1,7 +1,34 @@
 {
-  "generatedAt": "2026-12-16T23:11:11.028Z",
+  "generatedAt": "2026-12-17T03:25:37.886Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567400-html",
+      "title": "Conway and Latham bat through wicketless first session on flat Adelaide pitch",
+      "summary": "Australia's revamped attack did not particularly threaten on a sedate surface after New Zealand chose to bat",
+      "url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T02:57:54.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567380-html",
+      "title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+      "summary": "Matt Short top scored for Strikers with 78 off 40 balls as he and new signing Ben Stokes added 112 for the first wicket in Canberra",
+      "url": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T00:44:23.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567383-html",
+      "title": "New Zealand bat first, play four quicks; Swepson, Neser in for Australia",
+      "summary": "Michael Neser also returns for the home side who are without Pat Cummins and Josh Hazlewood",
+      "url": "https://www.cricinfo.com/ci/content/story/1567383.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T00:20:44.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50799735-how-sonny-baker-became-ipls-highest",
       "title": "How Sonny Baker became the IPL's highest-paid Englishman",
@@ -44,33 +71,6 @@
       "summary": "The England keeper-batter represented Peshawar Zalmi in his maiden appearance in the PSL, in the inaugural season",
       "url": "https://www.espn.com/cricket/story/_/id/50799298/bairstow-joins-islamabad-united-multi-year-deal-worth-usd-600000",
       "publishedAt": "2026-12-16T17:32:30.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567350-html",
-      "title": "Abbotabad come from behind to clinch Quaid-e-Azam Silver crown",
-      "summary": "After being bowled out for 100 in the first innings, their bowlers helped stage a memorable comeback",
-      "url": "https://www.cricinfo.com/ci/content/story/1567350.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T16:23:16.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567327-html",
-      "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
-      "summary": "Tourists looking to defend long unbeaten record in home of reigning World Test champions",
-      "url": "https://www.cricinfo.com/ci/content/story/1567327.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-16T16:18:44.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50799610-eng-vs-sa-tests-tribe-called-test-s",
-      "title": "Tribe called up to Test squad as McKinney heads home with fractured finger",
-      "summary": "More upheaval in England squad as Bethell's replacement is ruled out through injury",
-      "url": "https://www.espn.com/cricket/story/_/id/50799610/eng-vs-sa-tests-tribe-called-test-squad-mckinney-heads-home-fractured-finger",
-      "publishedAt": "2026-12-16T16:15:46.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
