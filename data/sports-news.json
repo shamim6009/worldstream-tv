@@ -1,7 +1,88 @@
 {
-  "generatedAt": "2026-12-17T16:48:10.598Z",
+  "generatedAt": "2026-12-17T20:57:32.286Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50811182-paul-ince-england-manchester-united-",
+      "title": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
+      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+      "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
+      "publishedAt": "2026-12-17T19:25:08.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50811197-eng-vs-sa-tests-snorting-nortje-let",
+      "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
+      "summary": "There's mythology in fast bowler's mighty 'tash, as South Africa rally after dreadful start to series",
+      "url": "https://www.espn.com/cricket/story/_/id/50811197/eng-vs-sa-tests-snorting-nortje-lets-snor-do-talking-six-singes-england",
+      "publishedAt": "2026-12-17T19:14:37.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50810749-chelsea-joao-pedro-injury-return-ast",
+      "title": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
+      "summary": "João Pedro is in contention to return for Chelsea when they face Aston Villa on Monday, manager Xabi Alonso confirmed on Thursday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
+      "publishedAt": "2026-12-17T18:25:33.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567492-html",
+      "title": "Tribe relishes Test debut, bat raise, bruises and all",
+      "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
+      "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T18:04:41.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567493-html",
+      "title": "ECB introduce new financial framework to guard against county overspending",
+      "summary": "New FSF rules have been approved by counties after a consultation period",
+      "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T18:01:29.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567491-html",
+      "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+      "summary": "Tim Tector and Stephen Doheny have been selected after impressing for Ireland Wolves",
+      "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T17:24:45.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567490-html",
+      "title": "Steve Elworthy to step down as Surrey chief executive",
+      "summary": "Former 2019 World Cup tournament director to take career break after five years at The Oval",
+      "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T17:18:15.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50810334-alonso-confident-chelsea-attacking-opt",
+      "title": "Alonso confident in Chelsea's attacking options ahead of January transfer window",
+      "summary": "Xabi Alonso says he is happy with Chelsea's attacking options and believes the squad is capable of competing across all competitions.",
+      "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
+      "publishedAt": "2026-12-17T17:04:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567489-html",
+      "title": "Danny Briggs to captain Sussex in T20 Blast",
+      "summary": "Veteran spinner appointed after Tymal Mills opted not to continue in the role",
+      "url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T16:51:30.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567457-html",
       "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
@@ -21,39 +102,12 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50808671-felt-nervous-even-watching-auction-",
-      "title": "'Felt nervous even watching the auction replay' - SRH's Yeswanth relives surreal moment",
-      "summary": "\"I checked my phone again when I woke up this morning, just to see if it was real or not\"",
-      "url": "https://www.espn.com/cricket/story/_/id/50808671/felt-nervous-even-watching-auction-replay-srh-yeswanth-relives-surreal-moment",
-      "publishedAt": "2026-12-17T14:34:23.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567473-html",
-      "title": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-      "summary": "Bevon Jacobs and Gurinder Sandhu also played key roles as Hurricanes lost Owen and Meredith to injuries",
-      "url": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T13:25:07.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50622089-rating-ugly-christmas-sweaters-knitw",
       "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
       "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "publishedAt": "2026-12-17T13:19:44.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50807216-ipl-2027-auction-trends-teams-spend",
-      "title": "IPL 2027 auction trends: Quicks, uncapped Indians and Englishmen in big demand",
-      "summary": "Australia and South Africa players lost some of their sheen at the IPL 2027 auction and England players - partly because of the Hundred, where IPL owners own teams - cashed in",
-      "url": "https://www.espn.com/cricket/story/_/id/50807216/ipl-2027-auction-trends-teams-spend-big-bucks-fast-bowlers-uncapped-indians-england-cricketers",
-      "publishedAt": "2026-12-17T12:41:38.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -84,65 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50808099-aus-vs-nz-2nd-test-mitchell-starc-r",
-      "title": "'Freak of nature' Starc is still running in and letting it rip",
-      "summary": "It's Mitchell Starc's 34th Test match in a row, but apart from a somewhat wayward start and a tumble at the close of the first day, there was nothing to give it away",
-      "url": "https://www.espn.com/cricket/story/_/id/50808099/aus-vs-nz-2nd-test-mitchell-starc-running-letting-rip-australia",
-      "publishedAt": "2026-12-17T10:30:44.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50807896-erling-haaland-man-united-santa-clau",
       "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
       "summary": "Manchester City striker Erling Haaland got into the festive spirit by dressing up as Santa Claus -- and couldn't resist taking a cheeky dig at Manchester United.",
       "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
       "publishedAt": "2026-12-17T10:25:34.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567453-html",
-      "title": "Mark Alleyne departs as Gloucestershire head coach",
-      "summary": "Former captain oversaw 2024 Blast success but club claimed Championship wooden spoon this year",
-      "url": "https://www.cricinfo.com/ci/content/story/1567453.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T10:20:55.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567400-html",
-      "title": "Starc brings Australia back after Latham and Conway hit fifties",
-      "summary": "Tom Latham scored 82 and Devon Conway 61 as New Zealand dominated the early exchanges in the Adelaide Test before Australia clawed back",
-      "url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T08:36:38.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50798059-newcastle-st-james-park-new-stadium",
-      "title": "Newcastle plan to build new stadium and knock down St James' Park",
-      "summary": "Newcastle have announced plans to build a new stadium to replace St James' Park.",
-      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
-      "publishedAt": "2026-12-16T13:09:53.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50797212-jurrien-timber-arsenal-new-contract-",
-      "title": "Jurriën Timber signs new Arsenal contract through to 2031",
-      "summary": "Arsenal defender Jurriën Timber has signed a new five-year contract with the Premier League champions.",
-      "url": "https://www.espn.com/soccer/story/_/id/50797212/jurrien-timber-arsenal-new-contract-arteta",
-      "publishedAt": "2026-12-16T10:40:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50796799-rayan-ait-nouri-man-city-exit",
-      "title": "Enzo Maresca: Rayan Aït-Nouri may seek January exit but hasn't asked to leave yet",
-      "summary": "Enzo Maresca has left the door open for Rayan Aït-Nouri to leave Manchester City in January, but said the full-back has not yet asked for a move away.",
-      "url": "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
-      "publishedAt": "2026-12-16T09:22:41.000Z",
       "sport": "football",
       "source": "ESPN"
     }
