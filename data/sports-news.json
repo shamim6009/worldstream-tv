@@ -1,148 +1,148 @@
 {
-  "generatedAt": "2026-12-18T11:59:33.705Z",
+  "generatedAt": "2026-12-18T17:37:32.937Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50816453-transfer-rumors-news-arsenal-winger-",
-      "title": "Transfer rumors, news: Arsenal eye five-man winger shortlist after Antonio Nusa blow",
-      "summary": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
-      "publishedAt": "2026-12-18T11:44:39.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567542-html",
+      "title": "England in control after Baker spearheads ruthless bowling display",
+      "summary": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
+      "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T17:20:32.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50817840-trey-nyoni-liverpool-breakout-season",
+      "title": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+      "summary": "Liverpool midfielder Trey Nyoni has said he is \"ahead of schedule\" in his development after enjoying a breakout season at Anfield.",
+      "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
+      "publishedAt": "2026-12-18T17:05:49.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567566-html",
-      "title": "New Zealand's Matt Fisher joins Leicestershire for T20 Blast",
-      "summary": "Kiwi fast bowler made international debut in 2025 and impressed in recent white-ball series against India",
-      "url": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T11:33:39.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50818820-roberto-de-zerbi-mateus-fernandes-to",
+      "title": "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'",
+      "summary": "Roberto De Zerbi has played down suggestions of an issue with Tottenham's £85 million ($108.6m) signing Mateus Fernandes but urged the midfielder to show more \"personality\" to win a regular starting berth.",
+      "url": "https://www.espn.com/soccer/story/_/id/50818820/roberto-de-zerbi-mateus-fernandes-tottenham",
+      "publishedAt": "2026-12-18T16:20:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50818148-timothee-chalamet-levi-colwill-chels",
+      "title": "Timothée Chalamet tells Levi Colwill: Football heartbreak led to acting career",
+      "summary": "Actor Timothee Chalamet has shed light on his youth football career in an interview with Levi Colwill, telling the Chelsea defender that the experience gave him a \"hunger\" for performing.",
+      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
+      "publishedAt": "2026-12-18T15:56:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50818659-psl-2027-chapman-stays-united-turne",
+      "title": "Chapman stays with United; Turner retained as Sultans captain",
+      "summary": "Chapman struck a one-year deal worth PKR 7 crore as a direct signing with Islamabad United",
+      "url": "https://www.espn.com/cricket/story/_/id/50818659/psl-2027-chapman-stays-united-turner-retained-sultans-captain",
+      "publishedAt": "2026-12-18T15:39:58.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50818573-mikel-arteta-man-united-arsenal",
+      "title": "Mikel Arteta: 'Very dangerous' Man United will avoid Premier League relegation",
+      "summary": "Mikel Arteta has warned that Manchester United remain \"very dangerous\" and said he believed they will avoid relegation from the Premier League.",
+      "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
+      "publishedAt": "2026-12-18T15:39:35.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50818665-manchester-united-relegated-premier-le",
+      "title": "Arteta: Manchester United won't be relegated from the Premier League",
+      "summary": "Mikel Arteta backs Mauricio Pochettino to lift Man United out of the relegation zone.",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "publishedAt": "2026-12-18T15:32:27.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50816453-transfer-rumors-news-arsenal-winger-",
+      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "summary": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "publishedAt": "2026-12-18T15:10:42.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567596-html",
+      "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
+      "summary": "Todd Greenberg says \"no doubt there'll be more of this coming. We have to be attuned to it.\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T15:07:04.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567583-html",
+      "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
+      "summary": "Poor displays at Wanderers compounded by becoming 'global story within the game', says KP",
+      "url": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T13:56:18.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567569-html",
+      "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
+      "summary": "With Rohit in sublime touch, India will be looking for greater support down the order",
+      "url": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T13:00:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567575-html",
+      "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+      "summary": "Australia's openers Litchifield and Voll put on 148 in a game in which only 33 overs were possible",
+      "url": "https://www.cricinfo.com/ci/content/story/1567575.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T12:52:16.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567579-html",
+      "title": "Maxwell fifty seals tense five-wicket chase for Melbourne Stars",
+      "summary": "Peter Siddle's 1 for 28 in the first innings kept Strikers to 155 for 5 in the first innings despite Mackenzie Harvey's 33-ball 48",
+      "url": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T12:30:47.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50817132-man-united-marcus-rashford-premier-l",
-      "title": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out",
+      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
       "summary": "Maurico Pochettino has held talks with Marcus Rashford after the Manchester United forward was spotted on a night out.",
       "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
-      "publishedAt": "2026-12-18T11:31:04.000Z",
+      "publishedAt": "2026-12-18T12:03:23.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50817141-man-united-transfers-mauricio-pochet",
-      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
-      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-      "publishedAt": "2026-12-18T11:29:41.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50817013-aus-v-nz-2nd-test-tale-two-smiths-n",
-      "title": "A tale of two Smiths",
-      "summary": "New Zealand's Nathan and Australia's Steven shaped the second day's play and could have bigger roles to play in Adelaide",
-      "url": "https://www.espn.com/cricket/story/_/id/50817013/aus-v-nz-2nd-test-tale-two-smiths-nathan-smith-steven-smith",
-      "publishedAt": "2026-12-18T11:09:14.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "publishedAt": "2026-12-18T11:07:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50817218-grace-scrivens-captains-england-wom",
-      "title": "'I grew up in a pub' - Grace Scrivens' secret to captaincy",
-      "summary": "How England A red-ball skipper honed her social skills for leadership",
-      "url": "https://www.espn.com/cricket/story/_/id/50817218/grace-scrivens-captains-england-women-social-skills-honed-growing-pub",
-      "publishedAt": "2026-12-18T11:06:19.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567542-html",
-      "title": "Ollie Robinson frustrates South Africa with bat and ball",
-      "summary": "Ollie Robinson finished 47 not out in England's innings then claimed the early wicket of Marques Ackerman",
-      "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T10:58:02.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567546-html",
-      "title": "Pollard retires from Mumbai Indians franchises as a player",
-      "summary": "He \"will not represent a blue-and-gold perspective as a player,\" but has kept the door open for TKR in CPL 2027",
-      "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T10:01:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567502-html",
       "title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
       "summary": "Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
       "url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T08:37:12.000Z",
+      "publishedAt": "2026-12-18T12:01:00.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567530-html",
-      "title": "Plimmer century aces chase as New Zealand take 1-0 lead",
-      "summary": "Bangladesh could not put up much of a fight after scoring 224 in the opening ODI",
-      "url": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T07:38:33.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567532-html",
-      "title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan",
-      "summary": "The pair combined for a 187-run stand that set up a 39-run victory in the second ODI",
-      "url": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T07:35:33.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50813097-is-maresca-wrong-criticise-cherki-work",
-      "title": "Is Maresca wrong to criticise Cherki's work ethic?",
-      "summary": "The FC TV crew react to Manchester City manager Enzo Maresca's public criticism of Rayan Cherki.",
-      "url": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
-      "publishedAt": "2026-12-17T23:21:49.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50813090-are-man-united-right-target-simakan-ja",
-      "title": "Are Man United right to target Simakan in January?",
-      "summary": "The FC TV crew react to reports linking Mohamed Simakan with a January move to Manchester United.",
-      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
-      "publishedAt": "2026-12-17T23:20:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50807551-transfer-rumors-news-man-united-schl",
-      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
-      "summary": "Manchester United are exploring a loan deal for center back Mohamed Simakan. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "publishedAt": "2026-12-17T21:23:42.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50811182-paul-ince-england-manchester-united-",
-      "title": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
-      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
-      "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
-      "publishedAt": "2026-12-17T19:25:08.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50817425-enzo-maresca-man-city-january-transf",
+      "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
+      "summary": "Enzo Maresca is confident players will still want to join Manchester City in January despite uncertainty over the club's status.",
+      "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
+      "publishedAt": "2026-12-18T11:58:44.000Z",
       "sport": "football",
       "source": "ESPN"
     }
