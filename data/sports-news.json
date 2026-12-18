@@ -1,7 +1,34 @@
 {
-  "generatedAt": "2026-12-18T00:18:05.270Z",
+  "generatedAt": "2026-12-18T05:45:36.154Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567502-html",
+      "title": "Duffy's maiden fifty pushes New Zealand to 384",
+      "summary": "Duffy made 63 while Nathan Smith made a career-best 47 to frustrate Australia with Starc and Swepson picking up three apiece",
+      "url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T05:12:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567491-html",
+      "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
+      "summary": "Tim Tector and Stephen Doheny have been selected after impressing for Ireland Wolves",
+      "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T04:25:11.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567504-html",
+      "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
+      "summary": "The movement of high-profile overseas players towards other leagues has caused team officials to ask whether the IPL should revamp its pay structure ahead of the 2028 auction",
+      "url": "https://www.cricinfo.com/ci/content/story/1567504.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T02:39:58.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50813097-is-maresca-wrong-criticise-cherki-work",
       "title": "Is Maresca wrong to criticise Cherki's work ethic?",
@@ -21,13 +48,13 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567492-html",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50810668-eng-vs-sa-tests-asa-tribe-relishes-",
       "title": "Tribe relishes Test debut, bat raise, bruises and all",
       "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
-      "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T22:24:59.000Z",
+      "url": "https://www.espn.com/cricket/story/_/id/50810668/eng-vs-sa-tests-asa-tribe-relishes-test-debut-anrich-nortje-bouncer-all",
+      "publishedAt": "2026-12-17T22:27:46.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50807551-transfer-rumors-news-man-united-schl",
@@ -75,15 +102,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567491-html",
-      "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
-      "summary": "Tim Tector and Stephen Doheny have been selected after impressing for Ireland Wolves",
-      "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T17:24:45.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567490-html",
       "title": "Steve Elworthy to step down as Surrey chief executive",
       "summary": "Former 2019 World Cup tournament director to take career break after five years at The Oval",
@@ -107,24 +125,6 @@
       "summary": "Veteran spinner appointed after Tymal Mills opted not to continue in the role",
       "url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
       "publishedAt": "2026-12-17T16:51:30.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567457-html",
-      "title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
-      "summary": "England squander 173-run start without loss in face of quick's six-wicket haul",
-      "url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T16:16:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567480-html",
-      "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
-      "summary": "Big money signings are a result of revenue growth, PSL CEO says",
-      "url": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T14:51:49.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
