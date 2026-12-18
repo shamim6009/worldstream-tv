@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-18T17:37:32.937Z",
+  "generatedAt": "2026-12-18T21:36:41.360Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50820150-eng-vs-sa-tests-plans-come-together",
+      "title": "Plans come together for England's bowlers as Fleming's personal touch pays off",
+      "summary": "One day  is no proof of a new dawn, but the meticulous nature of England's success bore the coach's hallmark",
+      "url": "https://www.espn.com/cricket/story/_/id/50820150/eng-vs-sa-tests-plans-come-together-england-bowlers-fleming-personal-touch-pays-off",
+      "publishedAt": "2026-12-18T21:10:44.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50819852-thomas-frank-crystal-palace-fixture-",
+      "title": "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
+      "summary": "Crystal Palace boss Thomas Frank said he was \"irritated and angry\" in a sarcastic rant against fixture congestion following his side's progress in the Carabao Cup.",
+      "url": "https://www.espn.com/soccer/story/_/id/50819852/thomas-frank-crystal-palace-fixture-congestion",
+      "publishedAt": "2026-12-18T18:52:36.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567607-html",
+      "title": "Middlesex fined after former chief executive found guilty of misconduct",
+      "summary": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T18:23:50.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50819785-shreyanka-patil-interview-everythin",
+      "title": "Shreyanka Patil: 'If everything always goes well, there's no fun in that'",
+      "summary": "After injuries and an India snub, she has bounced back with a prolific domestic season, determined to become a more impactful allrounder and reclaim her place in the national side",
+      "url": "https://www.espn.com/cricket/story/_/id/50819785/shreyanka-patil-interview-everything-goes-well-there-no-fun-that",
+      "publishedAt": "2026-12-18T18:23:39.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50819653-eng-vs-sa-tests-sonny-baker-looks-f",
+      "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+      "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+      "url": "https://www.espn.com/cricket/story/_/id/50819653/eng-vs-sa-tests-sonny-baker-looks-forward-ipl-learnings-ahead-2027-ashes",
+      "publishedAt": "2026-12-18T18:15:17.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50819445-gary-oneil-ipswich",
+      "title": "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+      "summary": "Gary O'Neil has insisted Ipswich are \"together and united\" despite heightened speculation over his future this week.",
+      "url": "https://www.espn.com/soccer/story/_/id/50819445/gary-oneil-ipswich",
+      "publishedAt": "2026-12-18T17:43:30.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567542-html",
       "title": "England in control after Baker spearheads ruthless bowling display",
@@ -18,6 +72,15 @@
       "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
       "publishedAt": "2026-12-18T17:05:49.000Z",
       "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50818909-aiden-markram-dip-sums-south-africa",
+      "title": "Markram dip sums up South Africa's struggles",
+      "summary": "WTC final heroics are a long way in the rearview mirror and there may soon be a call to make",
+      "url": "https://www.espn.com/cricket/story/_/id/50818909/aiden-markram-dip-sums-south-africa-struggles",
+      "publishedAt": "2026-12-18T17:02:40.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -82,69 +145,6 @@
       "publishedAt": "2026-12-18T15:07:04.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567583-html",
-      "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
-      "summary": "Poor displays at Wanderers compounded by becoming 'global story within the game', says KP",
-      "url": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T13:56:18.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567569-html",
-      "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
-      "summary": "With Rohit in sublime touch, India will be looking for greater support down the order",
-      "url": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T13:00:14.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567575-html",
-      "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
-      "summary": "Australia's openers Litchifield and Voll put on 148 in a game in which only 33 overs were possible",
-      "url": "https://www.cricinfo.com/ci/content/story/1567575.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T12:52:16.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567579-html",
-      "title": "Maxwell fifty seals tense five-wicket chase for Melbourne Stars",
-      "summary": "Peter Siddle's 1 for 28 in the first innings kept Strikers to 155 for 5 in the first innings despite Mackenzie Harvey's 33-ball 48",
-      "url": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T12:30:47.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50817132-man-united-marcus-rashford-premier-l",
-      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
-      "summary": "Maurico Pochettino has held talks with Marcus Rashford after the Manchester United forward was spotted on a night out.",
-      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
-      "publishedAt": "2026-12-18T12:03:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567502-html",
-      "title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
-      "summary": "Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
-      "url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T12:01:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50817425-enzo-maresca-man-city-january-transf",
-      "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
-      "summary": "Enzo Maresca is confident players will still want to join Manchester City in January despite uncertainty over the club's status.",
-      "url": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
-      "publishedAt": "2026-12-18T11:58:44.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
