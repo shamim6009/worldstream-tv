@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-17T20:57:32.286Z",
+  "generatedAt": "2026-12-18T00:18:05.270Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50813097-is-maresca-wrong-criticise-cherki-work",
+      "title": "Is Maresca wrong to criticise Cherki's work ethic?",
+      "summary": "The FC TV crew react to Manchester City manager Enzo Maresca's public criticism of Rayan Cherki.",
+      "url": "https://www.espn.com/video/clip/_/id/50813097/is-maresca-wrong-criticise-cherki-work-ethic",
+      "publishedAt": "2026-12-17T23:21:49.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50813090-are-man-united-right-target-simakan-ja",
+      "title": "Are Man United right to target Simakan in January?",
+      "summary": "The FC TV crew react to reports linking Mohamed Simakan with a January move to Manchester United.",
+      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
+      "publishedAt": "2026-12-17T23:20:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567492-html",
+      "title": "Tribe relishes Test debut, bat raise, bruises and all",
+      "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
+      "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-17T22:24:59.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50807551-transfer-rumors-news-man-united-schl",
+      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
+      "summary": "Manchester United are exploring a loan deal for center back Mohamed Simakan. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "publishedAt": "2026-12-17T21:23:42.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50811182-paul-ince-england-manchester-united-",
       "title": "Ex-England captain Paul Ince charged over assaulting police officer, motoring offences",
@@ -28,15 +64,6 @@
       "publishedAt": "2026-12-17T18:25:33.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567492-html",
-      "title": "Tribe relishes Test debut, bat raise, bruises and all",
-      "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
-      "url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T18:04:41.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567493-html",
@@ -102,15 +129,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50622089-rating-ugly-christmas-sweaters-knitw",
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "publishedAt": "2026-12-17T13:19:44.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50807815-man-united-arsenal-matheus-cunha-pre",
       "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
       "summary": "Manchester United forward Matheus Cunha has insisted that Mauricio Pochettino's side can beat defending champions and Premier League leaders Arsenal at the Emirates on Sunday.",
@@ -120,29 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50807551-transfer-rumors-news-man-united-schl",
-      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
-      "summary": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "publishedAt": "2026-12-17T11:06:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50796781-scoutcenter-bayern-striker-transfer-",
       "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
       "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
       "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
       "publishedAt": "2026-12-17T11:04:35.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50807896-erling-haaland-man-united-santa-clau",
-      "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
-      "summary": "Manchester City striker Erling Haaland got into the festive spirit by dressing up as Santa Claus -- and couldn't resist taking a cheeky dig at Manchester United.",
-      "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
-      "publishedAt": "2026-12-17T10:25:34.000Z",
       "sport": "football",
       "source": "ESPN"
     }
