@@ -1,31 +1,112 @@
 {
-  "generatedAt": "2026-12-18T05:45:36.154Z",
+  "generatedAt": "2026-12-18T11:59:33.705Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
+      "id": "football-https-www-espn-com-soccer-story-id-50816453-transfer-rumors-news-arsenal-winger-",
+      "title": "Transfer rumors, news: Arsenal eye five-man winger shortlist after Antonio Nusa blow",
+      "summary": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "publishedAt": "2026-12-18T11:44:39.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567566-html",
+      "title": "New Zealand's Matt Fisher joins Leicestershire for T20 Blast",
+      "summary": "Kiwi fast bowler made international debut in 2025 and impressed in recent white-ball series against India",
+      "url": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T11:33:39.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50817132-man-united-marcus-rashford-premier-l",
+      "title": "Marcus Rashford talks held by Mauricio Pochettino after striker's night out",
+      "summary": "Maurico Pochettino has held talks with Marcus Rashford after the Manchester United forward was spotted on a night out.",
+      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+      "publishedAt": "2026-12-18T11:31:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50817141-man-united-transfers-mauricio-pochet",
+      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "summary": "Mauricio Pochettino has insisted that spending heavily in January is not the only way to save Manchester United from relegation.",
+      "url": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "publishedAt": "2026-12-18T11:29:41.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50817013-aus-v-nz-2nd-test-tale-two-smiths-n",
+      "title": "A tale of two Smiths",
+      "summary": "New Zealand's Nathan and Australia's Steven shaped the second day's play and could have bigger roles to play in Adelaide",
+      "url": "https://www.espn.com/cricket/story/_/id/50817013/aus-v-nz-2nd-test-tale-two-smiths-nathan-smith-steven-smith",
+      "publishedAt": "2026-12-18T11:09:14.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
+      "title": "Maresca confident Man City's appeal won't affect January signings",
+      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+      "publishedAt": "2026-12-18T11:07:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50817218-grace-scrivens-captains-england-wom",
+      "title": "'I grew up in a pub' - Grace Scrivens' secret to captaincy",
+      "summary": "How England A red-ball skipper honed her social skills for leadership",
+      "url": "https://www.espn.com/cricket/story/_/id/50817218/grace-scrivens-captains-england-women-social-skills-honed-growing-pub",
+      "publishedAt": "2026-12-18T11:06:19.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567542-html",
+      "title": "Ollie Robinson frustrates South Africa with bat and ball",
+      "summary": "Ollie Robinson finished 47 not out in England's innings then claimed the early wicket of Marques Ackerman",
+      "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T10:58:02.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567546-html",
+      "title": "Pollard retires from Mumbai Indians franchises as a player",
+      "summary": "He \"will not represent a blue-and-gold perspective as a player,\" but has kept the door open for TKR in CPL 2027",
+      "url": "https://www.cricinfo.com/ci/content/story/1567546.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T10:01:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567502-html",
-      "title": "Duffy's maiden fifty pushes New Zealand to 384",
-      "summary": "Duffy made 63 while Nathan Smith made a career-best 47 to frustrate Australia with Starc and Swepson picking up three apiece",
+      "title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
+      "summary": "Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
       "url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T05:12:00.000Z",
+      "publishedAt": "2026-12-18T08:37:12.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567491-html",
-      "title": "Balbirnie left out of Ireland's ODI squad for Pakistan tour",
-      "summary": "Tim Tector and Stephen Doheny have been selected after impressing for Ireland Wolves",
-      "url": "https://www.cricinfo.com/ci/content/story/1567491.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T04:25:11.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567530-html",
+      "title": "Plimmer century aces chase as New Zealand take 1-0 lead",
+      "summary": "Bangladesh could not put up much of a fight after scoring 224 in the opening ODI",
+      "url": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T07:38:33.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567504-html",
-      "title": "IPL franchises want base prices raised after PSL poaching raises 'red flag'",
-      "summary": "The movement of high-profile overseas players towards other leagues has caused team officials to ask whether the IPL should revamp its pay structure ahead of the 2028 auction",
-      "url": "https://www.cricinfo.com/ci/content/story/1567504.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T02:39:58.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567532-html",
+      "title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan",
+      "summary": "The pair combined for a 187-run stand that set up a 39-run victory in the second ODI",
+      "url": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-18T07:35:33.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
@@ -48,15 +129,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50810668-eng-vs-sa-tests-asa-tribe-relishes-",
-      "title": "Tribe relishes Test debut, bat raise, bruises and all",
-      "summary": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
-      "url": "https://www.espn.com/cricket/story/_/id/50810668/eng-vs-sa-tests-asa-tribe-relishes-test-debut-anrich-nortje-bouncer-all",
-      "publishedAt": "2026-12-17T22:27:46.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50807551-transfer-rumors-news-man-united-schl",
       "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
       "summary": "Manchester United are exploring a loan deal for center back Mohamed Simakan. Transfer Talk has the latest.",
@@ -71,78 +143,6 @@
       "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
       "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
       "publishedAt": "2026-12-17T19:25:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50811197-eng-vs-sa-tests-snorting-nortje-let",
-      "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
-      "summary": "There's mythology in fast bowler's mighty 'tash, as South Africa rally after dreadful start to series",
-      "url": "https://www.espn.com/cricket/story/_/id/50811197/eng-vs-sa-tests-snorting-nortje-lets-snor-do-talking-six-singes-england",
-      "publishedAt": "2026-12-17T19:14:37.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50810749-chelsea-joao-pedro-injury-return-ast",
-      "title": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
-      "summary": "João Pedro is in contention to return for Chelsea when they face Aston Villa on Monday, manager Xabi Alonso confirmed on Thursday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
-      "publishedAt": "2026-12-17T18:25:33.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567493-html",
-      "title": "ECB introduce new financial framework to guard against county overspending",
-      "summary": "New FSF rules have been approved by counties after a consultation period",
-      "url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T18:01:29.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567490-html",
-      "title": "Steve Elworthy to step down as Surrey chief executive",
-      "summary": "Former 2019 World Cup tournament director to take career break after five years at The Oval",
-      "url": "https://www.cricinfo.com/ci/content/story/1567490.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T17:18:15.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50810334-alonso-confident-chelsea-attacking-opt",
-      "title": "Alonso confident in Chelsea's attacking options ahead of January transfer window",
-      "summary": "Xabi Alonso says he is happy with Chelsea's attacking options and believes the squad is capable of competing across all competitions.",
-      "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
-      "publishedAt": "2026-12-17T17:04:40.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567489-html",
-      "title": "Danny Briggs to captain Sussex in T20 Blast",
-      "summary": "Veteran spinner appointed after Tymal Mills opted not to continue in the role",
-      "url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-17T16:51:30.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50807815-man-united-arsenal-matheus-cunha-pre",
-      "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
-      "summary": "Manchester United forward Matheus Cunha has insisted that Mauricio Pochettino's side can beat defending champions and Premier League leaders Arsenal at the Emirates on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
-      "publishedAt": "2026-12-17T12:09:13.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50796781-scoutcenter-bayern-striker-transfer-",
-      "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
-      "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-      "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-      "publishedAt": "2026-12-17T11:04:35.000Z",
       "sport": "football",
       "source": "ESPN"
     }
