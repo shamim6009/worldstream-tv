@@ -1,42 +1,96 @@
 {
-  "generatedAt": "2026-12-19T06:44:05.560Z",
+  "generatedAt": "2026-12-19T12:56:59.534Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50824799-aus-vs-nz-2nd-test-wtc-new-chapter-",
-      "title": "Travis Head adds fresh chapter to his love story with Adelaide Oval",
-      "summary": "It was Travis Head's fifth century in consecutive Test matches in Adelaide and it's hard to argue that he hasn't solved one of Australia's problem positions in the process",
-      "url": "https://www.espn.com/cricket/story/_/id/50824799/aus-vs-nz-2nd-test-wtc-new-chapter-added-travis-head-adelaide-oval-love-story",
-      "publishedAt": "2026-12-19T05:46:50.000Z",
-      "sport": "cricket",
+      "id": "football-https-www-espn-com-soccer-story-id-50825533-transfer-rumors-news-arsenal-man-uni",
+      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
+      "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
+      "publishedAt": "2026-12-19T12:48:00.000Z",
+      "sport": "football",
       "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567682-html",
+      "title": "India opt to bat in Cape Town's first women's ODI in 17 years",
+      "summary": "Both teams were unchanged for the second ODI, with India 1-0 up in the three-match series",
+      "url": "https://www.cricinfo.com/ci/content/story/1567682.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T12:35:30.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50819852-thomas-frank-crystal-palace-fixture-",
+      "title": "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
+      "summary": "Crystal Palace boss Thomas Frank said he was \"irritated and angry\" in a sarcastic rant against fixture congestion following his side's progress in the Carabao Cup.",
+      "url": "https://www.espn.com/soccer/story/_/id/50819852/thomas-frank-crystal-palace-fixture-congestion",
+      "publishedAt": "2026-12-19T12:24:17.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567607-html",
+      "title": "Middlesex fined after former chief executive found guilty of misconduct",
+      "summary": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T11:40:54.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567670-html",
+      "title": "Lhuan-dre Pretorius to bat despite fracturing thumb",
+      "summary": "Cricket South Africa statement confirms he won't field for the remainder of the match",
+      "url": "https://www.cricinfo.com/ci/content/story/1567670.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T11:38:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567665-html",
+      "title": "Ponting: 'Jansen left us in the lurch'",
+      "summary": "PBKS head coach also said they are looking at Chaudhary as cover for Stoinis, who has suffered a hamstring injury",
+      "url": "https://www.cricinfo.com/ci/content/story/1567665.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T11:10:37.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567664-html",
+      "title": "Joe Root fifty builds big lead for England",
+      "summary": "Despite taking three wickets on third morning, SA face huge task to avoid defeat",
+      "url": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T10:30:53.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567605-html",
+      "title": "Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
+      "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+      "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T09:21:15.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567624-html",
-      "title": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance",
-      "summary": "At tea on day three, Australia were seven down and trailed by 94 runs",
+      "title": "Nathan Smith five-for puts NZ ahead despite Head's 151 and Inglis' 99",
+      "summary": "Smith and Michael Rae shared nine wickets to give New Zealand a 21-run first-innings lead",
       "url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T05:35:40.000Z",
+      "publishedAt": "2026-12-19T08:43:20.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567632-html",
-      "title": "Owen and Meredith likely to miss rest of the BBL through injury",
-      "summary": "Mitchell Owen suffered an ankle injury while Riley Meredith injured his shoulder during Hobart Hurricanes' first BBL game of the season, against Brisbane Heat",
-      "url": "https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T05:00:29.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567650-html",
+      "title": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis",
+      "summary": "Sri Lanka have left out Avishka Fernando for the ODI series decider in Ahmedabad, while India are fielding the same XI as the previous match, which they won",
+      "url": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T08:22:34.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50823302-ilt20-qualifier-2-akeal-hosein-perf",
-      "title": "Low-key Akeal Hosein's high-impact support act",
-      "summary": "Alzarri Joseph was Gulf Giants' bowling star in Qualifier 2 against Dubai Capitals but Akeal Hosein's 3 for 13 played a huge role in putting his team in the ILT20 final",
-      "url": "https://www.espn.com/cricket/story/_/id/50823302/ilt20-qualifier-2-akeal-hosein-perfect-support-act-alzarri-joseph-gulf-giants",
-      "publishedAt": "2026-12-19T03:00:59.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-video-clip-id-50821440-will-nusa-end-arsenal-psg",
@@ -57,42 +111,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50820150-eng-vs-sa-tests-plans-come-together",
-      "title": "Plans come together for England's bowlers as Fleming's personal touch pays off",
-      "summary": "One day  is no proof of a new dawn, but the meticulous nature of England's success bore the coach's hallmark",
-      "url": "https://www.espn.com/cricket/story/_/id/50820150/eng-vs-sa-tests-plans-come-together-england-bowlers-fleming-personal-touch-pays-off",
-      "publishedAt": "2026-12-18T21:10:44.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50819852-thomas-frank-crystal-palace-fixture-",
-      "title": "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
-      "summary": "Crystal Palace boss Thomas Frank said he was \"irritated and angry\" in a sarcastic rant against fixture congestion following his side's progress in the Carabao Cup.",
-      "url": "https://www.espn.com/soccer/story/_/id/50819852/thomas-frank-crystal-palace-fixture-congestion",
-      "publishedAt": "2026-12-18T18:52:36.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567607-html",
-      "title": "Middlesex fined after former chief executive found guilty of misconduct",
-      "summary": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
-      "url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T18:23:50.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50819653-eng-vs-sa-tests-sonny-baker-looks-f",
-      "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
-      "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
-      "url": "https://www.espn.com/cricket/story/_/id/50819653/eng-vs-sa-tests-sonny-baker-looks-forward-ipl-learnings-ahead-2027-ashes",
-      "publishedAt": "2026-12-18T18:15:17.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50819445-gary-oneil-ipswich",
       "title": "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
       "summary": "Gary O'Neil has insisted Ipswich are \"together and united\" despite heightened speculation over his future this week.",
@@ -100,15 +118,6 @@
       "publishedAt": "2026-12-18T17:43:30.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567542-html",
-      "title": "England in control after Baker spearheads ruthless bowling display",
-      "summary": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
-      "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T17:20:32.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50817840-trey-nyoni-liverpool-breakout-season",
@@ -134,15 +143,6 @@
       "summary": "Mikel Arteta has warned that Manchester United remain \"very dangerous\" and said he believed they will avoid relegation from the Premier League.",
       "url": "https://www.espn.com/soccer/story/_/id/50818573/mikel-arteta-man-united-arsenal",
       "publishedAt": "2026-12-18T15:39:35.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50818665-manchester-united-relegated-premier-le",
-      "title": "Arteta: Manchester United won't be relegated from the Premier League",
-      "summary": "Mikel Arteta backs Mauricio Pochettino to lift Man United out of the relegation zone.",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "publishedAt": "2026-12-18T15:32:27.000Z",
       "sport": "football",
       "source": "ESPN"
     }
