@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-19T01:01:18.840Z",
+  "generatedAt": "2026-12-19T06:44:05.560Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50824799-aus-vs-nz-2nd-test-wtc-new-chapter-",
+      "title": "Travis Head adds fresh chapter to his love story with Adelaide Oval",
+      "summary": "It was Travis Head's fifth century in consecutive Test matches in Adelaide and it's hard to argue that he hasn't solved one of Australia's problem positions in the process",
+      "url": "https://www.espn.com/cricket/story/_/id/50824799/aus-vs-nz-2nd-test-wtc-new-chapter-added-travis-head-adelaide-oval-love-story",
+      "publishedAt": "2026-12-19T05:46:50.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567624-html",
+      "title": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance",
+      "summary": "At tea on day three, Australia were seven down and trailed by 94 runs",
+      "url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T05:35:40.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567632-html",
+      "title": "Owen and Meredith likely to miss rest of the BBL through injury",
+      "summary": "Mitchell Owen suffered an ankle injury while Riley Meredith injured his shoulder during Hobart Hurricanes' first BBL game of the season, against Brisbane Heat",
+      "url": "https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T05:00:29.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50823302-ilt20-qualifier-2-akeal-hosein-perf",
+      "title": "Low-key Akeal Hosein's high-impact support act",
+      "summary": "Alzarri Joseph was Gulf Giants' bowling star in Qualifier 2 against Dubai Capitals but Akeal Hosein's 3 for 13 played a huge role in putting his team in the ILT20 final",
+      "url": "https://www.espn.com/cricket/story/_/id/50823302/ilt20-qualifier-2-akeal-hosein-perfect-support-act-alzarri-joseph-gulf-giants",
+      "publishedAt": "2026-12-19T03:00:59.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50821440-will-nusa-end-arsenal-psg",
       "title": "Will Nusa end up at Arsenal or PSG?",
@@ -48,15 +84,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50819785-shreyanka-patil-interview-everythin",
-      "title": "Shreyanka Patil: 'If everything always goes well, there's no fun in that'",
-      "summary": "After injuries and an India snub, she has bounced back with a prolific domestic season, determined to become a more impactful allrounder and reclaim her place in the national side",
-      "url": "https://www.espn.com/cricket/story/_/id/50819785/shreyanka-patil-interview-everything-goes-well-there-no-fun-that",
-      "publishedAt": "2026-12-18T18:23:39.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50819653-eng-vs-sa-tests-sonny-baker-looks-f",
       "title": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
       "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
@@ -93,30 +120,12 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50818909-aiden-markram-dip-sums-south-africa",
-      "title": "Markram dip sums up South Africa's struggles",
-      "summary": "WTC final heroics are a long way in the rearview mirror and there may soon be a call to make",
-      "url": "https://www.espn.com/cricket/story/_/id/50818909/aiden-markram-dip-sums-south-africa-struggles",
-      "publishedAt": "2026-12-18T17:02:40.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50818820-roberto-de-zerbi-mateus-fernandes-to",
       "title": "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'",
       "summary": "Roberto De Zerbi has played down suggestions of an issue with Tottenham's £85 million ($108.6m) signing Mateus Fernandes but urged the midfielder to show more \"personality\" to win a regular starting berth.",
       "url": "https://www.espn.com/soccer/story/_/id/50818820/roberto-de-zerbi-mateus-fernandes-tottenham",
       "publishedAt": "2026-12-18T16:20:01.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50818659-psl-2027-chapman-stays-united-turne",
-      "title": "Chapman stays with United; Turner retained as Sultans captain",
-      "summary": "Chapman struck a one-year deal worth PKR 7 crore as a direct signing with Islamabad United",
-      "url": "https://www.espn.com/cricket/story/_/id/50818659/psl-2027-chapman-stays-united-turner-retained-sultans-captain",
-      "publishedAt": "2026-12-18T15:39:58.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -136,15 +145,6 @@
       "publishedAt": "2026-12-18T15:32:27.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567596-html",
-      "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-      "summary": "Todd Greenberg says \"no doubt there'll be more of this coming. We have to be attuned to it.\"",
-      "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-18T15:07:04.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
