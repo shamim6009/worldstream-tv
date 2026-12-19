@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-19T20:28:03.415Z",
+  "generatedAt": "2026-12-19T23:20:12.177Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50831421-maresca-blame-donnarumma-mistakes",
+      "title": "Leboeuf: Maresca is to blame for Donnarumma's mistakes",
+      "summary": "ESPN FC crew react to Manchester City's 2-1 victory over Hull City in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50831421/maresca-blame-donnarumma-mistakes",
+      "publishedAt": "2026-12-19T23:01:55.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50825838-mikel-arteta-arsenal-man-united-poch",
+      "title": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino",
+      "summary": "Mikel Arteta, the Premier League's longest-serving boss, began life at Arsenal in a similar situation as Mauricio Pochettino now faces at Man United.",
+      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
+      "publishedAt": "2026-12-19T22:45:39.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50830866-cody-gakpo-silky-double-lifts-liverpoo",
+      "title": "Cody Gakpo's silky double lifts Liverpool over Spurs",
+      "summary": "Cody Gakpo scores both the opening and winning goal for Liverpool as the Reds down Tottenham 2-1 to remain in the title picture.",
+      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
+      "publishedAt": "2026-12-19T22:10:22.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50828949-liverpool-tottenham-premier-league-c",
+      "title": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
+      "summary": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
+      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+      "publishedAt": "2026-12-19T22:07:20.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50830177-cody-gakpo-liverpool-andoni-iraola-s",
+      "title": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
+      "summary": "Andoni Iraola praised Cody Gakpo after the Liverpool forward proved the scourge of Tottenham once again.",
+      "url": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
+      "publishedAt": "2026-12-19T21:22:32.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50829920-tottenham-penalty-liverpool-roberto-",
+      "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+      "summary": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
+      "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
+      "publishedAt": "2026-12-19T20:55:22.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50829575-nicol-unhappy-liverpool-forwards-victo",
       "title": "Nicol unhappy with Liverpool's forwards despite victory vs. Tottenham",
@@ -30,47 +84,11 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50829150-cody-gakpo-liverpool-tottenham",
-      "title": "Cody Gakpo scores twice against Tottenham, sends Liverpool third",
-      "summary": "Cody Gakpo struck twice to steer Liverpool to a 2-1 win against Tottenham Hotspur on Saturday at Anfield.",
-      "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-      "publishedAt": "2026-12-19T19:49:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50799948-premier-league-live-update-liverpool",
       "title": "Premier League recap: Liverpool beat Spurs 2-1; Pulisic's 50th Milan goal",
       "summary": "Cody Gakpo scored twice as Liverpool defeated Tottenham 2-1, Man City hung on to beat Hull 2-1 with an Erling Haaland brace, and Christian Pulisic scored his 50th goal for AC Milan.",
       "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
       "publishedAt": "2026-12-19T19:36:52.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50828609-enzo-maresca-gianluigi-donnarumma-er",
-      "title": "Gianluigi Donnarumma backed by Man City boss despite leaving him 'shaking'",
-      "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error in the 2-1 win over Hull City.",
-      "url": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
-      "publishedAt": "2026-12-19T19:20:50.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50829128-maresca-backs-donnarumma-howler-hull",
-      "title": "Maresca backs Donnarumma after howler against Hull",
-      "summary": "Enzo Maresca defends Gianluigi Donnarumma after the Manchester City goalkeeper's mistake against Hull in their 2-1 win.",
-      "url": "https://www.espn.com/video/clip/_/id/50829128/maresca-backs-donnarumma-howler-hull",
-      "publishedAt": "2026-12-19T19:19:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50828972-alex-scott-injury-bournemouth-marco-",
-      "title": "Alex Scott head injury not a 'big concern' - Bournemouth boss",
-      "summary": "Bournemouth boss Marco Rose has played down Alex Scott's head injury following a frustrating 1-1 Premier League draw with Coventry.",
-      "url": "https://www.espn.com/soccer/story/_/id/50828972/alex-scott-injury-bournemouth-marco-rose",
-      "publishedAt": "2026-12-19T19:03:15.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -126,24 +144,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50828249/ind-vs-sl-prince-shubman-gill-king-virat-kohli-perfect-sync-ahmedabad-double-act",
       "publishedAt": "2026-12-19T17:45:50.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "publishedAt": "2026-12-18T11:07:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50779589-harry-kane-champions-league-nations-",
-      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
-      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
-      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
-      "publishedAt": "2026-12-14T13:41:43.000Z",
-      "sport": "football",
       "source": "ESPN"
     }
   ]
