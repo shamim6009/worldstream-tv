@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-18T21:36:41.360Z",
+  "generatedAt": "2026-12-19T01:01:18.840Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50821440-will-nusa-end-arsenal-psg",
+      "title": "Will Nusa end up at Arsenal or PSG?",
+      "summary": "The FC TV crew react to Antonio Nusa being linked to Arsenal and Paris Saint Germain in the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
+      "publishedAt": "2026-12-18T23:03:32.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50816453-transfer-rumors-news-arsenal-winger-",
+      "title": "Transfer rumors, news: Spurs could move for former Juventus striker Vlahovic",
+      "summary": "Tottenham Hotspur are considering a deal for Dusan Vlahovic, who now plies his trade in Turkiye. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "publishedAt": "2026-12-18T22:28:17.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50820150-eng-vs-sa-tests-plans-come-together",
       "title": "Plans come together for England's bowlers as Fleming's personal touch pays off",
@@ -93,15 +111,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50818148-timothee-chalamet-levi-colwill-chels",
-      "title": "Timothée Chalamet tells Levi Colwill: Football heartbreak led to acting career",
-      "summary": "Actor Timothee Chalamet has shed light on his youth football career in an interview with Levi Colwill, telling the Chelsea defender that the experience gave him a \"hunger\" for performing.",
-      "url": "https://www.espn.com/soccer/story/_/id/50818148/timothee-chalamet-levi-colwill-chelsea",
-      "publishedAt": "2026-12-18T15:56:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50818659-psl-2027-chapman-stays-united-turne",
       "title": "Chapman stays with United; Turner retained as Sultans captain",
       "summary": "Chapman struck a one-year deal worth PKR 7 crore as a direct signing with Islamabad United",
@@ -125,15 +134,6 @@
       "summary": "Mikel Arteta backs Mauricio Pochettino to lift Man United out of the relegation zone.",
       "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
       "publishedAt": "2026-12-18T15:32:27.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50816453-transfer-rumors-news-arsenal-winger-",
-      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-      "summary": "Arsenal have turned to other targets as RB Leipzig aren't willing to let winger Antonio Nusa leave in January. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
-      "publishedAt": "2026-12-18T15:10:42.000Z",
       "sport": "football",
       "source": "ESPN"
     },
