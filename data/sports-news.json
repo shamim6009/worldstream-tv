@@ -1,40 +1,112 @@
 {
-  "generatedAt": "2026-12-19T17:29:26.709Z",
+  "generatedAt": "2026-12-19T20:28:03.415Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50827833-erling-haaland-man-city-hull-arsenal",
-      "title": "Erling Haaland scores twice to beat Hull, Man City put pressure on leaders Arsenal",
-      "summary": "Erling Haaland scored twice to help Manchester City to a 2-1 win against Hull City on Saturday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal",
-      "publishedAt": "2026-12-19T17:28:23.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50829575-nicol-unhappy-liverpool-forwards-victo",
+      "title": "Nicol unhappy with Liverpool's forwards despite victory vs. Tottenham",
+      "summary": "ESPN FC's Mark Donaldson is joined by Steve Nicol to react to Liverpool's 2-1 victory over Tottenham in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50829575/nicol-unhappy-liverpool-forwards-victory-vs-tottenham",
+      "publishedAt": "2026-12-19T20:17:25.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567738-html",
+      "title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+      "summary": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
+      "url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T20:09:19.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50828555-joe-root-channels-sachin-tendulkar-",
+      "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+      "summary": "England captain plays with discipline until ton is done",
+      "url": "https://www.espn.com/cricket/story/_/id/50828555/joe-root-channels-sachin-tendulkar-memories-grandad-century",
+      "publishedAt": "2026-12-19T19:58:36.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50829150-cody-gakpo-liverpool-tottenham",
+      "title": "Cody Gakpo scores twice against Tottenham, sends Liverpool third",
+      "summary": "Cody Gakpo struck twice to steer Liverpool to a 2-1 win against Tottenham Hotspur on Saturday at Anfield.",
+      "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
+      "publishedAt": "2026-12-19T19:49:23.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50799948-premier-league-live-update-liverpool",
-      "title": "Premier League live updates: Liverpool host Spurs; Man City beat Hull; more",
-      "summary": "",
+      "title": "Premier League recap: Liverpool beat Spurs 2-1; Pulisic's 50th Milan goal",
+      "summary": "Cody Gakpo scored twice as Liverpool defeated Tottenham 2-1, Man City hung on to beat Hull 2-1 with an Erling Haaland brace, and Christian Pulisic scored his 50th goal for AC Milan.",
       "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-      "publishedAt": "2026-12-19T17:27:10.000Z",
+      "publishedAt": "2026-12-19T19:36:52.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50827554-antonee-robinson-usmnt-fulham-leeds",
-      "title": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
-      "summary": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
-      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
-      "publishedAt": "2026-12-19T17:04:08.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50828609-enzo-maresca-gianluigi-donnarumma-er",
+      "title": "Gianluigi Donnarumma backed by Man City boss despite leaving him 'shaking'",
+      "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error in the 2-1 win over Hull City.",
+      "url": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
+      "publishedAt": "2026-12-19T19:20:50.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567721-html",
-      "title": "Kohli: 'I got into a template where I just wanted to rotate strike'",
-      "summary": "Kohli said his 57th ODI hundred was not his most fluent innings but he was happy to get the job done",
-      "url": "https://www.cricinfo.com/ci/content/story/1567721.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T16:58:52.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50829128-maresca-backs-donnarumma-howler-hull",
+      "title": "Maresca backs Donnarumma after howler against Hull",
+      "summary": "Enzo Maresca defends Gianluigi Donnarumma after the Manchester City goalkeeper's mistake against Hull in their 2-1 win.",
+      "url": "https://www.espn.com/video/clip/_/id/50829128/maresca-backs-donnarumma-howler-hull",
+      "publishedAt": "2026-12-19T19:19:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50828972-alex-scott-injury-bournemouth-marco-",
+      "title": "Alex Scott head injury not a 'big concern' - Bournemouth boss",
+      "summary": "Bournemouth boss Marco Rose has played down Alex Scott's head injury following a frustrating 1-1 Premier League draw with Coventry.",
+      "url": "https://www.espn.com/soccer/story/_/id/50828972/alex-scott-injury-bournemouth-marco-rose",
+      "publishedAt": "2026-12-19T19:03:15.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567733-html",
+      "title": "'We've waited so long for a player like this' - SA coach on Marques Ackerman",
+      "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
+      "url": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T18:42:54.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50828729-ind-vs-sl-stats-shubman-gill-racks-",
+      "title": "Stats - Shubman Gill racks up runs and records in Ahmedabad",
+      "summary": "Gill and Kohli also put up the highest partnership in an ODI chase for India",
+      "url": "https://www.espn.com/cricket/story/_/id/50828729/ind-vs-sl-stats-shubman-gill-racks-runs-records-ahmedabad",
+      "publishedAt": "2026-12-19T18:19:50.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50828432-ind-vs-sl-3rd-odi-dasun-shanaka-con",
+      "title": "Shanaka's consistency finally matches his talent",
+      "summary": "Since his comeback to the ODI side, he has plundered 271 runs at an average of 54.20 and a strike rate of 142.63",
+      "url": "https://www.espn.com/cricket/story/_/id/50828432/ind-vs-sl-3rd-odi-dasun-shanaka-consistency-matches-talent",
+      "publishedAt": "2026-12-19T18:00:17.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567729-html",
+      "title": "Head: No franchise cricket for next ten months",
+      "summary": "His name has been floated as a potential target for the PSL's ongoing recruitment drive this week",
+      "url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T17:56:42.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
@@ -43,72 +115,18 @@
       "title": "Gill and Kohli hit tons as India sew up series",
       "summary": "Gill and Kohli forged an unbroken 273-run stand in dramatically improved batting conditions in the night",
       "url": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T16:34:08.000Z",
+      "publishedAt": "2026-12-19T17:48:43.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567664-html",
-      "title": "Marques Ackerman dares to dream after Joe Root ton sets lofty target",
-      "summary": "Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
-      "url": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T16:25:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50826025-lhuan-dre-pretorius-fractures-thumb",
-      "title": "Lhuan-dre Pretorius to bat despite fracturing thumb",
-      "summary": "Cricket South Africa statement confirms he won't field for the remainder of the match",
-      "url": "https://www.espn.com/cricket/story/_/id/50826025/lhuan-dre-pretorius-fractures-thumb-bat",
-      "publishedAt": "2026-12-19T16:08:41.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50828249-ind-vs-sl-prince-shubman-gill-king-",
+      "title": "Like King, like Prince? Gill and Kohli in perfect sync in Ahmedabad double act",
+      "summary": "Gill has spent much of his career being compared to Kohli, and on Saturday, the similarities on the field - and a little bit off it - were impossible to miss",
+      "url": "https://www.espn.com/cricket/story/_/id/50828249/ind-vs-sl-prince-shubman-gill-king-virat-kohli-perfect-sync-ahmedabad-double-act",
+      "publishedAt": "2026-12-19T17:45:50.000Z",
       "sport": "cricket",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567717-html",
-      "title": "Harmanpreet narrowly misses ton as India race to 366",
-      "summary": "Mandhana, Shafali and Ghosh scored brisk fifties to help India post their fourth-highest total in women's ODIs",
-      "url": "https://www.cricinfo.com/ci/content/story/1567717.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T15:55:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50827240-yoane-wissa-brentford-newcastle",
-      "title": "Yoane Wissa's attempt to prod Brentford fans backfires spectacularly",
-      "summary": "Yoane Wissa's attempt to annoy the fans of his former club badly backfired.",
-      "url": "https://www.espn.com/soccer/story/_/id/50827240/yoane-wissa-brentford-newcastle",
-      "publishedAt": "2026-12-19T15:32:31.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50826181-sa-vs-ind-women-india-opt-bat-cape-",
-      "title": "India opt to bat in Cape Town's first women's ODI in 17 years",
-      "summary": "Both teams were unchanged for the second ODI, with India 1-0 up in the three-match series",
-      "url": "https://www.espn.com/cricket/story/_/id/50826181/sa-vs-ind-women-india-opt-bat-cape-town-first-women-odi-17-years",
-      "publishedAt": "2026-12-19T14:50:18.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567702-html",
-      "title": "Graeme Cremer retires from all forms of cricket at 40",
-      "summary": "Cremer hopes \"to be in a position where I can help them grow Zimbabwean cricket to even greater heights\"",
-      "url": "https://www.cricinfo.com/ci/content/story/1567702.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T14:11:04.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567624-html",
-      "title": "Nathan Smith five-for puts NZ ahead despite Head's 151 and Inglis' 99",
-      "summary": "Smith and Michael Rae shared nine wickets to give New Zealand a 21-run first-innings lead",
-      "url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-19T13:39:41.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
@@ -125,24 +143,6 @@
       "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
       "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
       "publishedAt": "2026-12-14T13:41:43.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50741954-champions-league-arsenal-bayern-muni",
-      "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
-      "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-      "publishedAt": "2026-12-10T19:12:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50740297-mbappe-goal-arsenal-real-madrid-cham",
-      "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
-      "summary": "Real Madrid coach José Mourinho described Kylian Mbappé's stunning second goal in his side's 4-2 Champions League win over Arsenal as \"crazy.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
-      "publishedAt": "2026-12-10T18:20:47.000Z",
       "sport": "football",
       "source": "ESPN"
     }
