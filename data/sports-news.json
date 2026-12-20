@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-19T23:20:12.177Z",
+  "generatedAt": "2026-12-20T02:07:59.207Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567723-html",
+      "title": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+      "summary": "The ACA also reviewed his IPL contract and concluded he was free to pursue an opportunity elsewhere",
+      "url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-19T23:28:04.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50831421-maresca-blame-donnarumma-mistakes",
       "title": "Leboeuf: Maresca is to blame for Donnarumma's mistakes",
@@ -39,6 +48,15 @@
       "source": "ESPN"
     },
     {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50828555-joe-root-channels-sachin-tendulkar-",
+      "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
+      "summary": "England captain plays with discipline until ton is done",
+      "url": "https://www.espn.com/cricket/story/_/id/50828555/joe-root-channels-sachin-tendulkar-memories-grandad-century",
+      "publishedAt": "2026-12-19T21:37:03.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
       "id": "football-https-www-espn-com-soccer-story-id-50830177-cody-gakpo-liverpool-andoni-iraola-s",
       "title": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
       "summary": "Andoni Iraola praised Cody Gakpo after the Liverpool forward proved the scourge of Tottenham once again.",
@@ -73,15 +91,6 @@
       "publishedAt": "2026-12-19T20:09:19.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50828555-joe-root-channels-sachin-tendulkar-",
-      "title": "Joe Root channels Sachin Tendulkar and memories of grandad in emotional century",
-      "summary": "England captain plays with discipline until ton is done",
-      "url": "https://www.espn.com/cricket/story/_/id/50828555/joe-root-channels-sachin-tendulkar-memories-grandad-century",
-      "publishedAt": "2026-12-19T19:58:36.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50799948-premier-league-live-update-liverpool",
@@ -136,15 +145,6 @@
       "publishedAt": "2026-12-19T17:48:43.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50828249-ind-vs-sl-prince-shubman-gill-king-",
-      "title": "Like King, like Prince? Gill and Kohli in perfect sync in Ahmedabad double act",
-      "summary": "Gill has spent much of his career being compared to Kohli, and on Saturday, the similarities on the field - and a little bit off it - were impossible to miss",
-      "url": "https://www.espn.com/cricket/story/_/id/50828249/ind-vs-sl-prince-shubman-gill-king-virat-kohli-perfect-sync-ahmedabad-double-act",
-      "publishedAt": "2026-12-19T17:45:50.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     }
   ]
 }
