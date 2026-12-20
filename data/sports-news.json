@@ -1,22 +1,67 @@
 {
-  "generatedAt": "2026-12-20T19:28:07.779Z",
+  "generatedAt": "2026-12-20T22:41:19.980Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50841428-arsenal-keep-man-united-bottom-table-c",
+      "title": "Arsenal keep Man United bottom of the table at Christmas",
+      "summary": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
+      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
+      "publishedAt": "2026-12-20T22:08:46.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50839496-mauricio-pochettino-man-united-releg",
+      "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
+      "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
+      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+      "publishedAt": "2026-12-20T22:02:48.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50839275-bruno-fernandes-man-united-relegatio",
+      "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
+      "summary": "Bruno Fernandes said relegation \"won't happen to Manchester United\" despite the 20-time English champions dropping to the bottom of the Premier League.",
+      "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+      "publishedAt": "2026-12-20T21:27:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50840730-bottom-christmas-disaster-man-united",
+      "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
+      "summary": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
+      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+      "publishedAt": "2026-12-20T21:22:24.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50816620-ipswich-sack-gary-oneil-premier-leag",
+      "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
+      "summary": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
+      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+      "publishedAt": "2026-12-20T20:16:51.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50839437-manchester-united-lose-arsenal-botto",
+      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
+      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+      "publishedAt": "2026-12-20T20:01:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50839234-man-united-feel-hard-done-arsenal-defe",
       "title": "Hislop: Man United will feel 'hard done by' in Arsenal defeat",
       "summary": "Shaka Hislop reacts to Manchester United's comeback efforts after falling to a 3-2 defeat against Premier League leaders Arsenal.",
       "url": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
       "publishedAt": "2026-12-20T19:17:26.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50838438-manchester-united-premier-league-bot",
-      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-      "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-      "publishedAt": "2026-12-20T19:06:24.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -45,33 +90,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50838961/slow-starts-costing-south-africa-seek-series-fightback",
       "publishedAt": "2026-12-20T18:32:53.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
-      "title": "VAR review: Man United fortunate to get penalty decision in defeat at Arsenal",
-      "summary": "Arsenal hung on for a 3-2 win over Manchester United on Sunday, but only a poor penalty decision kept the Red Devils that close to the league leaders.",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "publishedAt": "2026-12-20T18:26:16.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50801001-premier-league-live-updates-arsenal-",
-      "title": "Premier League recap: Arsenal's win keeps Man United bottom of the table",
-      "summary": "Arsenal's 3-2 win over Man United ensures the Red Devils will spend Christmas propping up the Premier League table. Relive all the action with ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
-      "publishedAt": "2026-12-20T18:26:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50838835-ipswich-premier-league-record-clean-",
-      "title": "Unwanted Premier League record broken for games without a clean sheet",
-      "summary": "Ipswich made history for the wrong reasons as a 4-0 hammering at Brighton ensured they will spend Christmas in the relegation zone.",
-      "url": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
-      "publishedAt": "2026-12-20T18:17:29.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -125,24 +143,6 @@
       "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
       "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
       "publishedAt": "2026-12-18T11:07:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50779589-harry-kane-champions-league-nations-",
-      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
-      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
-      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
-      "publishedAt": "2026-12-14T13:41:43.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50741954-champions-league-arsenal-bayern-muni",
-      "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
-      "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-      "publishedAt": "2026-12-10T19:12:32.000Z",
       "sport": "football",
       "source": "ESPN"
     }
