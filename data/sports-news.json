@@ -1,7 +1,70 @@
 {
-  "generatedAt": "2026-12-21T01:49:41.997Z",
+  "generatedAt": "2026-12-21T08:24:34.884Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567888-html",
+      "title": "Injured Pretorius out for six weeks, to miss first half of SA20",
+      "summary": "Pretorius will undergo surgery on Monday and will need around six weeks to make a complete recovery",
+      "url": "https://www.cricinfo.com/ci/content/story/1567888.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T07:34:03.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567875-html",
+      "title": "Green and Melie Kerr hammer Bangladesh to give New Zealand ODI series",
+      "summary": "Bangladesh were never in the contest in the second ODI, putting up just 194 for 9 and then seeing the total being overhauled with 73 balls left in the 46-overs-a-side game",
+      "url": "https://www.cricinfo.com/ci/content/story/1567875.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T07:05:40.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567849-html",
+      "title": "Australia need 163 runs in final session as Smith nears long-awaited fifty",
+      "summary": "A draw loom as the likeliest result in Adelaide with New Zealand seven strikes away from victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T05:33:16.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567873-html",
+      "title": "Hamstring injury sidelines Shardul Thakur from Vijay Hazare Trophy",
+      "summary": "Allrounder Sairaj Patil has replaced Shardul Thakur in Mumbai's Vijay Hazare Trophy squad, while Suryakumar Yadav has linked up with the team",
+      "url": "https://www.cricinfo.com/ci/content/story/1567873.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T05:16:03.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567851-html",
+      "title": "Umm-e-Hani and Tuba Hassan spin Pakistan to ODI series win",
+      "summary": "The low-scoring ODI series decider went Pakistan's way after West Indies collapsed against spin in a chase of just 210",
+      "url": "https://www.cricinfo.com/ci/content/story/1567851.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T04:58:43.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50845078-bbl-melbourne-renegades-michael-bra",
+      "title": "Bracewell is loving the freelance life but has the ODI World Cup 'on the radar'",
+      "summary": "\"It's a league that I've admired from a distance for a long time,\" Michael Bracewell says about his first season in the BBL, with Melbourne Renegades",
+      "url": "https://www.espn.com/cricket/story/_/id/50845078/bbl-melbourne-renegades-michael-bracewell-loving-freelance-life-wants-play-world-cups-too",
+      "publishedAt": "2026-12-21T04:18:09.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567843-html",
+      "title": "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
+      "summary": "The left-arm spinner has picked up a hamstring problem after fielding in Adelaide while Rocchiccioli hopes to be available for some part of the India series",
+      "url": "https://www.cricinfo.com/ci/content/story/1567843.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T01:54:57.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50841428-arsenal-keep-man-united-bottom-table-c",
       "title": "Arsenal keep Man United bottom of the table at Christmas",
@@ -71,69 +134,6 @@
       "summary": "Gulf Giants could only make 144 batting first and were beaten by 10 wickets in Dubai",
       "url": "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
       "publishedAt": "2026-12-20T18:55:46.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50838711-england-tick-all-boxes-hint-start-f",
-      "title": "England tick all the boxes to hint at start of fruitful union",
-      "summary": "Root and Fleming already keen to guard against complacency after one-sided win at the Wanderers",
-      "url": "https://www.espn.com/cricket/story/_/id/50838711/england-tick-all-boxes-hint-start-fruitful-union",
-      "publishedAt": "2026-12-20T18:49:02.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50838961-slow-starts-costing-south-africa-se",
-      "title": "Slow starts leave South Africa with too much to do",
-      "summary": "Temba Bavuma implores his players to jump out of the blocks to overcome 1-0 series deficit",
-      "url": "https://www.espn.com/cricket/story/_/id/50838961/slow-starts-costing-south-africa-seek-series-fightback",
-      "publishedAt": "2026-12-20T18:32:53.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50837857-joe-root-expects-response-south-afr",
-      "title": "Root expects 'response' from South Africa after first-Test thumping",
-      "summary": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
-      "url": "https://www.espn.com/cricket/story/_/id/50837857/joe-root-expects-response-south-africa-first-test-defeat",
-      "publishedAt": "2026-12-20T15:57:19.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50837687-tim-paine-highlights-psl-pay-dispar",
-      "title": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head",
-      "summary": "Reports suggest a US $15 million offer is on the table which prompted Sultans coach Tim Paine to point out the comparatively lower salaries being paid to Pakistan's own star players",
-      "url": "https://www.espn.com/cricket/story/_/id/50837687/tim-paine-highlights-psl-pay-disparity-multan-sultans-target-travis-head",
-      "publishedAt": "2026-12-20T15:30:14.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567792-html",
-      "title": "Atkinson, Robinson seal statement win for England",
-      "summary": "Tourists launch new era with 218-run victory inside four days at the Wanderers",
-      "url": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-20T15:01:38.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567817-html",
-      "title": "Perry becomes Australia's most prolific scorer with series-clinching ton",
-      "summary": "Litchfield tonned up and McGrath took a five-for as Samarawickrama's 109 went in vain",
-      "url": "https://www.cricinfo.com/ci/content/story/1567817.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-20T13:27:28.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567733-html",
-      "title": "'We've waited so long for a player like this' - Conrad on Ackerman",
-      "summary": "With hosts facing a 551 target, batter reels off 87-ball century to be 108 not out at stumps on day three",
-      "url": "https://www.cricinfo.com/ci/content/story/1567733.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-20T13:09:46.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
