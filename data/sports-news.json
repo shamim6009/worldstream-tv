@@ -1,148 +1,148 @@
 {
-  "generatedAt": "2026-12-21T08:24:34.884Z",
+  "generatedAt": "2026-12-21T18:06:01.690Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567888-html",
-      "title": "Injured Pretorius out for six weeks, to miss first half of SA20",
-      "summary": "Pretorius will undergo surgery on Monday and will need around six weeks to make a complete recovery",
-      "url": "https://www.cricinfo.com/ci/content/story/1567888.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T07:34:03.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50847456-sa-vs-eng-1st-test-marques-ackerman",
+      "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
+      "summary": "\"We don't have a choice. We've got to make sure that we win the next game to keep the series alive,\" Ackerman says after South Africa lost the first Test",
+      "url": "https://www.espn.com/cricket/story/_/id/50847456/sa-vs-eng-1st-test-marques-ackerman-talks-tough-wanderes-loss-england",
+      "publishedAt": "2026-12-21T17:17:42.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50847762-eng-vs-sa-tests-gus-atkinson-revels",
+      "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
+      "summary": "\"There are better relationships with people in higher positions,\" says fast bowler who promises to go \"all guns blazing\" in the second Test against South Africa",
+      "url": "https://www.espn.com/cricket/story/_/id/50847762/eng-vs-sa-tests-gus-atkinson-revels-new-ball-role-england-undergo-changing-guard",
+      "publishedAt": "2026-12-21T17:08:18.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567936-html",
+      "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
+      "summary": "Bedingham and Hermann saw the final day through after Thomas Rew and Vasconcelos' fifties for Lions",
+      "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T17:02:00.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567875-html",
-      "title": "Green and Melie Kerr hammer Bangladesh to give New Zealand ODI series",
-      "summary": "Bangladesh were never in the contest in the second ODI, putting up just 194 for 9 and then seeing the total being overhauled with 73 balls left in the 46-overs-a-side game",
-      "url": "https://www.cricinfo.com/ci/content/story/1567875.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T07:05:40.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50849053-man-city-jeremy-doku",
+      "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
+      "summary": "Manchester City winger Jérémy Doku has been ordered by a court to pay more than £1,000 in penalties after his car was caught speeding.",
+      "url": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
+      "publishedAt": "2026-12-21T16:36:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567933-html",
+      "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
+      "summary": "SL captain called 21-year-old Jayawardena as their \"next opener\", and highlighted spinners' experience in overseas leagues",
+      "url": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-21T15:55:42.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567849-html",
-      "title": "Australia need 163 runs in final session as Smith nears long-awaited fifty",
-      "summary": "A draw loom as the likeliest result in Adelaide with New Zealand seven strikes away from victory",
-      "url": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T05:33:16.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567873-html",
-      "title": "Hamstring injury sidelines Shardul Thakur from Vijay Hazare Trophy",
-      "summary": "Allrounder Sairaj Patil has replaced Shardul Thakur in Mumbai's Vijay Hazare Trophy squad, while Suryakumar Yadav has linked up with the team",
-      "url": "https://www.cricinfo.com/ci/content/story/1567873.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T05:16:03.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567851-html",
-      "title": "Umm-e-Hani and Tuba Hassan spin Pakistan to ODI series win",
-      "summary": "The low-scoring ODI series decider went Pakistan's way after West Indies collapsed against spin in a chase of just 210",
-      "url": "https://www.cricinfo.com/ci/content/story/1567851.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T04:58:43.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50845078-bbl-melbourne-renegades-michael-bra",
-      "title": "Bracewell is loving the freelance life but has the ODI World Cup 'on the radar'",
-      "summary": "\"It's a league that I've admired from a distance for a long time,\" Michael Bracewell says about his first season in the BBL, with Melbourne Renegades",
-      "url": "https://www.espn.com/cricket/story/_/id/50845078/bbl-melbourne-renegades-michael-bracewell-loving-freelance-life-wants-play-world-cups-too",
-      "publishedAt": "2026-12-21T04:18:09.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50848720-aus-v-nz-2nd-test-2026-27-glenn-phi",
+      "title": "Phillips provided the exceptional so New Zealand could do the unexpected",
+      "summary": "A direct hit paved the way for a rare and memorable win over Australia in Adelaide",
+      "url": "https://www.espn.com/cricket/story/_/id/50848720/aus-v-nz-2nd-test-2026-27-glenn-phillips-provided-exceptional-new-zealand-do-unexpected",
+      "publishedAt": "2026-12-21T15:31:41.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567843-html",
-      "title": "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
-      "summary": "The left-arm spinner has picked up a hamstring problem after fielding in Adelaide while Rocchiccioli hopes to be available for some part of the India series",
-      "url": "https://www.cricinfo.com/ci/content/story/1567843.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T01:54:57.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50847289-man-united-relegation-premier-league",
+      "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+      "summary": "Being bottom at Christmas doesn't mean Man United are finished; they can take more positives from the Arsenal defeat than the Gunners can. Plus: Juventus dent Roma's top-four hopes in Italy as Gab Marcotti recaps the weekend.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+      "publishedAt": "2026-12-21T15:28:20.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847429-manchester-united-transfers-wayne-ro",
+      "title": "Man United will struggle to attract new players in January - Wayne Rooney",
+      "summary": "Wayne Rooney and Alan Shearer said that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
+      "url": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
+      "publishedAt": "2026-12-21T15:15:57.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50848633-australia-year-batting-collapses-le",
+      "title": "Australia's Test ambitions in tatters after year of batting malfunctions",
+      "summary": "Steven Smith admitted Australia need to adapt quicker to challenging surfaces and play the long game",
+      "url": "https://www.espn.com/cricket/story/_/id/50848633/australia-year-batting-collapses-leaves-their-test-ambitions-tatters",
+      "publishedAt": "2026-12-21T15:08:51.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50841428-arsenal-keep-man-united-bottom-table-c",
-      "title": "Arsenal keep Man United bottom of the table at Christmas",
-      "summary": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "publishedAt": "2026-12-20T22:08:46.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50839496-mauricio-pochettino-man-united-releg",
-      "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
-      "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-      "publishedAt": "2026-12-20T22:02:48.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50839275-bruno-fernandes-man-united-relegatio",
-      "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
-      "summary": "Bruno Fernandes said relegation \"won't happen to Manchester United\" despite the 20-time English champions dropping to the bottom of the Premier League.",
-      "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
-      "publishedAt": "2026-12-20T21:27:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50840730-bottom-christmas-disaster-man-united",
-      "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
-      "summary": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
-      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-      "publishedAt": "2026-12-20T21:22:24.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50816620-ipswich-sack-gary-oneil-premier-leag",
-      "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-      "summary": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
-      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-      "publishedAt": "2026-12-20T20:16:51.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50839437-manchester-united-lose-arsenal-botto",
-      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-      "publishedAt": "2026-12-20T20:01:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50839234-man-united-feel-hard-done-arsenal-defe",
-      "title": "Hislop: Man United will feel 'hard done by' in Arsenal defeat",
-      "summary": "Shaka Hislop reacts to Manchester United's comeback efforts after falling to a 3-2 defeat against Premier League leaders Arsenal.",
-      "url": "https://www.espn.com/video/clip/_/id/50839234/man-united-feel-hard-done-arsenal-defeat",
-      "publishedAt": "2026-12-20T19:17:26.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567838-html",
-      "title": "Narine, Fletcher, Allen seal Abu Dhabi Knight Riders' first ILT20 title",
-      "summary": "Gulf Giants could only make 144 batting first and were beaten by 10 wickets in Dubai",
-      "url": "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-20T18:55:46.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50848292-ipl-2027-ben-stokes-appointed-kolka",
+      "title": "Ben Stokes to lead KKR in IPL 2027",
+      "summary": "Stokes has led only twice in T20 cricket, in the Hundred in 2021",
+      "url": "https://www.espn.com/cricket/story/_/id/50848292/ipl-2027-ben-stokes-appointed-kolkata-knight-riders-captain",
+      "publishedAt": "2026-12-21T15:01:22.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "publishedAt": "2026-12-18T11:07:23.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50848455-man-city-rayan-cherki-enzo-fernandez",
+      "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
+      "summary": "Enzo Maresca felt Manchester City's weekend victory over Hull demonstrated how Rayan Cherki and Enzo Fernández can operate in the same team.",
+      "url": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
+      "publishedAt": "2026-12-21T14:42:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50848488-wtc-scenarios-south-africa-take-hit",
+      "title": "WTC scenarios: South Africa take a hit, New Zealand make a move",
+      "summary": "Australia and India have a tough road ahead to make the WTC final next year",
+      "url": "https://www.espn.com/cricket/story/_/id/50848488/wtc-scenarios-south-africa-take-hit-new-zealand-make-move-india-tough-road-ahead",
+      "publishedAt": "2026-12-21T14:30:06.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50846543-transfer-rumors-news-bayern-man-unit",
+      "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
+      "summary": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "publishedAt": "2026-12-21T14:22:25.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847466-liverpool-milos-kerkez",
+      "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
+      "summary": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensive side of his game.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
+      "publishedAt": "2026-12-21T12:00:13.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "publishedAt": "2026-12-21T11:06:56.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847186-carlos-tevez-farewell-leo-messi-boca",
+      "title": "Recap Carlos Tevez's farewell as Lionel Messi leads star-studded tribute at La Bombonera",
+      "summary": "Carlos Tevez brought the curtain down on his long and incredibly successful professional career with a star-studded farewell game staged in Buenos Aires on Sunday evening.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
+      "publishedAt": "2026-12-21T10:42:09.000Z",
       "sport": "football",
       "source": "ESPN"
     }
