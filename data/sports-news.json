@@ -1,14 +1,68 @@
 {
-  "generatedAt": "2026-12-22T15:13:57.586Z",
+  "generatedAt": "2026-12-22T20:58:23.486Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50859316-eng-vs-sa-2nd-test-brook-becoming-m",
+      "title": "Brook becoming a man of moments after latest Wanderers lowlights",
+      "summary": "It's been a busy year, and there was logic in his approach, but first-Test failings echo familiar trend",
+      "url": "https://www.espn.com/cricket/story/_/id/50859316/eng-vs-sa-2nd-test-brook-becoming-man-moments-latest-wanderers-lowlights",
+      "publishedAt": "2026-12-22T20:53:26.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568069-html",
+      "title": "Mandhana and Shafali star with tons as India blank SA 3-0",
+      "summary": "The pair powered India to 378, and South Africa never got close in the chase, succumbing to their second-biggest ODI loss at home",
+      "url": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T19:42:33.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50860087-eng-vs-sa-2nd-test-all-eyes-jansen-",
+      "title": "All eyes on Jansen, as small-town boy faces his big-time reckoning",
+      "summary": "Pressure on allrounder will be ramped up at Centurion, after worryingly off-colour display at the Wanderers",
+      "url": "https://www.espn.com/cricket/story/_/id/50860087/eng-vs-sa-2nd-test-all-eyes-jansen-small-town-boy-faces-big-reckoning",
+      "publishedAt": "2026-12-22T18:49:27.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50859793-axar-patel-taking-wickets-where-fin",
+      "title": "Axar Patel: the fingerspinner defying T20 logic",
+      "summary": "His T20I numbers have been exceptional even as the roles and responsibilities around him have kept changing",
+      "url": "https://www.espn.com/cricket/story/_/id/50859793/axar-patel-taking-wickets-where-fingerspinners-supposed-to",
+      "publishedAt": "2026-12-22T18:24:10.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568073-html",
+      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
+      "summary": "India bowlers came back well to restrict Sri Lanka to 168 for 8, following which Abhishek and Kishan made the chase look easy",
+      "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T17:15:02.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50855946-transfer-rumors-news-arsenal-fc-port",
       "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
       "summary": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "publishedAt": "2026-12-22T15:03:37.000Z",
+      "publishedAt": "2026-12-22T16:38:23.000Z",
       "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50858358-switch-hit-podcast-sa-vs-eng-master",
+      "title": "Switch Hit: Mastering the Bullring",
+      "summary": "England jumped into a 1-0 lead in Johannesburg. Alan Gardner hears from Matt Roller and Firdose Moonda about where it all went right for Root and Fleming (and disastrously wrong for SA)",
+      "url": "https://www.espn.com/cricket/story/_/id/50858358/switch-hit-podcast-sa-vs-eng-mastering-bullring",
+      "publishedAt": "2026-12-22T15:25:03.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -30,66 +84,12 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568047-html",
-      "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
-      "summary": "Sooryavanshi hit the fastest century in List A cricket last month and slots into the side at the expense of Sanju Samson, who was left out of the squad for this series against Sri Lanka",
-      "url": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-22T13:46:50.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50857035-sa-vs-ind-women-former-namibia-capt",
-      "title": "Former Namibia captain Yasmeen Khan debuts for SA as India bat",
-      "summary": "Apart from Yasmeen, South Africa also handed an ODI debut to opener Alexandra Candler",
-      "url": "https://www.espn.com/cricket/story/_/id/50857035/sa-vs-ind-women-former-namibia-captain-yasmeen-khan-debuts-sa-india-bat",
-      "publishedAt": "2026-12-22T13:36:29.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50857390-psl-2027-multan-sultans-retain-stev",
-      "title": "Multan Sultans retain Smith for USD 700,000 per season",
-      "summary": "It's a two-year deal with Sultans having the option to extend the deal for a third year",
-      "url": "https://www.espn.com/cricket/story/_/id/50857390/psl-2027-multan-sultans-retain-steve-smith-usd-700000-per-season",
-      "publishedAt": "2026-12-22T13:31:44.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567920-html",
-      "title": "India and Sri Lanka meet in Rajkot mismatch",
-      "summary": "India have been utterly dominant in T20Is while this is SL's weakest format",
-      "url": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-22T12:56:06.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50108021-man-city-charges-appeal-premier-leag",
       "title": "Man City charges: Appeal hearing ends, club awaits verdict",
       "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
       "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
       "publishedAt": "2026-12-22T12:22:53.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50855471-ind-vs-zim-ishan-kishan-line-lead-i",
-      "title": "Kishan in line to lead India in ODI series against Zimbabwe",
-      "summary": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
-      "url": "https://www.espn.com/cricket/story/_/id/50855471/ind-vs-zim-ishan-kishan-line-lead-india-vaibhav-sooryavanshi-set-odi-call-up",
-      "publishedAt": "2026-12-22T12:10:46.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50856206-ss-vs-mr-jake-fraser-mcgurk-smashes",
-      "title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
-      "summary": "Jake Fraser-McGurk shaved seven balls off the BBL record, and also became fourth in the list of fastest century-makers in all T20 cricket",
-      "url": "https://www.espn.com/cricket/story/_/id/50856206/ss-vs-mr-jake-fraser-mcgurk-smashes-32-ball-century-fastest-bbl-history",
-      "publishedAt": "2026-12-22T11:18:59.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
