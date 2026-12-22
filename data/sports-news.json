@@ -1,7 +1,70 @@
 {
-  "generatedAt": "2026-12-22T00:57:04.395Z",
+  "generatedAt": "2026-12-22T07:21:29.392Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567979-html",
+      "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
+      "summary": "MCG curator Matt Page is hoping to put last year's two-day Test pitch behind him and produce something like the five-day thriller in 2024",
+      "url": "https://www.cricinfo.com/ci/content/story/1567979.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T06:47:01.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567956-html",
+      "title": "Murphy called up for Boxing Day, Cummins confident of fitness",
+      "summary": "Murphy a chance to play his first Test in Australia while Lyon is overlooked again, with Konstas joining as cover for Renshaw and Carey",
+      "url": "https://www.cricinfo.com/ci/content/story/1567956.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T06:46:31.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567978-html",
+      "title": "Kishan in line to lead India in ODI series against Zimbabwe",
+      "summary": "Many regular players are set to attend a BCCI camp in Bengaluru, which will take place at the same time as the ODI series, ahead of the Border-Gavaskar Trophy series",
+      "url": "https://www.cricinfo.com/ci/content/story/1567978.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T06:25:56.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567920-html",
+      "title": "India and Sri Lanka meet in Rajkot mismatch",
+      "summary": "India have been utterly dominant in T20Is while this is SL's weakest format",
+      "url": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T05:30:11.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50853384-coach-andrew-mcdonald-defends-austr",
+      "title": "Coach Andrew McDonald defends Australia's fitness after 'perfect storm' of injuries",
+      "summary": "Head coach Andrew McDonald said he'd never experienced events like the fourth day in Adelaide",
+      "url": "https://www.espn.com/cricket/story/_/id/50853384/coach-andrew-mcdonald-defends-australia-fitness-perfect-storm-injuries",
+      "publishedAt": "2026-12-22T04:08:35.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50854427-ilt20-final-sunil-narine-leads-abu-",
+      "title": "Sunil Narine, the mystery that (still) cannot be solved",
+      "summary": "Sunil Narine's numbers in 2026 are in the never-before category, and he is now making it a habit of changing games in the powerplay, a phase he didn't operate in as often in the past",
+      "url": "https://www.espn.com/cricket/story/_/id/50854427/ilt20-final-sunil-narine-leads-abu-dhabi-knight-riders-first-title-beating-gulf-giants",
+      "publishedAt": "2026-12-22T03:42:58.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50853732-did-ben-duckett-emilio-gay-put-high",
+      "title": "Did Ben Duckett and Emilio Gay put on the highest opening stand for England in Johannesburg?",
+      "summary": "Also: what's the lowest completed Test innings in which no player scored a duck?",
+      "url": "https://www.espn.com/cricket/story/_/id/50853732/did-ben-duckett-emilio-gay-put-highest-opening-stand-england-johannesburg",
+      "publishedAt": "2026-12-22T02:12:20.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
       "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
@@ -57,39 +120,12 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50852284-murphy-called-boxing-day-konstas-fl",
-      "title": "Murphy called up for Boxing Day, Konstas flown in as batting cover",
-      "summary": "Murphy a chance to play his first Test in Australia while Lyon is overlooked again, with Konstas joining as cover for Renshaw and Carey",
-      "url": "https://www.espn.com/cricket/story/_/id/50852284/murphy-called-boxing-day-konstas-flown-batting-cover",
-      "publishedAt": "2026-12-21T23:59:31.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50851991-unai-emery-aston-villa-chelsea",
       "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
       "summary": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
       "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
       "publishedAt": "2026-12-21T23:57:47.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50851937-santner-joins-new-zealand-squad-mel",
-      "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
-      "summary": "Santner has not played since fracturing his right hand while batting in the final ODI against India on November 15",
-      "url": "https://www.espn.com/cricket/story/_/id/50851937/santner-joins-new-zealand-squad-melbourne-patel-heads-super-smash",
-      "publishedAt": "2026-12-21T23:56:12.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50848720-aus-v-nz-2nd-test-2026-27-glenn-phi",
-      "title": "Phillips did the exceptional so New Zealand could do the unexpected",
-      "summary": "A direct hit paved the way for a rare and memorable win over Australia in Adelaide",
-      "url": "https://www.espn.com/cricket/story/_/id/50848720/aus-v-nz-2nd-test-2026-27-glenn-phillips-provided-exceptional-new-zealand-do-unexpected",
-      "publishedAt": "2026-12-21T22:14:09.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -108,42 +144,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
       "publishedAt": "2026-12-21T20:21:06.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50847456-sa-vs-eng-1st-test-marques-ackerman",
-      "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
-      "summary": "\"We don't have a choice. We've got to make sure that we win the next game to keep the series alive,\" Ackerman says after South Africa lost the first Test",
-      "url": "https://www.espn.com/cricket/story/_/id/50847456/sa-vs-eng-1st-test-marques-ackerman-talks-tough-wanderes-loss-england",
-      "publishedAt": "2026-12-21T17:17:42.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50847762-eng-vs-sa-tests-gus-atkinson-revels",
-      "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
-      "summary": "\"There are better relationships with people in higher positions,\" says fast bowler who promises to go \"all guns blazing\" in the second Test against South Africa",
-      "url": "https://www.espn.com/cricket/story/_/id/50847762/eng-vs-sa-tests-gus-atkinson-revels-new-ball-role-england-undergo-changing-guard",
-      "publishedAt": "2026-12-21T17:08:18.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567933-html",
-      "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
-      "summary": "SL captain called 21-year-old Jayawardena as their \"next opener\", and highlighted spinners' experience in overseas leagues",
-      "url": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T15:55:42.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50848633-australia-year-batting-collapses-le",
-      "title": "Australia's Test ambitions in tatters after year of batting malfunctions",
-      "summary": "Steven Smith admitted Australia need to adapt quicker to challenging surfaces and play the long game",
-      "url": "https://www.espn.com/cricket/story/_/id/50848633/australia-year-batting-collapses-leaves-their-test-ambitions-tatters",
-      "publishedAt": "2026-12-21T15:08:51.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     }
   ]
