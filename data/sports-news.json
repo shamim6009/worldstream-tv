@@ -1,7 +1,115 @@
 {
-  "generatedAt": "2026-12-21T18:06:01.690Z",
+  "generatedAt": "2026-12-22T00:57:04.395Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
+      "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
+      "summary": "Aston Villa walked away with a 2-0 win at Chelsea, but it was a difficult night for referee John Brooks and VAR Paul Howard.",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "publishedAt": "2026-12-22T00:52:46.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851545-chelsea-transfer-failure-winter-wind",
+      "title": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
+      "summary": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
+      "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
+      "publishedAt": "2026-12-22T00:38:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567936-html",
+      "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
+      "summary": "Bedingham and Hermann saw the final day through after Thomas Rew and Vasconcelos' fifties for Lions",
+      "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T00:36:34.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50852699-will-man-united-comfortably-avoid-rele",
+      "title": "Will Man United comfortably avoid relegation?",
+      "summary": "Nedum Onuoha believes Manchester United will comfortably avoid relegation despite sitting bottom of the table at Christmas.",
+      "url": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
+      "publishedAt": "2026-12-22T00:19:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50852684-could-endrick-leave-real-madrid-januar",
+      "title": "Could Endrick leave Real Madrid in January?",
+      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "publishedAt": "2026-12-22T00:18:19.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50852659-chelsea-lack-clear-identity-alonso",
+      "title": "Robson: Chelsea still lack a clear identity under Alonso",
+      "summary": "Stewart Robson questions Chelsea's identity under Xabi Alonso after their 2-0 defeat to Aston Villa, arguing that the team's direction remains unclear.",
+      "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
+      "publishedAt": "2026-12-22T00:15:53.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50852284-murphy-called-boxing-day-konstas-fl",
+      "title": "Murphy called up for Boxing Day, Konstas flown in as batting cover",
+      "summary": "Murphy a chance to play his first Test in Australia while Lyon is overlooked again, with Konstas joining as cover for Renshaw and Carey",
+      "url": "https://www.espn.com/cricket/story/_/id/50852284/murphy-called-boxing-day-konstas-flown-batting-cover",
+      "publishedAt": "2026-12-21T23:59:31.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851991-unai-emery-aston-villa-chelsea",
+      "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
+      "summary": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "publishedAt": "2026-12-21T23:57:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50851937-santner-joins-new-zealand-squad-mel",
+      "title": "Santner joins New Zealand squad for Melbourne, Patel heads to Super Smash",
+      "summary": "Santner has not played since fracturing his right hand while batting in the final ODI against India on November 15",
+      "url": "https://www.espn.com/cricket/story/_/id/50851937/santner-joins-new-zealand-squad-melbourne-patel-heads-super-smash",
+      "publishedAt": "2026-12-21T23:56:12.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50848720-aus-v-nz-2nd-test-2026-27-glenn-phi",
+      "title": "Phillips did the exceptional so New Zealand could do the unexpected",
+      "summary": "A direct hit paved the way for a rare and memorable win over Australia in Adelaide",
+      "url": "https://www.espn.com/cricket/story/_/id/50848720/aus-v-nz-2nd-test-2026-27-glenn-phillips-provided-exceptional-new-zealand-do-unexpected",
+      "publishedAt": "2026-12-21T22:14:09.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50850799-ollie-watkins-premier-league-saudi-p",
+      "title": "Ollie Watkins has 'no interest in going back to Premier League' in January",
+      "summary": "Ollie Watkins says he has \"no interest in going back to the Premier League\" after being linked with a possible January move to Manchester United or Tottenham",
+      "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
+      "publishedAt": "2026-12-21T20:29:38.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50846543-transfer-rumors-news-bayern-man-unit",
+      "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
+      "summary": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "publishedAt": "2026-12-21T20:21:06.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50847456-sa-vs-eng-1st-test-marques-ackerman",
       "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
@@ -21,24 +129,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567936-html",
-      "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
-      "summary": "Bedingham and Hermann saw the final day through after Thomas Rew and Vasconcelos' fifties for Lions",
-      "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-21T17:02:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50849053-man-city-jeremy-doku",
-      "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
-      "summary": "Manchester City winger Jérémy Doku has been ordered by a court to pay more than £1,000 in penalties after his car was caught speeding.",
-      "url": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
-      "publishedAt": "2026-12-21T16:36:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1567933-html",
       "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
       "summary": "SL captain called 21-year-old Jayawardena as their \"next opener\", and highlighted spinners' experience in overseas leagues",
@@ -48,102 +138,12 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50848720-aus-v-nz-2nd-test-2026-27-glenn-phi",
-      "title": "Phillips provided the exceptional so New Zealand could do the unexpected",
-      "summary": "A direct hit paved the way for a rare and memorable win over Australia in Adelaide",
-      "url": "https://www.espn.com/cricket/story/_/id/50848720/aus-v-nz-2nd-test-2026-27-glenn-phillips-provided-exceptional-new-zealand-do-unexpected",
-      "publishedAt": "2026-12-21T15:31:41.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847289-man-united-relegation-premier-league",
-      "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
-      "summary": "Being bottom at Christmas doesn't mean Man United are finished; they can take more positives from the Arsenal defeat than the Gunners can. Plus: Juventus dent Roma's top-four hopes in Italy as Gab Marcotti recaps the weekend.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-      "publishedAt": "2026-12-21T15:28:20.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847429-manchester-united-transfers-wayne-ro",
-      "title": "Man United will struggle to attract new players in January - Wayne Rooney",
-      "summary": "Wayne Rooney and Alan Shearer said that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
-      "url": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
-      "publishedAt": "2026-12-21T15:15:57.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50848633-australia-year-batting-collapses-le",
       "title": "Australia's Test ambitions in tatters after year of batting malfunctions",
       "summary": "Steven Smith admitted Australia need to adapt quicker to challenging surfaces and play the long game",
       "url": "https://www.espn.com/cricket/story/_/id/50848633/australia-year-batting-collapses-leaves-their-test-ambitions-tatters",
       "publishedAt": "2026-12-21T15:08:51.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50848292-ipl-2027-ben-stokes-appointed-kolka",
-      "title": "Ben Stokes to lead KKR in IPL 2027",
-      "summary": "Stokes has led only twice in T20 cricket, in the Hundred in 2021",
-      "url": "https://www.espn.com/cricket/story/_/id/50848292/ipl-2027-ben-stokes-appointed-kolkata-knight-riders-captain",
-      "publishedAt": "2026-12-21T15:01:22.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50848455-man-city-rayan-cherki-enzo-fernandez",
-      "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
-      "summary": "Enzo Maresca felt Manchester City's weekend victory over Hull demonstrated how Rayan Cherki and Enzo Fernández can operate in the same team.",
-      "url": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
-      "publishedAt": "2026-12-21T14:42:54.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50848488-wtc-scenarios-south-africa-take-hit",
-      "title": "WTC scenarios: South Africa take a hit, New Zealand make a move",
-      "summary": "Australia and India have a tough road ahead to make the WTC final next year",
-      "url": "https://www.espn.com/cricket/story/_/id/50848488/wtc-scenarios-south-africa-take-hit-new-zealand-make-move-india-tough-road-ahead",
-      "publishedAt": "2026-12-21T14:30:06.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50846543-transfer-rumors-news-bayern-man-unit",
-      "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
-      "summary": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "publishedAt": "2026-12-21T14:22:25.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847466-liverpool-milos-kerkez",
-      "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
-      "summary": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensive side of his game.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
-      "publishedAt": "2026-12-21T12:00:13.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "publishedAt": "2026-12-21T11:06:56.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847186-carlos-tevez-farewell-leo-messi-boca",
-      "title": "Recap Carlos Tevez's farewell as Lionel Messi leads star-studded tribute at La Bombonera",
-      "summary": "Carlos Tevez brought the curtain down on his long and incredibly successful professional career with a star-studded farewell game staged in Buenos Aires on Sunday evening.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
-      "publishedAt": "2026-12-21T10:42:09.000Z",
-      "sport": "football",
       "source": "ESPN"
     }
   ]
