@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-23T01:09:38.227Z",
+  "generatedAt": "2026-12-23T07:38:53.676Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568116-html",
+      "title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round",
+      "summary": "The Australia spinner said he has 'learned not to get too far ahead' as he vies for a spot as Australia's fourth spinner in four Tests",
+      "url": "https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-23T07:19:24.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568112-html",
+      "title": "Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep over Bangladesh",
+      "summary": "New Zealand chased down 163 with five wickets and 19.3 overs to spare to complete a dominant 6-0 result across formats on Bangladesh's white-ball tour",
+      "url": "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-23T05:42:41.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568115-html",
+      "title": "IPL ratifies new RCB and Royals ownership structure",
+      "summary": "In April, the new consortiums completed the INR 16,600 crore acquisition of RCB from former owners Diageo, and the INR 15,660 crore RR acquisition from the earlier group of owners",
+      "url": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-23T05:36:16.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50864602-shreyas-iyer-lead-india-zimbabwe-od",
+      "title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
+      "summary": "Ishan Kishan has been named the vice-captain, Rohit Sharma and Virat Kohli are both in the squad, and there's no place for Vaibhav Sooryavanshi yet",
+      "url": "https://www.espn.com/cricket/story/_/id/50864602/shreyas-iyer-lead-india-zimbabwe-odis-selectors-resist-temptation-include-vaibhav-sooryavanshi",
+      "publishedAt": "2026-12-23T04:52:07.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50864265-ind-vs-sl-1st-t20i-no-quick-fixes-s",
+      "title": "No quick fixes for Sri Lanka's diffidence in T20Is",
+      "summary": "On Tuesday, Sri Lanka witnessed the new global benchmark in T20 batting; to achieve anything similar, selecting and backing batters capable of fearless impact is essential",
+      "url": "https://www.espn.com/cricket/story/_/id/50864265/ind-vs-sl-1st-t20i-no-quick-fixes-sri-lanka-diffidence-t20is",
+      "publishedAt": "2026-12-23T03:35:29.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851703-premier-league-refs-var-biased-win-a",
+      "title": "Are Premier League referees biased against certain teams? Data explains",
+      "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
+      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
+      "publishedAt": "2026-12-23T02:52:41.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568086-html",
       "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
@@ -57,51 +111,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50860087-eng-vs-sa-2nd-test-all-eyes-jansen-",
-      "title": "All eyes on Jansen, as small-town boy faces his big-time reckoning",
-      "summary": "Pressure on allrounder will be ramped up at Centurion, after worryingly off-colour display at the Wanderers",
-      "url": "https://www.espn.com/cricket/story/_/id/50860087/eng-vs-sa-2nd-test-all-eyes-jansen-small-town-boy-faces-big-reckoning",
-      "publishedAt": "2026-12-22T18:49:27.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50859793-axar-patel-taking-wickets-where-fin",
-      "title": "Axar Patel: the fingerspinner defying T20 logic",
-      "summary": "His T20I numbers have been exceptional even as the roles and responsibilities around him have kept changing",
-      "url": "https://www.espn.com/cricket/story/_/id/50859793/axar-patel-taking-wickets-where-fingerspinners-supposed-to",
-      "publishedAt": "2026-12-22T18:24:10.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568073-html",
-      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
-      "summary": "India bowlers came back well to restrict Sri Lanka to 168 for 8, following which Abhishek and Kishan made the chase look easy",
-      "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-22T17:15:02.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50858358-switch-hit-podcast-sa-vs-eng-master",
-      "title": "Switch Hit: Mastering the Bullring",
-      "summary": "England jumped into a 1-0 lead in Johannesburg. Alan Gardner hears from Matt Roller and Firdose Moonda about where it all went right for Root and Fleming (and disastrously wrong for SA)",
-      "url": "https://www.espn.com/cricket/story/_/id/50858358/switch-hit-podcast-sa-vs-eng-mastering-bullring",
-      "publishedAt": "2026-12-22T15:25:03.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50857961-sa-vs-ind-women-yasmeen-khan-joins-",
-      "title": "Yasmeen Khan joins list of dual women's internationals with SA debut",
-      "summary": "The wicketkeeper-batter, who played 117 T20Is for Namibia, made her ODI debut for South Africa against India on Tuesday",
-      "url": "https://www.espn.com/cricket/story/_/id/50857961/sa-vs-ind-women-yasmeen-khan-joins-list-double-women-internationals",
-      "publishedAt": "2026-12-22T14:53:49.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50108021-man-city-charges-appeal-premier-leag",
       "title": "Man City charges: Appeal hearing ends, club awaits verdict",
       "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
@@ -125,15 +134,6 @@
       "summary": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
       "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
       "publishedAt": "2026-12-22T10:29:17.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50851703-premier-league-refs-var-biased-win-a",
-      "title": "Are Premier League referees biased against certain teams? Data explains",
-      "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "publishedAt": "2026-12-22T08:07:08.000Z",
       "sport": "football",
       "source": "ESPN"
     },
