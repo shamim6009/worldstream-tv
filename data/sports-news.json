@@ -1,13 +1,76 @@
 {
-  "generatedAt": "2026-12-23T15:31:02.729Z",
+  "generatedAt": "2026-12-23T20:53:25.146Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50867251-david-bedingham-tony-de-zorzi-selec",
+      "title": "Bedingham-de Zorzi selection is a game of musical chairs on a merry-go-round",
+      "summary": "Bedingham is dynamic while de Zorzi is secure, but there is only one vacancy in a South Africa line-up that's anything but settled",
+      "url": "https://www.espn.com/cricket/story/_/id/50867251/david-bedingham-tony-de-zorzi-selection-game-musical-chairs-merry-go-round",
+      "publishedAt": "2026-12-23T20:12:29.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50867198-xabi-alsono-mick-mccarthy-meme-chels",
+      "title": "Xabi Alonso channels Mick McCarthy as he warns Chelsea position could get worse",
+      "summary": "Xabi Alonso channelled Mick McCarthy in his assessment that Chelsea's league position of 10th could yet get worse in the second half of the Premier League season.",
+      "url": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
+      "publishedAt": "2026-12-23T16:59:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50867384-reporters-teach-alonso-mick-mccarthy-i",
+      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
+      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
+      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
+      "publishedAt": "2026-12-23T16:59:06.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50867300-arteta-rush-bukayo-saka-back-arsenal-a",
+      "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
+      "summary": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
+      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+      "publishedAt": "2026-12-23T16:36:54.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50866878-andoni-iraola-rio-ngumoha-liverpool",
       "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
       "summary": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
       "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-      "publishedAt": "2026-12-23T15:15:39.000Z",
+      "publishedAt": "2026-12-23T16:35:09.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50867295-iraola-wary-hull-unbeaten-home-record",
+      "title": "Iraola wary of Hull's unbeaten home record",
+      "summary": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
+      "publishedAt": "2026-12-23T16:33:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50867128-i-love-pressure-how-ashutosh-sharma",
+      "title": "'I love pressure' - Ashutosh Sharma reveals his mantra in big moments",
+      "summary": "The DC big-hitter's confidence to thrive in tough situations and habit of doing it repeatedly come from his training methods",
+      "url": "https://www.espn.com/cricket/story/_/id/50867128/i-love-pressure-how-ashutosh-sharma-thrives-big-moments",
+      "publishedAt": "2026-12-23T15:48:46.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50865819-piero-hincapie-arsenal-contract",
+      "title": "Piero Hincapié signs new long-term Arsenal contract",
+      "summary": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
+      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+      "publishedAt": "2026-12-23T15:42:39.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -75,51 +138,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50865819-piero-hincapie-arsenal-contract",
-      "title": "Piero Hincapié signs new long-term Arsenal contract",
-      "summary": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "publishedAt": "2026-12-23T12:08:25.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50865809-nico-oreilly-enzo-maresca-man-city",
-      "title": "Nico O'Reilly deal proves Man City attractive despite charges - Enzo Maresca",
-      "summary": "Enzo Maresca has said Nico O'Reilly's decision to sign a new contract at Manchester City is proof that the club remains an attractive proposition.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
-      "publishedAt": "2026-12-23T11:43:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50865936-man-united-bryan-mbeumo-leny-yoro",
-      "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
-      "summary": "Manchester United duo Bryan Mbuemo and Leny Yoto failed to beat YouTuber Chris MD in a freekick challenge.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
-      "publishedAt": "2026-12-23T11:31:02.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "publishedAt": "2026-12-23T11:30:22.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50865886-manchester-united-crystal-palace-pen",
-      "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
-      "summary": "Manchester United should have been awarded a second-half penalty in their 2-1 defeat at Crystal Palace earlier this month, an expert panel has ruled.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
-      "publishedAt": "2026-12-23T11:22:31.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568124-html",
       "title": "CA has 'lot of confidence' in McDonald and Bailey",
       "summary": "Australia enter their final match of the year having won less than 50% of their matches across formats for 2026",
@@ -127,24 +145,6 @@
       "publishedAt": "2026-12-23T10:18:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568122-html",
-      "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
-      "summary": "England had players topping the Test batting and bowling charts for the first time since 1959",
-      "url": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-23T09:15:28.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50865442-aus-vs-nz-boxing-day-test-mcg-new-z",
-      "title": "New Zealand prepare for the long game with the ultimate trifecta in sight",
-      "summary": "New Zealand have already used all the fast bowlers in the line-up, and there could be another reshuffle with Kyle Jamieson expected to play, though Matt Henry's fitness status isn't clear yet",
-      "url": "https://www.espn.com/cricket/story/_/id/50865442/aus-vs-nz-boxing-day-test-mcg-new-zealand-prepare-long-game-ultimate-trifecta-sight",
-      "publishedAt": "2026-12-23T08:11:43.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     }
   ]
 }
