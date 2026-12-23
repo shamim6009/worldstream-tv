@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:58:22.225Z",
+  "generatedAt": "2026-12-23T01:09:33.322Z",
   "events": [
     {
       "id": "eng-1-401879202",
@@ -12,7 +12,7 @@
       "provider": "ESPN",
       "watchUrl": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea",
       "channelIds": [],
-      "verifiedAt": "2026-12-22T20:58:22.351Z",
+      "verifiedAt": "2026-12-23T01:09:33.423Z",
       "source": "ESPN public scoreboard API",
       "note": "FT",
       "status": "finished",
@@ -33,7 +33,7 @@
       "provider": "ESPN",
       "watchUrl": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club",
       "channelIds": [],
-      "verifiedAt": "2026-12-22T20:58:22.364Z",
+      "verifiedAt": "2026-12-23T01:09:33.463Z",
       "source": "ESPN public scoreboard API",
       "note": "FT",
       "status": "finished",
@@ -54,7 +54,7 @@
       "provider": "ESPN",
       "watchUrl": "https://www.espn.in/cricket/series/8044/game/1545507/adelaide-strikers-vs-sydney-thunder-10th-match-big-bash-league-2026-27",
       "channelIds": [],
-      "verifiedAt": "2026-12-22T20:58:22.530Z",
+      "verifiedAt": "2026-12-23T01:09:33.713Z",
       "source": "ESPN public scoreboard API",
       "note": "Scheduled",
       "status": "scheduled",

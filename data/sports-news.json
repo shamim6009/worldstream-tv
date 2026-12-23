@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-22T20:58:23.486Z",
+  "generatedAt": "2026-12-23T01:09:38.227Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568086-html",
+      "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
+      "summary": "He reached three figures in just 32 balls to smash the previous and though Sydney Sixers started their chase well the target was out of reach",
+      "url": "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-22T23:21:52.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50862277-leboeuf-believes-palmer-needs-wake-che",
+      "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
+      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
+      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+      "publishedAt": "2026-12-22T22:56:26.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50862271-are-arsenal-attacking-options-worst-la",
+      "title": "Are Arsenal's attacking options worst than last season?",
+      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas debate Arsenal's attacking options under Mikel Arteta.",
+      "url": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
+      "publishedAt": "2026-12-22T22:54:50.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50855946-transfer-rumors-news-arsenal-fc-port",
+      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+      "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "publishedAt": "2026-12-22T21:21:21.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50859316-eng-vs-sa-2nd-test-brook-becoming-m",
       "title": "Brook becoming a man of moments after latest Wanderers lowlights",
@@ -48,15 +84,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50855946-transfer-rumors-news-arsenal-fc-port",
-      "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
-      "summary": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "publishedAt": "2026-12-22T16:38:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50858358-switch-hit-podcast-sa-vs-eng-master",
       "title": "Switch Hit: Mastering the Bullring",
       "summary": "England jumped into a 1-0 lead in Johannesburg. Alan Gardner hears from Matt Roller and Firdose Moonda about where it all went right for Root and Fleming (and disastrously wrong for SA)",
@@ -73,15 +100,6 @@
       "publishedAt": "2026-12-22T14:53:49.000Z",
       "sport": "cricket",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567915-html",
-      "title": "Nicholas Pooran named LSG captain for IPL 2027",
-      "summary": "Pooran takes over from Pant, who was traded to Delhi Capitals",
-      "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-22T14:30:11.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50108021-man-city-charges-appeal-premier-leag",
@@ -125,24 +143,6 @@
       "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
       "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "publishedAt": "2026-12-22T08:04:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-espn-story-id-50855812-manchester-united-mbeumo-diallo-premie",
-      "title": "Can Manchester United's African stars save the club from relegation?",
-      "summary": "Four of Africa's leading players are currently ensconced in the wretched situation at Old Trafford, and the considerable optimism with which their respective United careers began has long since dissipated.",
-      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
-      "publishedAt": "2026-12-22T07:48:36.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "publishedAt": "2026-12-22T07:26:01.000Z",
       "sport": "football",
       "source": "ESPN"
     }
