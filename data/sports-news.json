@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-23T20:53:25.146Z",
+  "generatedAt": "2026-12-24T01:10:51.148Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50869114-lewandowski-transformative-signing-man",
+      "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+      "summary": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+      "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
+      "publishedAt": "2026-12-23T22:21:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50865436-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+      "summary": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+      "publishedAt": "2026-12-23T21:46:14.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50867251-david-bedingham-tony-de-zorzi-selec",
       "title": "Bedingham-de Zorzi selection is a game of musical chairs on a merry-go-round",
@@ -66,15 +84,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50865819-piero-hincapie-arsenal-contract",
-      "title": "Piero Hincapié signs new long-term Arsenal contract",
-      "summary": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "publishedAt": "2026-12-23T15:42:39.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568130-html",
       "title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
       "summary": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
@@ -82,15 +91,6 @@
       "publishedAt": "2026-12-23T14:26:18.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50865436-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-      "summary": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "publishedAt": "2026-12-23T14:20:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568108-html",
