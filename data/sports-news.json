@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-24T15:26:34.951Z",
+  "generatedAt": "2026-12-24T20:48:25.852Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50872801-mauricio-pochettino-manchester-unite",
+      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "publishedAt": "2026-12-24T19:59:11.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50872830-europe-top-soccer-teams-real-madrid-",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "publishedAt": "2026-12-24T18:06:09.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568260-html",
+      "title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+      "summary": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T17:56:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568258-html",
+      "title": "Kishan's 82 leads India to yet another series win",
+      "summary": "Sri Lanka never recovered from falling to 27 for 4, as India completed seven years without a T20I series loss at home",
+      "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T17:56:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50874111-stats-tom-latham-100-new-zealand-mo",
+      "title": "Stats: Tom Latham at 100 - New Zealand's most prolific Test opener",
+      "summary": "Latham will be only the seventh New Zealand player to reach 100 Tests",
+      "url": "https://www.espn.com/cricket/story/_/id/50874111/stats-tom-latham-100-new-zealand-most-prolific-test-opener",
+      "publishedAt": "2026-12-24T16:42:18.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50872476-richarlison-tottenham-trabzonspor",
+      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "publishedAt": "2026-12-24T16:24:06.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50872880-south-africa-seek-another-comeback-",
       "title": "The ABCs of a South African fightback: attitude, belief and character",
@@ -30,29 +84,11 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50872801-mauricio-pochettino-manchester-unite",
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "publishedAt": "2026-12-24T13:24:13.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50871858-transfer-rumors-news-manchester-unit",
       "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
       "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
       "publishedAt": "2026-12-24T12:34:19.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50872476-richarlison-tottenham-trabzonspor",
-      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "publishedAt": "2026-12-24T12:25:07.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -93,15 +129,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50871861-aus-vs-nz-3rd-test-mcg-tom-latham-m",
-      "title": "Making boring cool - Tom Latham at 100 Tests",
-      "summary": "No frills, just fantastic: Achieving quietly and studiously is just what Tom Latham seems to do, day in and day out",
-      "url": "https://www.espn.com/cricket/story/_/id/50871861/aus-vs-nz-3rd-test-mcg-tom-latham-make-100th-test-match-appearance-new-zealand",
-      "publishedAt": "2026-12-24T10:34:06.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50665673-premier-league-transfer-bubble-janua",
       "title": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
       "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
@@ -111,39 +138,12 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568216-html",
-      "title": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
-      "summary": "Warner played for Karachi Kings in the last two PSL seasons",
-      "url": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-24T10:04:15.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50866379-senne-lammens-manchester-united-nott",
       "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
       "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
       "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
       "publishedAt": "2026-12-24T09:12:47.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50622089-rating-ugly-christmas-sweaters-knitw",
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "publishedAt": "2026-12-24T08:57:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50870904-aus-v-nz-3rd-test-2026-27-matt-rens",
-      "title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-      "summary": "Jake Weatherald is set for a recall after Renshaw's saw him sidelined for the Melbourne Test, but signs were promising for Alex Carey, Pat Cummins and Josh Hazlewood",
-      "url": "https://www.espn.com/cricket/story/_/id/50870904/aus-v-nz-3rd-test-2026-27-matt-renshaw-ruled-alex-carey-pat-cummins-josh-hazlewood-train-well",
-      "publishedAt": "2026-12-24T08:51:28.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     }
   ]
