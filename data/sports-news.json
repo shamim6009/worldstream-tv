@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-24T01:10:51.148Z",
+  "generatedAt": "2026-12-24T07:43:15.053Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50865777-sam-allardyce-jamie-carragher-man-un",
+      "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+      "summary": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+      "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
+      "publishedAt": "2026-12-24T07:36:16.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "publishedAt": "2026-12-24T07:33:31.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568130-html",
+      "title": "Robinson savours 'surreal' No.1 ranking after triumphant Test return",
+      "summary": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
+      "url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T04:35:31.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568195-html",
+      "title": "Pay disparity between overseas and local players - PSL under scrutiny",
+      "summary": "\"It looks like we're under-rating our own players,\" Mohammad Hafeez says after PSL franchises shell out massive amounts to bring on board big-ticket overseas stars",
+      "url": "https://www.cricinfo.com/ci/content/story/1568195.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T04:17:40.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1567991-html",
+      "title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
+      "summary": "Jake Fraser-McGurk shaved seven balls off the BBL record, and also became fourth in the list of fastest century-makers in all T20 cricket",
+      "url": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T03:53:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568191-html",
+      "title": "Renshaw unlikely for Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
+      "summary": "Renshaw did not train two days out due to his hamstring and Weatherald looks set to replace him; Carey is fit to play and keep while Cummins and Hazlewood are set to be available",
+      "url": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-24T03:47:29.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-video-clip-id-50869114-lewandowski-transformative-signing-man",
       "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
@@ -57,15 +111,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50866878-andoni-iraola-rio-ngumoha-liverpool",
-      "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
-      "summary": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
-      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-      "publishedAt": "2026-12-23T16:35:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-video-clip-id-50867295-iraola-wary-hull-unbeaten-home-record",
       "title": "Iraola wary of Hull's unbeaten home record",
       "summary": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
@@ -73,24 +118,6 @@
       "publishedAt": "2026-12-23T16:33:12.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50867128-i-love-pressure-how-ashutosh-sharma",
-      "title": "'I love pressure' - Ashutosh Sharma reveals his mantra in big moments",
-      "summary": "The DC big-hitter's confidence to thrive in tough situations and habit of doing it repeatedly come from his training methods",
-      "url": "https://www.espn.com/cricket/story/_/id/50867128/i-love-pressure-how-ashutosh-sharma-thrives-big-moments",
-      "publishedAt": "2026-12-23T15:48:46.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568130-html",
-      "title": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
-      "summary": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
-      "url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-23T14:26:18.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568108-html",
@@ -116,33 +143,6 @@
       "summary": "He took three wickets with the ball and top-scored with the bat",
       "url": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS",
       "publishedAt": "2026-12-23T12:40:41.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568073-html",
-      "title": "Axar, Abhishek, Kishan help India cruise to 1-0 lead",
-      "summary": "India bowlers came back well to restrict Sri Lanka to 168 for 8, following which Abhishek and Kishan made the chase look easy",
-      "url": "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-23T12:26:16.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50866163-maresca-admits-man-city-need-rest-haal",
-      "title": "Maresca admits Man City need to rest Haaland",
-      "summary": "Enzo Maresca says it's \"impossible\" for Erling Haaland to play every game for Man City over the festive period.",
-      "url": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
-      "publishedAt": "2026-12-23T12:10:10.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568124-html",
-      "title": "CA has 'lot of confidence' in McDonald and Bailey",
-      "summary": "Australia enter their final match of the year having won less than 50% of their matches across formats for 2026",
-      "url": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-23T10:18:10.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     }
