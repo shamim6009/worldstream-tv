@@ -1,7 +1,34 @@
 {
-  "generatedAt": "2026-12-24T20:48:25.852Z",
+  "generatedAt": "2026-12-25T01:05:46.432Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50875453-pat-cummins-josh-hazlewood-todd-mur",
+      "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
+      "summary": "Jake Weatherald will also replace the injured Matt Renshaw as the home side make four changes for a must-win Test",
+      "url": "https://www.espn.com/cricket/story/_/id/50875453/pat-cummins-josh-hazlewood-todd-murphy-australia-xi-boxing-day-test",
+      "publishedAt": "2026-12-24T23:59:46.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50875022-enzo-maresca-man-city-recover-form-c",
+      "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+      "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+      "publishedAt": "2026-12-24T21:30:26.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50871858-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
+      "summary": "Arsenal are among the clubs reportedly looking to sign Brentford winger Kevin Schade. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "publishedAt": "2026-12-24T21:25:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50872801-mauricio-pochettino-manchester-unite",
       "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
@@ -84,15 +111,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50871858-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "publishedAt": "2026-12-24T12:34:19.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50872433-chelsea-transfers-mike-penders",
       "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
       "summary": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
@@ -118,24 +136,6 @@
       "publishedAt": "2026-12-24T11:41:55.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50872354-remembering-centurion-2000-my-first",
-      "title": "Remembering Centurion 2000: 'My first thought was, no mate, this is Test cricket'",
-      "summary": "Nasser Hussain and Darren Gough look back on an England victory famous for all the wrong reasons",
-      "url": "https://www.espn.com/cricket/story/_/id/50872354/remembering-centurion-2000-my-first-thought-was-no-mate-test-cricket",
-      "publishedAt": "2026-12-24T11:14:34.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50665673-premier-league-transfer-bubble-janua",
-      "title": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
-      "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
-      "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
-      "publishedAt": "2026-12-24T10:05:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50866379-senne-lammens-manchester-united-nott",
