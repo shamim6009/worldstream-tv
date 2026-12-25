@@ -1,15 +1,78 @@
 {
-  "generatedAt": "2026-12-25T01:05:46.432Z",
+  "generatedAt": "2026-12-25T07:55:21.332Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50875453-pat-cummins-josh-hazlewood-todd-mur",
-      "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
-      "summary": "Jake Weatherald will also replace the injured Matt Renshaw as the home side make four changes for a must-win Test",
-      "url": "https://www.espn.com/cricket/story/_/id/50875453/pat-cummins-josh-hazlewood-todd-murphy-australia-xi-boxing-day-test",
-      "publishedAt": "2026-12-24T23:59:46.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "publishedAt": "2026-12-25T07:51:27.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50877376-sa-vs-eng-green-mamba-await-south-a",
+      "title": "Centurion's green mamba ready to bite as SA weigh all-pace attack",
+      "summary": "South Africa are considering an all-pace attack for Centurion, which has been favourable for quicks since a flat surface against India in 2018",
+      "url": "https://www.espn.com/cricket/story/_/id/50877376/sa-vs-eng-green-mamba-await-south-africa-quicks-supersport-park",
+      "publishedAt": "2026-12-25T06:45:55.000Z",
       "sport": "cricket",
       "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50877229-sri-lanka-experimentation-needs-met",
+      "title": "Sri Lanka's experimentation needs a method, not more madness",
+      "summary": "Dropping Nissanka, underutilising Viyaskanth and sacrificing batting depth exposed Sri Lanka's tactical missteps in Cuttack",
+      "url": "https://www.espn.com/cricket/story/_/id/50877229/sri-lanka-experimentation-needs-method-not-more-madness",
+      "publishedAt": "2026-12-25T05:57:01.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568276-html",
+      "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
+      "summary": "\"To be sitting here now on the verge of 100 games is obviously really special and something I'm extremely proud of,\" he says",
+      "url": "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T04:34:37.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50876887-ind-vs-sl-2nd-t20i-ishan-kishan-shi",
+      "title": "Kishan shines with his street-smartness in a prolific T20I year",
+      "summary": "Ishan Kishan realised that slogging was not the way to go on a moist Cuttack track so he focused on keeping his shape to play \"good\" shots",
+      "url": "https://www.espn.com/cricket/story/_/id/50876887/ind-vs-sl-2nd-t20i-ishan-kishan-shines-street-smartness-prolific-t20i-year",
+      "publishedAt": "2026-12-25T04:10:34.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568269-html",
+      "title": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
+      "summary": "Jake Weatherald will also replace the injured Matt Renshaw as the home side make four changes for a must-win Test",
+      "url": "https://www.cricinfo.com/ci/content/story/1568269.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T03:26:32.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568258-html",
+      "title": "Kishan's 82 leads India to yet another series win",
+      "summary": "Sri Lanka never recovered from falling to 27 for 4, as India completed seven years without a T20I series loss at home",
+      "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T03:21:57.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568204-html",
+      "title": "MCG could be a defining Test for New Zealand, and Australia",
+      "summary": "The visitors are a win away from just their second series win in Australia but the home side welcome back Pat Cummins and Josh Hazlewood among four changes",
+      "url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T02:16:12.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50875022-enzo-maresca-man-city-recover-form-c",
@@ -57,24 +120,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568258-html",
-      "title": "Kishan's 82 leads India to yet another series win",
-      "summary": "Sri Lanka never recovered from falling to 27 for 4, as India completed seven years without a T20I series loss at home",
-      "url": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-24T17:56:14.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50874111-stats-tom-latham-100-new-zealand-mo",
-      "title": "Stats: Tom Latham at 100 - New Zealand's most prolific Test opener",
-      "summary": "Latham will be only the seventh New Zealand player to reach 100 Tests",
-      "url": "https://www.espn.com/cricket/story/_/id/50874111/stats-tom-latham-100-new-zealand-most-prolific-test-opener",
-      "publishedAt": "2026-12-24T16:42:18.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50872476-richarlison-tottenham-trabzonspor",
       "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
       "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
@@ -82,33 +127,6 @@
       "publishedAt": "2026-12-24T16:24:06.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50872880-south-africa-seek-another-comeback-",
-      "title": "The ABCs of a South African fightback: attitude, belief and character",
-      "summary": "Bavuma has led \"uncomfortable\" conversations within the South African camp, as they look to level the series against England in the Boxing Day Test",
-      "url": "https://www.espn.com/cricket/story/_/id/50872880/south-africa-seek-another-comeback-starting-attitude-belief-character",
-      "publishedAt": "2026-12-24T14:35:21.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50872783-sa-vs-eng-2nd-test-asa-tribe-doubt-",
-      "title": "Asa Tribe a doubt for Centurion Test",
-      "summary": "He missed England's Christmas eve training session because of illness",
-      "url": "https://www.espn.com/cricket/story/_/id/50872783/sa-vs-eng-2nd-test-asa-tribe-doubt-centurion-test",
-      "publishedAt": "2026-12-24T14:34:57.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568233-html",
-      "title": "Sri Lanka bowl, make three changes against unchanged India",
-      "summary": "Jayawardena, Chameera, and Viyaskanth came in for Nissanka, Theekshana, and Wickramasinghe",
-      "url": "https://www.cricinfo.com/ci/content/story/1568233.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-24T13:30:48.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50872433-chelsea-transfers-mike-penders",
@@ -125,24 +143,6 @@
       "summary": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
       "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
       "publishedAt": "2026-12-24T11:52:59.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568227-html",
-      "title": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
-      "summary": "He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
-      "url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-24T11:41:55.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50866379-senne-lammens-manchester-united-nott",
-      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
-      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-      "publishedAt": "2026-12-24T09:12:47.000Z",
       "sport": "football",
       "source": "ESPN"
     }
