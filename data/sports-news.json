@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-25T15:29:06.363Z",
+  "generatedAt": "2026-12-25T20:48:22.620Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50877559-transfer-rumors-news-arsenal-eye-vin",
+      "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "publishedAt": "2026-12-25T20:20:52.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568323-html",
+      "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
+      "summary": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
+      "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T16:12:37.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568301-html",
       "title": "South Africa bank on T20I pedigree to challenge strong India",
@@ -18,15 +36,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50876986/resilience-character-key-100-test-journey",
       "publishedAt": "2026-12-25T13:05:52.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50877559-transfer-rumors-news-arsenal-eye-vin",
-      "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-      "publishedAt": "2026-12-25T11:27:06.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -89,15 +98,6 @@
       "summary": "South Africa are considering an all-pace attack for Centurion, which has been favourable for quicks since a flat surface against India in 2018",
       "url": "https://www.espn.com/cricket/story/_/id/50877376/sa-vs-eng-green-mamba-await-south-africa-quicks-supersport-park",
       "publishedAt": "2026-12-25T06:45:55.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50877229-sri-lanka-experimentation-needs-met",
-      "title": "Sri Lanka's experimentation needs a method, not more madness",
-      "summary": "Dropping Nissanka, underutilising Viyaskanth and sacrificing batting depth exposed Sri Lanka's tactical missteps in Cuttack",
-      "url": "https://www.espn.com/cricket/story/_/id/50877229/sri-lanka-experimentation-needs-method-not-more-madness",
-      "publishedAt": "2026-12-25T05:57:01.000Z",
       "sport": "cricket",
       "source": "ESPN"
     },
