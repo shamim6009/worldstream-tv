@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-25T20:48:22.620Z",
+  "generatedAt": "2026-12-26T00:55:29.819Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568328-html",
+      "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
+      "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
+      "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-25T23:37:45.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50880233-tottenham-roberto-de-zerbi-dominic-s",
+      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+      "publishedAt": "2026-12-25T22:44:37.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50877559-transfer-rumors-news-arsenal-eye-vin",
       "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
@@ -93,15 +111,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50877376-sa-vs-eng-green-mamba-await-south-a",
-      "title": "Centurion's green mamba ready to bite as SA weigh all-pace attack",
-      "summary": "South Africa are considering an all-pace attack for Centurion, which has been favourable for quicks since a flat surface against India in 2018",
-      "url": "https://www.espn.com/cricket/story/_/id/50877376/sa-vs-eng-green-mamba-await-south-africa-quicks-supersport-park",
-      "publishedAt": "2026-12-25T06:45:55.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50875022-enzo-maresca-man-city-recover-form-c",
       "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
       "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
@@ -134,15 +143,6 @@
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
       "publishedAt": "2026-12-24T18:06:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50872433-chelsea-transfers-mike-penders",
-      "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
-      "summary": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
-      "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-      "publishedAt": "2026-12-24T12:05:42.000Z",
       "sport": "football",
       "source": "ESPN"
     }
