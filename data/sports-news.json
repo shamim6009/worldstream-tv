@@ -1,69 +1,96 @@
 {
-  "generatedAt": "2026-12-26T14:03:33.637Z",
+  "generatedAt": "2026-12-26T19:00:46.326Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
       "id": "football-https-www-espn-com-soccer-story-id-50851055-premier-league-live-updates-spurs-li",
-      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "title": "Premier League live updates: Hull holding Liverpool level at Molineux",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "publishedAt": "2026-12-26T13:58:44.000Z",
+      "publishedAt": "2026-12-26T18:49:56.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50883936-alysson-aston-villa-vs-leeds-absence",
-      "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
-      "summary": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
-      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
-      "publishedAt": "2026-12-26T13:22:39.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50885552-david-moyes-everton-premier-league-s",
+      "title": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+      "summary": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
+      "url": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+      "publishedAt": "2026-12-26T18:45:23.000Z",
       "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50885495-eng-vs-sa-2nd-test-bavuma-latest-sh",
+      "title": "Bavuma's latest show of grit can't mask South Africa's trouble at the top",
+      "summary": "Failure to capitalise on winning the toss was the continuation of a tricky trend for the World No.1 Test team",
+      "url": "https://www.espn.com/cricket/story/_/id/50885495/eng-vs-sa-2nd-test-bavuma-latest-show-grit-mask-south-africa-trouble-top",
+      "publishedAt": "2026-12-26T18:27:59.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50885395-forest-clash-win-game",
+      "title": "Pochettino: Forest clash is a 'must-win game'",
+      "summary": "Mauricio Pochettino admitted that Manchester United are in \"surviving\" mode and need any incoming signings to perform immediately ahead of Sunday's Premier League clash with Nottingham Forest.",
+      "url": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
+      "publishedAt": "2026-12-26T18:19:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50884687-brentford-ellery-balcombe-premier-le",
+      "title": "Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club",
+      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut at managerless Ipswich -- 19 years after joining the club.",
+      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+      "publishedAt": "2026-12-26T16:39:28.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50884196-eng-vs-sa-2nd-test-scan-gives-root-",
+      "title": "Scan gives Root all-clear following fielding injury scare",
+      "summary": "England captain struck metal pin used to hold boundary sponge in place, but scan reveals no damage",
+      "url": "https://www.espn.com/cricket/story/_/id/50884196/eng-vs-sa-2nd-test-scan-gives-root-all-clear-following-fielding-injury-scare",
+      "publishedAt": "2026-12-26T16:33:29.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568362-html",
-      "title": "Bavuma fifty but England break fifth-wicket stand before tea",
-      "summary": "South Africa still on ropes despite captain's gritty knock after losing four during morning session",
+      "title": "England make start strong despite Temba Bavuma 84",
+      "summary": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
       "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T12:56:45.000Z",
+      "publishedAt": "2026-12-26T16:18:39.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50883751-premier-league-unlicensed-betting-fi",
-      "title": "Premier League to end sponsorship deals with unlicensed betting firms",
-      "summary": "Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.",
-      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
-      "publishedAt": "2026-12-26T12:54:52.000Z",
-      "sport": "football",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568396-html",
+      "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+      "summary": "Mandhana said India wanted to prepare for Champions Trophy and opted to chase against South Africa",
+      "url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T16:07:21.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50884615-psl-spending-not-sustainable-says-e",
+      "title": "PSL spending 'not sustainable' says ECB chief Richard Gould",
+      "summary": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
+      "url": "https://www.espn.com/cricket/story/_/id/50884615/psl-spending-not-sustainable-says-ecb-chief-richard-gould",
+      "publishedAt": "2026-12-26T16:00:45.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "publishedAt": "2026-12-26T12:12:29.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50882927-transfer-rumors-news-liverpool-barce",
-      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "publishedAt": "2026-12-26T11:57:43.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50856406-scoutcenter-liverpool-winger-transfe",
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "publishedAt": "2026-12-26T11:57:27.000Z",
-      "sport": "football",
-      "source": "ESPN"
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568382-html",
+      "title": "Sri Lanka seek to fix power game as India chase another milestone",
+      "summary": "Hosts will be looking to complete a sweep and finish the year with a 29th win - unprecedented for a Full Member team",
+      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T14:02:44.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568370-html",
@@ -84,67 +111,40 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568349-html",
-      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
-      "summary": "\"It's probably taken a lot more than what we all see,\" Matt Henry says of Kyle Jamieson, who returned to Test cricket in 2026 after two years out with a rare problem in his back",
-      "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T07:58:16.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568334-html",
-      "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
-      "summary": "Only 29 overs were possible on the opening day in Melbourne to disappoint a huge crowd but the pitch is promising an interesting contest",
-      "url": "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T06:38:23.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568344-html",
-      "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
-      "summary": "Both players suffered hamstring issues in Adelaide and missed the Melbourne Test but the India tour will factor into decision-making, for Starc in particular",
-      "url": "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T06:06:25.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568328-html",
-      "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
-      "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
-      "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-25T23:37:45.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50880233-tottenham-roberto-de-zerbi-dominic-s",
-      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-      "publishedAt": "2026-12-25T22:44:37.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
+      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+      "publishedAt": "2026-12-23T11:30:22.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50877559-transfer-rumors-news-arsenal-eye-vin",
-      "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-      "publishedAt": "2026-12-25T20:20:52.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50852684-could-endrick-leave-real-madrid-januar",
+      "title": "Could Endrick leave Real Madrid in January?",
+      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "publishedAt": "2026-12-22T00:18:19.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568323-html",
-      "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
-      "summary": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
-      "url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-25T16:12:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
+      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
+      "title": "Maresca confident Man City's appeal won't affect January signings",
+      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
+      "publishedAt": "2026-12-18T11:07:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50779589-harry-kane-champions-league-nations-",
+      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
+      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
+      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
+      "publishedAt": "2026-12-14T13:41:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
     }
   ]
 }
