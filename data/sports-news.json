@@ -1,7 +1,97 @@
 {
-  "generatedAt": "2026-12-26T06:59:28.983Z",
+  "generatedAt": "2026-12-26T14:03:33.637Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851055-premier-league-live-updates-spurs-li",
+      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "publishedAt": "2026-12-26T13:58:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50883936-alysson-aston-villa-vs-leeds-absence",
+      "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+      "summary": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
+      "url": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "publishedAt": "2026-12-26T13:22:39.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568362-html",
+      "title": "Bavuma fifty but England break fifth-wicket stand before tea",
+      "summary": "South Africa still on ropes despite captain's gritty knock after losing four during morning session",
+      "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T12:56:45.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50883751-premier-league-unlicensed-betting-fi",
+      "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+      "summary": "Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.",
+      "url": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+      "publishedAt": "2026-12-26T12:54:52.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "publishedAt": "2026-12-26T12:12:29.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50882927-transfer-rumors-news-liverpool-barce",
+      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "publishedAt": "2026-12-26T11:57:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50856406-scoutcenter-liverpool-winger-transfe",
+      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "publishedAt": "2026-12-26T11:57:27.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568370-html",
+      "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
+      "summary": "Sixers' celebrations were subdued after Jafer Chohan was taken from the field in an ambulance following a collision with Lachlan Shaw",
+      "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T11:40:19.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568350-html",
+      "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
+      "summary": "Jamie Smith returned in place of Asa Tribe in England's only change to winning XI",
+      "url": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T08:25:22.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568349-html",
+      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+      "summary": "\"It's probably taken a lot more than what we all see,\" Matt Henry says of Kyle Jamieson, who returned to Test cricket in 2026 after two years out with a rare problem in his back",
+      "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T07:58:16.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568334-html",
       "title": "Jamieson matches Hadlee with 100th wicket but rain spoils Boxing Day",
@@ -55,96 +145,6 @@
       "publishedAt": "2026-12-25T16:12:37.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568301-html",
-      "title": "South Africa bank on T20I pedigree to challenge strong India",
-      "summary": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
-      "url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-25T14:47:28.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50876986-resilience-character-key-100-test-j",
-      "title": "'Probably more resilience and character' - Latham reflects on 100-Test journey",
-      "summary": "\"To be sitting here now on the verge of 100 games is obviously really special and something I'm extremely proud of,\" he says",
-      "url": "https://www.espn.com/cricket/story/_/id/50876986/resilience-character-key-100-test-journey",
-      "publishedAt": "2026-12-25T13:05:52.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568062-html",
-      "title": "Can upbeat England breach South Africa's fortress?",
-      "summary": "South Africa have won 25 out of 31 Tests at SuperSport Park, with three draws and three defeats - the most recent of which came against India in 2021",
-      "url": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-25T09:35:40.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568299-html",
-      "title": "Asa Tribe ruled out of South Africa tour after eye operation",
-      "summary": "Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test",
-      "url": "https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-25T09:24:53.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50838019-espn-fc-favorite-premier-league-kits",
-      "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-      "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-      "publishedAt": "2026-12-25T08:26:15.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50847007-premier-league-players-banned-boxing",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "publishedAt": "2026-12-25T07:51:27.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50875022-enzo-maresca-man-city-recover-form-c",
-      "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
-      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
-      "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-      "publishedAt": "2026-12-24T21:30:26.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50871858-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
-      "summary": "Arsenal are among the clubs reportedly looking to sign Brentford winger Kevin Schade. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "publishedAt": "2026-12-24T21:25:47.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50872801-mauricio-pochettino-manchester-unite",
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "publishedAt": "2026-12-24T19:59:11.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50872830-europe-top-soccer-teams-real-madrid-",
-      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-      "publishedAt": "2026-12-24T18:06:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
