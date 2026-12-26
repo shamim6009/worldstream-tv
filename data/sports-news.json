@@ -1,23 +1,95 @@
 {
-  "generatedAt": "2026-12-26T19:00:46.326Z",
+  "generatedAt": "2026-12-26T22:43:08.800Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50851055-premier-league-live-updates-spurs-li",
-      "title": "Premier League live updates: Hull holding Liverpool level at Molineux",
-      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "publishedAt": "2026-12-26T18:49:56.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50886794-gianluigi-donnarumma-man-city",
+      "title": "Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
+      "summary": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "publishedAt": "2026-12-26T22:39:33.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50885552-david-moyes-everton-premier-league-s",
-      "title": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
-      "summary": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
-      "url": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
-      "publishedAt": "2026-12-26T18:45:23.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568406-html",
+      "title": "Allen stars against former team to topple Perth Scorchers",
+      "summary": "Craig Overton took a remarkable boundary catch as Melbourne Stars claimed an upset victory in the west",
+      "url": "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T22:19:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568349-html",
+      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+      "summary": "\"It's probably taken a lot more than what we all see,\" Matt Henry says of Kyle Jamieson, who returned to Test cricket in 2026 after two years out with a rare problem in his back",
+      "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T22:18:10.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50886704-was-very-disappointed-liverpool-draw-h",
+      "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
+      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
+      "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
+      "publishedAt": "2026-12-26T22:10:36.000Z",
       "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50886374-liverpool-andoni-iraola-hull-city",
+      "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+      "publishedAt": "2026-12-26T21:47:25.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50886428-joe-gomez-liverpool-hull",
+      "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+      "summary": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+      "publishedAt": "2026-12-26T21:38:29.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50882927-transfer-rumors-news-liverpool-barce",
+      "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+      "summary": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "publishedAt": "2026-12-26T20:28:52.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50885899-scott-parker-west-ham-championship",
+      "title": "Scott Parker takes positives from Norwich draw as West Ham extend unbeaten run",
+      "summary": "West Ham manager Scott Parker found the positives in his side extending their unbeaten run to three games after a 1-1 draw with Norwich at the London Stadium.",
+      "url": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
+      "publishedAt": "2026-12-26T20:00:11.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568405-html",
+      "title": "Shafali Verma, Richa Ghosh power India to 1-0",
+      "summary": "Earlier, Renuka Singh picked up two wickets to help restrict South Africa to 157 for 9",
+      "url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-26T19:50:26.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50885708-eng-vs-sa-2nd-test-england-refine-t",
+      "title": "England refine their hustle to offer South Africa no respite",
+      "summary": "Dedicated bowling display gives visitors golden opportunity to put series win in their grasp",
+      "url": "https://www.espn.com/cricket/story/_/id/50885708/eng-vs-sa-2nd-test-england-refine-their-hustle-offer-south-africa-no-respite",
+      "publishedAt": "2026-12-26T19:14:41.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -27,24 +99,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50885495/eng-vs-sa-2nd-test-bavuma-latest-show-grit-mask-south-africa-trouble-top",
       "publishedAt": "2026-12-26T18:27:59.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50885395-forest-clash-win-game",
-      "title": "Pochettino: Forest clash is a 'must-win game'",
-      "summary": "Mauricio Pochettino admitted that Manchester United are in \"surviving\" mode and need any incoming signings to perform immediately ahead of Sunday's Premier League clash with Nottingham Forest.",
-      "url": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
-      "publishedAt": "2026-12-26T18:19:47.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50884687-brentford-ellery-balcombe-premier-le",
-      "title": "Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club",
-      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut at managerless Ipswich -- 19 years after joining the club.",
-      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-      "publishedAt": "2026-12-26T16:39:28.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -75,42 +129,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50884615-psl-spending-not-sustainable-says-e",
-      "title": "PSL spending 'not sustainable' says ECB chief Richard Gould",
-      "summary": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
-      "url": "https://www.espn.com/cricket/story/_/id/50884615/psl-spending-not-sustainable-says-ecb-chief-richard-gould",
-      "publishedAt": "2026-12-26T16:00:45.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568382-html",
-      "title": "Sri Lanka seek to fix power game as India chase another milestone",
-      "summary": "Hosts will be looking to complete a sweep and finish the year with a 29th win - unprecedented for a Full Member team",
-      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T14:02:44.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568370-html",
-      "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
-      "summary": "Sixers' celebrations were subdued after Jafer Chohan was taken from the field in an ambulance following a collision with Lachlan Shaw",
-      "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T11:40:19.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568350-html",
-      "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
-      "summary": "Jamie Smith returned in place of Asa Tribe in England's only change to winning XI",
-      "url": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T08:25:22.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
       "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
       "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
@@ -125,24 +143,6 @@
       "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
       "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
       "publishedAt": "2026-12-22T00:18:19.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50817219-maresca-confident-man-city-appeal-affe",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "publishedAt": "2026-12-18T11:07:23.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50779589-harry-kane-champions-league-nations-",
-      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
-      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
-      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
-      "publishedAt": "2026-12-14T13:41:43.000Z",
       "sport": "football",
       "source": "ESPN"
     }
