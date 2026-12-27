@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-27T09:12:50.920Z",
+  "generatedAt": "2026-12-27T16:28:56.185Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568522-html",
+      "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
+      "summary": "David Bedingham helps steer South Africa through to close two down",
+      "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T16:16:59.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851408-premier-league-live-updates-man-unit",
+      "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "publishedAt": "2026-12-27T16:15:18.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50891753-donnarumma-need-resting-mistakes",
+      "title": "Maresca: Donnarumma may need resting after his mistakes",
+      "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
+      "publishedAt": "2026-12-27T15:56:24.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50890201-transfer-rumors-news-real-madrid-haa",
+      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+      "publishedAt": "2026-12-27T15:56:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50891437-uday-saharan-breaks-record-most-six",
+      "title": "Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy",
+      "summary": "The Punjab captain hit 18 sixes in his 196 off 107 balls against Goa, breaking Sameer Rizvi's record from earlier in the tournament",
+      "url": "https://www.espn.com/cricket/story/_/id/50891437/uday-saharan-breaks-record-most-sixes-innings-vijay-hazare-trophy",
+      "publishedAt": "2026-12-27T15:41:23.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568539-html",
+      "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
+      "summary": "Sri Lanka made two changes as well, bringing back Pathum Nissanka in place of Lahiru Udara, and replacing Dushmantha Chameera with the seam-bowling allrounder Chamindu Wickramasinghe",
+      "url": "https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T13:31:58.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50890557-brighton-fabian-hurzeler-jack-hinshe",
+      "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
+      "summary": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
+      "url": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
+      "publishedAt": "2026-12-27T12:09:58.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568415-html",
+      "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
+      "summary": "Scott Boland and Todd Murphy struck on their home ground after Josh Hazlewood broke a solid opening stand",
+      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T09:58:06.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568518-html",
       "title": "'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapon",
@@ -30,15 +102,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568415-html",
-      "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
-      "summary": "Scott Boland and Todd Murphy struck on their home ground after Josh Hazlewood broke a solid opening stand",
-      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T08:06:37.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568382-html",
       "title": "Sri Lanka seek to fix power game as India chase another milestone",
       "summary": "Hosts will be looking to complete a sweep and finish the year with a 29th win - unprecedented for a Full Member team",
@@ -48,38 +111,11 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50889103-vijay-hazare-trophy-injured-b-sai-s",
-      "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
-      "summary": "C Andre Siddarth will lead Tamil Nadu in the absence of B Sai Sudharsan, who hurt his back during the last round of Vijay Hazare Trophy games",
-      "url": "https://www.espn.com/cricket/story/_/id/50889103/vijay-hazare-trophy-injured-b-sai-sudharsan-miss-final-two-league-games-tamil-nadu",
-      "publishedAt": "2026-12-27T05:13:28.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-video-clip-id-50887782-doku-saves-donnarumma-excellent-goal",
       "title": "Doku saves Donnarumma with an excellent goal",
       "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
       "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
       "publishedAt": "2026-12-27T00:55:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50887683-bbl-2026-27-jafer-chohan-undergo-su",
-      "title": "Chohan to undergo surgery after SCG outfield collision",
-      "summary": "The legspinner suffered a facial fracture after the sickening incident with Lachlan Shaw against Brisbane Heat",
-      "url": "https://www.espn.com/cricket/story/_/id/50887683/bbl-2026-27-jafer-chohan-undergo-surgery-scg-outfield-collision",
-      "publishedAt": "2026-12-27T00:41:44.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50887438-donnarumma-making-unbelievable-mistake",
-      "title": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-      "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
-      "publishedAt": "2026-12-26T23:59:46.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -102,47 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50886794-gianluigi-donnarumma-man-city",
-      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-      "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "publishedAt": "2026-12-26T23:40:42.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50886875-xabi-alonso-frank-lampard-chelsea-li",
-      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "publishedAt": "2026-12-26T22:58:22.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50886962-arsenal-mikel-arteta-crystal-palace",
-      "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
-      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
-      "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
-      "publishedAt": "2026-12-26T22:52:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50882844-aus-vs-nz-boxing-day-test-mcg-kyle-",
-      "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
-      "summary": "\"It's probably taken a lot more than what we all see,\" Matt Henry says of Kyle Jamieson, who returned to Test cricket in 2026 after two years out with a rare problem in his back",
-      "url": "https://www.espn.com/cricket/story/_/id/50882844/aus-vs-nz-boxing-day-test-mcg-kyle-jamieson-100th-wicket-thrilled-says-matt-henry",
-      "publishedAt": "2026-12-26T22:21:03.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50886704-was-very-disappointed-liverpool-draw-h",
-      "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
-      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
-      "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
-      "publishedAt": "2026-12-26T22:10:36.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
+      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+      "publishedAt": "2026-12-23T11:30:22.000Z",
       "sport": "football",
       "source": "ESPN"
     }
