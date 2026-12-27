@@ -1,24 +1,123 @@
 {
-  "generatedAt": "2026-12-27T16:28:56.185Z",
+  "generatedAt": "2026-12-27T20:55:35.870Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50894003-want-rashford-stay-manchester-united",
+      "title": "Pochettino: I want Rashford to stay at Manchester United",
+      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
+      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+      "publishedAt": "2026-12-27T20:51:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50851408-premier-league-live-updates-man-unit",
+      "title": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
+      "summary": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "publishedAt": "2026-12-27T20:43:48.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50893298-everton-david-moyes-james-tarkowski-",
+      "title": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
+      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
+      "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
+      "publishedAt": "2026-12-27T20:00:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50892591-eng-vs-sa-2nd-test-atkinson-reveals",
+      "title": "Atkinson reveals his true character to save England from themselves",
+      "summary": "Top-order had squandered chance to put second Test out of reach, so allrounder showed his credentials",
+      "url": "https://www.espn.com/cricket/story/_/id/50892591/eng-vs-sa-2nd-test-atkinson-reveals-true-character-save-england",
+      "publishedAt": "2026-12-27T19:19:53.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50892926-eng-vs-sa-2nd-test-rabada-looks-fin",
+      "title": "Rabada looks to find a way, as South Africa seek to overturn their odds",
+      "summary": "First-innings deficit doesn't bode well for must-win contest, but fast bowler believes his team are fighting back",
+      "url": "https://www.espn.com/cricket/story/_/id/50892926/eng-vs-sa-2nd-test-rabada-looks-find-way-south-africa-seek-overturn-their-odds",
+      "publishedAt": "2026-12-27T19:00:25.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50892730-ind-vs-sl-rollercoaster-ride-shreya",
+      "title": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
+      "summary": "Ishan Kishan, who was named the Player of the Series, finished with the most runs in T20Is this year",
+      "url": "https://www.espn.com/cricket/story/_/id/50892730/ind-vs-sl-rollercoaster-ride-shreyas-iyer-first-year-full-t20i-captain",
+      "publishedAt": "2026-12-27T18:54:01.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50892088-man-united-protests-glazers-ownershi",
+      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+      "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
+      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
+      "publishedAt": "2026-12-27T18:38:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50892502-salman-naseer-interview-psl-shaken-",
+      "title": "Salman Naseer: 'PSL has shaken up the status quo. Fear it not, embrace it'",
+      "summary": "The PSL head talks about record direct signings, payment security, the league's growing impact, and more",
+      "url": "https://www.espn.com/cricket/story/_/id/50892502/salman-naseer-interview-psl-shaken-status-quo-fear-not-embrace-it",
+      "publishedAt": "2026-12-27T18:33:54.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50892651-fofana-apologise-chelsea-fans-mistakes",
+      "title": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
+      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
+      "publishedAt": "2026-12-27T18:32:35.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568570-html",
+      "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
+      "summary": "Pune produced 39 sixes and 501 runs in 40 overs, and gave both teams an explosive end to 2026",
+      "url": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T18:10:24.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568565-html",
+      "title": "Bavuma to be assessed after experiencing 'discomfort' in right hand",
+      "summary": "South Africa captain was hampered during latter stages of unbeaten innings on second evening",
+      "url": "https://www.cricinfo.com/ci/content/story/1568565.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T17:32:59.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50892068-ind-vs-sl-3rd-t20i-india-reap-rewar",
+      "title": "India reap rewards of Sooryavanshi's six-first approach",
+      "summary": "It is often said you can't win a T20 in the powerplay but you can certainly lose it. Sooryavanshi appears to have taken exception to that",
+      "url": "https://www.espn.com/cricket/story/_/id/50892068/ind-vs-sl-3rd-t20i-india-reap-rewards-vaibhav-sooryavanshi-six-first-approach",
+      "publishedAt": "2026-12-27T17:12:08.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568522-html",
       "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
       "summary": "David Bedingham helps steer South Africa through to close two down",
       "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T16:16:59.000Z",
+      "publishedAt": "2026-12-27T16:59:22.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50851408-premier-league-live-updates-man-unit",
-      "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
-      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "publishedAt": "2026-12-27T16:15:18.000Z",
-      "sport": "football",
-      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-video-clip-id-50891753-donnarumma-need-resting-mistakes",
@@ -30,119 +129,20 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50890201-transfer-rumors-news-real-madrid-haa",
-      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "publishedAt": "2026-12-27T15:56:01.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50891437-uday-saharan-breaks-record-most-six",
-      "title": "Uday Saharan smashes most sixes in an innings in Vijay Hazare Trophy",
-      "summary": "The Punjab captain hit 18 sixes in his 196 off 107 balls against Goa, breaking Sameer Rizvi's record from earlier in the tournament",
-      "url": "https://www.espn.com/cricket/story/_/id/50891437/uday-saharan-breaks-record-most-sixes-innings-vijay-hazare-trophy",
-      "publishedAt": "2026-12-27T15:41:23.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568539-html",
-      "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
-      "summary": "Sri Lanka made two changes as well, bringing back Pathum Nissanka in place of Lahiru Udara, and replacing Dushmantha Chameera with the seam-bowling allrounder Chamindu Wickramasinghe",
-      "url": "https://www.cricinfo.com/ci/content/story/1568539.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T13:31:58.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50890557-brighton-fabian-hurzeler-jack-hinshe",
-      "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-      "summary": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
-      "url": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
-      "publishedAt": "2026-12-27T12:09:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568415-html",
-      "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
-      "summary": "Scott Boland and Todd Murphy struck on their home ground after Josh Hazlewood broke a solid opening stand",
-      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T09:58:06.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568518-html",
-      "title": "'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapon",
-      "summary": "Ravindra took 4 for 14 at the MCG to bowl Australia out and put New Zealand ahead on day two",
-      "url": "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T09:04:01.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50889998-aus-vs-nz-3rd-test-steven-smith-cam",
-      "title": "The great Australian engine-room malfunction",
-      "summary": "Both Steven Smith and Cameron Green have got starts consistently at No. 4 and No. 5 respectively, but have usually failed to kick on and make substantial contributions",
-      "url": "https://www.espn.com/cricket/story/_/id/50889998/aus-vs-nz-3rd-test-steven-smith-cameron-green-getting-starts-not-doing-too-much-more",
-      "publishedAt": "2026-12-27T08:35:47.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50889931-ind-vs-sl-3rd-t20i-injured-dushmant",
-      "title": "Injured Chameera and Fernando ruled out of final T20I against India",
-      "summary": "\"Chameera is experiencing left ankle pain, while Fernando has chronic lower back pain. Both players are currently undergoing rehabilitation,\" a Sri Lanka Cricket statement said",
-      "url": "https://www.espn.com/cricket/story/_/id/50889931/ind-vs-sl-3rd-t20i-injured-dushmantha-chameera-binura-fernando-ruled-final-t20i-pune",
-      "publishedAt": "2026-12-27T08:15:16.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568382-html",
-      "title": "Sri Lanka seek to fix power game as India chase another milestone",
-      "summary": "Hosts will be looking to complete a sweep and finish the year with a 29th win - unprecedented for a Full Member team",
-      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T07:36:42.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50887782-doku-saves-donnarumma-excellent-goal",
-      "title": "Doku saves Donnarumma with an excellent goal",
-      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-      "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
-      "publishedAt": "2026-12-27T00:55:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50887445-referee-whistle-was-blown-too-quickly-",
-      "title": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
-      "summary": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
-      "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
-      "publishedAt": "2026-12-26T23:59:42.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50884687-brentford-ellery-balcombe-premier-le",
-      "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-      "publishedAt": "2026-12-26T23:53:07.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
       "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
       "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
       "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
       "publishedAt": "2026-12-23T11:30:22.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50852684-could-endrick-leave-real-madrid-januar",
+      "title": "Could Endrick leave Real Madrid in January?",
+      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
+      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
+      "publishedAt": "2026-12-22T00:18:19.000Z",
       "sport": "football",
       "source": "ESPN"
     }
