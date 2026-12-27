@@ -1,15 +1,60 @@
 {
-  "generatedAt": "2026-12-27T02:16:08.942Z",
+  "generatedAt": "2026-12-27T09:12:50.920Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568415-html",
-      "title": "Phillips' spectacular catch sparks New Zealand before Cummins responds",
-      "summary": "New Zealand cut through Australia's middle order on the second morning then Rachin Ravindra nipped out another key wicket before lunch",
-      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T01:49:00.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568518-html",
+      "title": "'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapon",
+      "summary": "Ravindra took 4 for 14 at the MCG to bowl Australia out and put New Zealand ahead on day two",
+      "url": "https://www.cricinfo.com/ci/content/story/1568518.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T09:04:01.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50889998-aus-vs-nz-3rd-test-steven-smith-cam",
+      "title": "The great Australian engine-room malfunction",
+      "summary": "Both Steven Smith and Cameron Green have got starts consistently at No. 4 and No. 5 respectively, but have usually failed to kick on and make substantial contributions",
+      "url": "https://www.espn.com/cricket/story/_/id/50889998/aus-vs-nz-3rd-test-steven-smith-cameron-green-getting-starts-not-doing-too-much-more",
+      "publishedAt": "2026-12-27T08:35:47.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50889931-ind-vs-sl-3rd-t20i-injured-dushmant",
+      "title": "Injured Chameera and Fernando ruled out of final T20I against India",
+      "summary": "\"Chameera is experiencing left ankle pain, while Fernando has chronic lower back pain. Both players are currently undergoing rehabilitation,\" a Sri Lanka Cricket statement said",
+      "url": "https://www.espn.com/cricket/story/_/id/50889931/ind-vs-sl-3rd-t20i-injured-dushmantha-chameera-binura-fernando-ruled-final-t20i-pune",
+      "publishedAt": "2026-12-27T08:15:16.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568415-html",
+      "title": "Australia chip away but Conway and Ravindra give New Zealand the edge",
+      "summary": "Scott Boland and Todd Murphy struck on their home ground after Josh Hazlewood broke a solid opening stand",
+      "url": "https://www.cricinfo.com/ci/content/story/1568415.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T08:06:37.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568382-html",
+      "title": "Sri Lanka seek to fix power game as India chase another milestone",
+      "summary": "Hosts will be looking to complete a sweep and finish the year with a 29th win - unprecedented for a Full Member team",
+      "url": "https://www.cricinfo.com/ci/content/story/1568382.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T07:36:42.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50889103-vijay-hazare-trophy-injured-b-sai-s",
+      "title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
+      "summary": "C Andre Siddarth will lead Tamil Nadu in the absence of B Sai Sudharsan, who hurt his back during the last round of Vijay Hazare Trophy games",
+      "url": "https://www.espn.com/cricket/story/_/id/50889103/vijay-hazare-trophy-injured-b-sai-sudharsan-miss-final-two-league-games-tamil-nadu",
+      "publishedAt": "2026-12-27T05:13:28.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-video-clip-id-50887782-doku-saves-donnarumma-excellent-goal",
@@ -93,57 +138,12 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568406-html",
-      "title": "Allen stars against former team to topple Perth Scorchers",
-      "summary": "Craig Overton took a remarkable boundary catch as Melbourne Stars claimed an upset victory in the west",
-      "url": "https://www.cricinfo.com/ci/content/story/1568406.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T22:19:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50885708-eng-vs-sa-2nd-test-england-refine-t",
-      "title": "England refine their hustle to offer South Africa no respite",
-      "summary": "Dedicated bowling display gives visitors golden opportunity to put series win in their grasp",
-      "url": "https://www.espn.com/cricket/story/_/id/50885708/eng-vs-sa-2nd-test-england-refine-their-hustle-offer-south-africa-no-respite",
-      "publishedAt": "2026-12-26T22:12:24.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-video-clip-id-50886704-was-very-disappointed-liverpool-draw-h",
       "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
       "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
       "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
       "publishedAt": "2026-12-26T22:10:36.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568405-html",
-      "title": "Shafali Verma, Richa Ghosh power India to 1-0",
-      "summary": "Earlier, Renuka Singh picked up two wickets to help restrict South Africa to 157 for 9",
-      "url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-26T19:50:26.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50885495-eng-vs-sa-2nd-test-bavuma-latest-sh",
-      "title": "Bavuma's latest show of grit can't mask South Africa's trouble at the top",
-      "summary": "Failure to capitalise on winning the toss was the continuation of a tricky trend for the World No.1 Test team",
-      "url": "https://www.espn.com/cricket/story/_/id/50885495/eng-vs-sa-2nd-test-bavuma-latest-show-grit-mask-south-africa-trouble-top",
-      "publishedAt": "2026-12-26T18:27:59.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50884196-eng-vs-sa-2nd-test-scan-gives-root-",
-      "title": "Scan gives Root all-clear following fielding injury scare",
-      "summary": "England captain struck metal pin used to hold boundary sponge in place, but scan reveals no damage",
-      "url": "https://www.espn.com/cricket/story/_/id/50884196/eng-vs-sa-2nd-test-scan-gives-root-all-clear-following-fielding-injury-scare",
-      "publishedAt": "2026-12-26T16:33:29.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     }
   ]
