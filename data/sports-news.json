@@ -1,31 +1,85 @@
 {
-  "generatedAt": "2026-12-27T20:55:35.870Z",
+  "generatedAt": "2026-12-28T00:35:42.204Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-video-clip-id-50894003-want-rashford-stay-manchester-united",
-      "title": "Pochettino: I want Rashford to stay at Manchester United",
-      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "publishedAt": "2026-12-27T20:51:44.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50895000-arsenal-crystal-palace-premier-leagu",
+      "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+      "publishedAt": "2026-12-28T00:19:32.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50851408-premier-league-live-updates-man-unit",
-      "title": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-      "summary": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "publishedAt": "2026-12-27T20:43:48.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50894970-common-sense-just-not-used-scenario-do",
+      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
+      "summary": "Steve Nicol, Shaka Hislop and Don Hutchison join Alexis Nunes on ESPN FC to discuss Hull City equalizer after Joe Gomez was sidelined by referee Darren England during Liverpool's 1-1 draw vs. Hull City.",
+      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "publishedAt": "2026-12-28T00:05:26.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50893298-everton-david-moyes-james-tarkowski-",
-      "title": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
-      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-      "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
-      "publishedAt": "2026-12-27T20:00:23.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50895056-pochettino-not-amend-current-starting-",
+      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+      "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "publishedAt": "2026-12-27T23:36:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50895292-chelsea-win-premier-league-relying-joa",
+      "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "publishedAt": "2026-12-27T23:36:19.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50895361-arsenal-currently-playing-predictable-",
+      "title": "Hislop: Arsenal are currently playing predictable football",
+      "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+      "url": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
+      "publishedAt": "2026-12-27T23:36:13.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50895524-man-united-move-relegation-zone-win-fo",
+      "title": "Man United move out of relegation zone with win over Forest",
+      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+      "publishedAt": "2026-12-27T23:27:09.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50895035-frank-miffed-var-arsenal-goal-havert",
+      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+      "publishedAt": "2026-12-27T23:02:18.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568582-html",
+      "title": "Green and Sams produce starring all-round roles in Sydney Thunder victory",
+      "summary": "The home side made the key decision to retire Cameron Bancroft and it proved a masterstroke as they produced a late surge of runs",
+      "url": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-27T21:35:48.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50891838-man-united-premier-league-survival-r",
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+      "publishedAt": "2026-12-27T21:30:35.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -57,30 +111,12 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50892088-man-united-protests-glazers-ownershi",
-      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-      "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-      "publishedAt": "2026-12-27T18:38:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-espn-com-cricket-story-id-50892502-salman-naseer-interview-psl-shaken-",
       "title": "Salman Naseer: 'PSL has shaken up the status quo. Fear it not, embrace it'",
       "summary": "The PSL head talks about record direct signings, payment security, the league's growing impact, and more",
       "url": "https://www.espn.com/cricket/story/_/id/50892502/salman-naseer-interview-psl-shaken-status-quo-fear-not-embrace-it",
       "publishedAt": "2026-12-27T18:33:54.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50892651-fofana-apologise-chelsea-fans-mistakes",
-      "title": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-      "publishedAt": "2026-12-27T18:32:35.000Z",
-      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -108,42 +144,6 @@
       "url": "https://www.espn.com/cricket/story/_/id/50892068/ind-vs-sl-3rd-t20i-india-reap-rewards-vaibhav-sooryavanshi-six-first-approach",
       "publishedAt": "2026-12-27T17:12:08.000Z",
       "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568522-html",
-      "title": "Gus Atkinson 75 gives England edge in see-sawing contest",
-      "summary": "David Bedingham helps steer South Africa through to close two down",
-      "url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-27T16:59:22.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50891753-donnarumma-need-resting-mistakes",
-      "title": "Maresca: Donnarumma may need resting after his mistakes",
-      "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-      "publishedAt": "2026-12-27T15:56:24.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50863477-real-madrid-jose-mourinho-coach-anal",
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "publishedAt": "2026-12-23T11:30:22.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50852684-could-endrick-leave-real-madrid-januar",
-      "title": "Could Endrick leave Real Madrid in January?",
-      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "publishedAt": "2026-12-22T00:18:19.000Z",
-      "sport": "football",
       "source": "ESPN"
     }
   ]
