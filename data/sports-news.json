@@ -1,14 +1,77 @@
 {
-  "generatedAt": "2026-12-28T18:33:46.764Z",
+  "generatedAt": "2026-12-29T02:10:03.703Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50902000-eng-vs-sa-2nd-test-england-changed-",
-      "title": "England's changed regime braces for a familiar final hurdle",
-      "summary": "Fourth-innings run-chases became a calling card of the Stokes-McCullum era. This team is braced for a whopper",
-      "url": "https://www.espn.com/cricket/story/_/id/50902000/eng-vs-sa-2nd-test-england-changed-regime-braces-familiar-final-hurdle",
-      "publishedAt": "2026-12-28T17:57:54.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568698-html",
+      "title": "Weatherald falls but positive morning lifts Australia's spirits",
+      "summary": "Kyle Jamieson made the breakthrough for New Zealand but their lead was whittled down briskly",
+      "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T01:47:38.000Z",
       "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50904134-tottenham-roberto-de-zerbi-brighton-",
+      "title": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
+      "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
+      "publishedAt": "2026-12-28T23:10:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50904294-rule-rashford-leaving-man-united-janua",
+      "title": "Olley: Don't rule out Rashford leaving Man United in January",
+      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "publishedAt": "2026-12-28T23:08:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50904180-could-arsenal-return-sign-vinicius-jun",
+      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
+      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
+      "publishedAt": "2026-12-28T22:50:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568692-html",
+      "title": "Johnson and Jacobs star for Heat in Gabba thriller",
+      "summary": "Tom Curran held his nerve in the final over to deny Mark Chapman who played a superb innings for Strikers",
+      "url": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-28T22:15:39.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50903442-1000-goals-better-winning-ballon-dor",
+      "title": "Ronaldo: 1,000 goals will be better than winning Ballon d'Or",
+      "summary": "Cristiano Ronaldo looks ahead to scoring the 1,000th competitive goal of his career.",
+      "url": "https://www.espn.com/video/clip/_/id/50903442/1000-goals-better-winning-ballon-dor",
+      "publishedAt": "2026-12-28T21:19:40.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50898888-transfer-rumors-news-real-madrid-bar",
+      "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+      "summary": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "publishedAt": "2026-12-28T20:53:57.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50902995-carlos-corberan-ipswich-town",
+      "title": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
+      "summary": "Talks between Ipswich Town and Carlos Corberan over the vacant head coach position have entered an advanced stage, the Press Association understands.",
+      "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
+      "publishedAt": "2026-12-28T20:48:15.000Z",
+      "sport": "football",
       "source": "ESPN"
     },
     {
@@ -66,24 +129,6 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50899117-tom-blundell-outlasts-australia-mcg",
-      "title": "'In a Tommy wonderland' - Blundell outlasts Australia with an MCG ton to savour",
-      "summary": "Seven years on from his century in a losing cause, he returned to become only the ninth overseas players to hit multiple hundreds against Australia at the MCG",
-      "url": "https://www.espn.com/cricket/story/_/id/50899117/tom-blundell-outlasts-australia-mcg-test-hundred-savour",
-      "publishedAt": "2026-12-28T14:16:37.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50899323-arsenal-premier-league-crystal-palac",
-      "title": "Arsenal's boring attack making for forgettable Premier League title bid",
-      "summary": "Thierry Henry is still the face of Arsenal in the Premier League rather than any of Mikel Arteta's squad of title winners.",
-      "url": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
-      "publishedAt": "2026-12-28T13:35:29.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568664-html",
       "title": "Miller returns to full-strength South Africa squad for England ODIs",
       "summary": "Dewald Brevis has been left out on form while Lhuan-dre Pretorius is out with a thumb fracture",
@@ -93,15 +138,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-49703019-premier-league-var-review-red-card-p",
-      "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "summary": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "publishedAt": "2026-12-28T12:56:58.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568340-html",
       "title": "Hennig, Fraser-McGurk, Bairstow keep Hurricanes winless",
       "summary": "Shai Hope smashed a 45-ball 74 in another below-par batting performance for Hurricanes, and Renegades had little trouble overhauling the DLS-revised target",
@@ -109,42 +145,6 @@
       "publishedAt": "2026-12-28T12:34:21.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50899698-pochettino-wants-rashford-stay-man-uni",
-      "title": "Pochettino wants Rashford to stay at Man United",
-      "summary": "Mauricio Pochettino discusses the January transfer window and Marcus Rashford's future, with the striker having been linked with a move away from Old Trafford.",
-      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
-      "publishedAt": "2026-12-28T12:04:20.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50899647-arteta-left-frustrated-arsenal-draw-cr",
-      "title": "Arteta left 'frustrated' after Arsenal's draw with Crystal Palace",
-      "summary": "Mikel Arteta couldn't hide his frustration after Crystal Palace came from behind to hold Arsenal to a 1-1 draw.",
-      "url": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
-      "publishedAt": "2026-12-28T11:59:13.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50899599-mikel-merino-arsenal-crystal-palace",
-      "title": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
-      "summary": "Mikel Merino cautioned Arsenal against dwelling on their disappointing 1-1 draw at Crystal Palace with festive fixtures coming thick and fast for the Premier League leaders.",
-      "url": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
-      "publishedAt": "2026-12-28T11:25:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50899291-arsenal-january-transfers-ian-wright",
-      "title": "Arsenal need January attacking signings - Ian Wright",
-      "summary": "Arsenal must add attacking reinforcements in the January transfer window, Ian Wright has said.",
-      "url": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
-      "publishedAt": "2026-12-28T10:31:33.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
