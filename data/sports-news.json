@@ -1,15 +1,78 @@
 {
-  "generatedAt": "2026-12-29T02:10:03.703Z",
+  "generatedAt": "2026-12-29T09:53:00.902Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568698-html",
-      "title": "Weatherald falls but positive morning lifts Australia's spirits",
-      "summary": "Kyle Jamieson made the breakthrough for New Zealand but their lead was whittled down briskly",
-      "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T01:47:38.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50908013-transfer-rumors-news-man-united-mate",
+      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "summary": "Tottenham Hotspur are reportedly looking to sign Cody Gakpo from Liverpool. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "publishedAt": "2026-12-29T09:52:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568752-html",
+      "title": "South Africa tail wags after rain as England are set 409-run chase",
+      "summary": "Rain delays start by half-an-hour before Jansen and Paterson extend lead",
+      "url": "https://www.cricinfo.com/ci/content/story/1568752.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T09:32:18.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568742-html",
+      "title": "Green frustrated by promising starts that deliver little",
+      "summary": "He says he is aware the time has come for him to shoulder the load of a senior player",
+      "url": "https://www.cricinfo.com/ci/content/story/1568742.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T09:31:41.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568738-html",
+      "title": "Smriti Mandhana and Shafali Verma gain in end-of-year ICC rankings update",
+      "summary": "Smriti Mandhana has stretched her lead at the top of the ODI batters' table, while Shafali Verma has now become the second-ranked batter in women's T20Is",
+      "url": "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T08:49:53.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50905863-how-many-players-improved-their-ave",
+      "title": "How many players have improved their averages after being appointed captain?",
+      "summary": "And how many batters have three or more centuries after their first five Tests?",
+      "url": "https://www.espn.com/cricket/story/_/id/50905863/how-many-players-improved-their-averages-being-appointed-captain",
+      "publishedAt": "2026-12-29T08:49:35.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568698-html",
+      "title": "Smith and Inglis dig deep to keep Australia afloat",
+      "summary": "Australia edged to an 87-run lead at the end of the fourth as New Zealand pushed for a series-clinching victory",
+      "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T08:48:02.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50899944-arsenal-mikel-arteta-premier-league-",
+      "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+      "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
+      "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+      "publishedAt": "2026-12-29T07:00:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50906260-vijay-hazare-trophy-gujarat-captain",
+      "title": "Urvil Patel: 'I don't start doubting myself or thinking about failure'",
+      "summary": "\"An India cap is the dream, everything else is preparation for that moment,\" Gujarat wicketkeeper-batter Urvil Patel says as he continues to score heavily in domestic cricket",
+      "url": "https://www.espn.com/cricket/story/_/id/50906260/vijay-hazare-trophy-gujarat-captain-urvil-patel-talks-ms-dhoni-impact-run-good-form",
+      "publishedAt": "2026-12-29T03:57:03.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50904134-tottenham-roberto-de-zerbi-brighton-",
@@ -75,76 +138,13 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568687-html",
-      "title": "BCCI appoints Ben Langley as CoE head of sports science and medicine",
-      "summary": "Langley brings with him both international and franchise experience, having worked with the England men's team and Mumbai Indians' global franchises",
-      "url": "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T17:15:52.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50902000-eng-vs-sa-2nd-test-england-changed-",
+      "title": "England's changed regime braces for a familiar final hurdle",
+      "summary": "Fourth-innings run-chases became a calling card of the Stokes-McCullum era. This team is braced for a whopper",
+      "url": "https://www.espn.com/cricket/story/_/id/50902000/eng-vs-sa-2nd-test-england-changed-regime-braces-familiar-final-hurdle",
+      "publishedAt": "2026-12-28T20:13:03.000Z",
       "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568688-html",
-      "title": "Mashrafe Mortaza arrested by Dhaka police",
-      "summary": "The authorities, however, did not immediately disclose the case or the specific charges for which he was detained.",
-      "url": "https://www.cricinfo.com/ci/content/story/1568688.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T17:12:04.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50901393-bobby-kerr-sunderland-1973-fa-cup-wi",
-      "title": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
-      "summary": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.",
-      "url": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79",
-      "publishedAt": "2026-12-28T16:23:00.000Z",
-      "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568645-html",
-      "title": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
-      "summary": "England bowlers made to toil with more in store on fourth morning, as record run-chase beckons",
-      "url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T16:08:21.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568677-html",
-      "title": "PSL 2027: Shadab Khan to continue as Islamabad United captain",
-      "summary": "He becomes United's fourth retention after the franchise directly signed Matt Henry, Mark Chapman and Jonny Bairstow",
-      "url": "https://www.cricinfo.com/ci/content/story/1568677.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T15:04:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50899934-marcus-rashford-man-united-youri-tie",
-      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
-      "publishedAt": "2026-12-28T14:18:29.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568664-html",
-      "title": "Miller returns to full-strength South Africa squad for England ODIs",
-      "summary": "Dewald Brevis has been left out on form while Lhuan-dre Pretorius is out with a thumb fracture",
-      "url": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T13:05:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568340-html",
-      "title": "Hennig, Fraser-McGurk, Bairstow keep Hurricanes winless",
-      "summary": "Shai Hope smashed a 45-ball 74 in another below-par batting performance for Hurricanes, and Renegades had little trouble overhauling the DLS-revised target",
-      "url": "https://www.cricinfo.com/ci/content/story/1568340.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-28T12:34:21.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
