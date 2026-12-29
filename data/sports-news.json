@@ -1,14 +1,113 @@
 {
-  "generatedAt": "2026-12-29T17:43:44.073Z",
+  "generatedAt": "2026-12-29T23:05:56.390Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50910487-liverpool-andoni-iraola-aston-villa-",
-      "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
-      "publishedAt": "2026-12-29T17:34:12.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50913919-anton-stach-nets-excellent-brace-hull",
+      "title": "Anton Stach nets excellent brace against Hull",
+      "summary": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
+      "publishedAt": "2026-12-29T22:57:09.000Z",
       "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50913810-tottenham-omar-marmoush-roberto-de-z",
+      "title": "Roberto De Zerbi: I 'loved' Omar Marmoush's reaction to public dressing down",
+      "summary": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton.",
+      "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
+      "publishedAt": "2026-12-29T22:54:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50913830-man-city-missed-opportunity-everton",
+      "title": "Onuoha: Man City 'missed an opportunity' against Everton",
+      "summary": "Nedum Onuoha reacts to the Everton vs. Manchester City 0-0 draw, saying that Manchester City missed an opportunity against an out of form Everton.",
+      "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
+      "publishedAt": "2026-12-29T22:50:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50911824-gianluigi-donnarumma-dropped-man-cit",
+      "title": "Gianluigi Donnarumma benched after series of errors as Man City draw at Everton",
+      "summary": "Gianluigi Donnarumma was dropped by Manchester City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "publishedAt": "2026-12-29T22:45:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50910249-mikel-arteta-max-dowman-arsenal",
+      "title": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
+      "summary": "Arsenal boss Mikel Arteta has hinted Max Dowman is set to play a more prominent role in the second half of the season after suggesting he \"needs to feel important\" in the squad.",
+      "url": "https://www.espn.com/soccer/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
+      "publishedAt": "2026-12-29T22:33:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50911531-everton-vs-manchester-city-live-upda",
+      "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+      "summary": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside.",
+      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "publishedAt": "2026-12-29T22:29:00.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568807-html",
+      "title": "All-round Spoors hits the roof in matchwinning display",
+      "summary": "Hobart Hurricanes have now lost all four games in the first part of the BBL seas while Melbourne Stars are managing the loss of key players impressively",
+      "url": "https://www.cricinfo.com/ci/content/story/1568807.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T22:19:52.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50908013-transfer-rumors-news-man-united-mate",
+      "title": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
+      "summary": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "publishedAt": "2026-12-29T22:06:06.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568806-html",
+      "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
+      "summary": "Forceful allround display lands first win of white-ball leg against India",
+      "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-29T20:08:00.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50910712-sa-vs-eng-2nd-test-brook-hits-cross",
+      "title": "Brook hits his crossroads as pugnacious approach falls flat again",
+      "summary": "There may have been merit in Centurion counterattack, but askance looks from coach tell another story",
+      "url": "https://www.espn.com/cricket/story/_/id/50910712/sa-vs-eng-2nd-test-brook-hits-crossroads-pugnacious-approach-falls-flat-again",
+      "publishedAt": "2026-12-29T19:31:28.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50911177-sa-vs-eng-2nd-test-switch-turns-kag",
+      "title": "The switch that turns Kagiso Rabada world-class",
+      "summary": "With a Test match on the line and his team needing him to lead their attack, Kagiso Rabada produced a menacing spell of fast bowling",
+      "url": "https://www.espn.com/cricket/story/_/id/50911177/sa-vs-eng-2nd-test-switch-turns-kagiso-rabada-world-class",
+      "publishedAt": "2026-12-29T18:01:54.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50910812-mashrafe-mortaza-placed-six-day-rem",
+      "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
+      "summary": "He was named in another case involving anti-government processions in Bangladesh",
+      "url": "https://www.espn.com/cricket/story/_/id/50910812/mashrafe-mortaza-placed-six-day-remand-anti-terrorism-case",
+      "publishedAt": "2026-12-29T17:48:30.000Z",
+      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -19,24 +118,6 @@
       "publishedAt": "2026-12-29T17:25:32.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568801-html",
-      "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
-      "summary": "The case involves his presence in anti-government processions",
-      "url": "https://www.cricinfo.com/ci/content/story/1568801.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T17:21:59.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50910712-sa-vs-eng-2nd-test-brook-hits-cross",
-      "title": "Brook hits his crossroads as pugnacious approach falls flat again",
-      "summary": "There may have been merit in Centurion counterattack, but askance looks from coach tell another story",
-      "url": "https://www.espn.com/cricket/story/_/id/50910712/sa-vs-eng-2nd-test-brook-hits-crossroads-pugnacious-approach-falls-flat-again",
-      "publishedAt": "2026-12-29T17:08:39.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568630-html",
@@ -57,92 +138,11 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568792-html",
-      "title": "Bavuma: 'We asked for character and attitude, and we got it'",
-      "summary": "South Africa captain proud of team's response after 191-run victory in second Test",
-      "url": "https://www.cricinfo.com/ci/content/story/1568792.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T15:08:41.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50908013-transfer-rumors-news-man-united-mate",
-      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "publishedAt": "2026-12-29T14:57:44.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568791-html",
-      "title": "Fleming 'annoyed' by nature of England's hefty defeat at Centurion",
-      "summary": "Coach says he'll speak to Jordan Cox about manner of his dismissal, edging Anrich Nortje to slip while trying to hit him back over his head",
-      "url": "https://www.cricinfo.com/ci/content/story/1568791.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T14:48:49.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50901619-man-united-january-transfers-signing",
-      "title": "Man United's January transfer window: Budget, needs and potential exits",
-      "summary": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
-      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-      "publishedAt": "2026-12-29T14:28:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50909060-mauricio-pochettino-manchester-unite",
-      "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-      "publishedAt": "2026-12-29T14:01:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50909494-wesley-fofana-chelsea-zack-nani",
-      "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-      "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-      "publishedAt": "2026-12-29T13:53:48.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568752-html",
-      "title": "Rabada, Nortje share eight as South Africa set up series decider",
-      "summary": "England batting collapses to high-quality pace under overcast skies",
-      "url": "https://www.cricinfo.com/ci/content/story/1568752.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T13:35:46.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50908676-declan-rice-real-madrid-marko-arnaut",
-      "title": "Declan Rice must join Real Madrid - Marko Arnautovic",
-      "summary": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
-      "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
-      "publishedAt": "2026-12-29T11:09:45.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50899944-arsenal-mikel-arteta-premier-league-",
-      "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-      "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
-      "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
-      "publishedAt": "2026-12-29T07:00:43.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50904294-rule-rashford-leaving-man-united-janua",
-      "title": "Olley: Don't rule out Rashford leaving Man United in January",
-      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
-      "publishedAt": "2026-12-28T23:08:12.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50904180-could-arsenal-return-sign-vinicius-jun",
+      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
+      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
+      "publishedAt": "2026-12-28T22:50:40.000Z",
       "sport": "football",
       "source": "ESPN"
     }
