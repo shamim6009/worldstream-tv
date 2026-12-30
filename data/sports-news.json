@@ -1,22 +1,49 @@
 {
-  "generatedAt": "2026-12-29T23:05:56.390Z",
+  "generatedAt": "2026-12-30T03:39:05.698Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-video-clip-id-50913919-anton-stach-nets-excellent-brace-hull",
-      "title": "Anton Stach nets excellent brace against Hull",
-      "summary": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
-      "publishedAt": "2026-12-29T22:57:09.000Z",
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568814-html",
+      "title": "Smith gets Smith as New Zealand chip away, Australia edge lead to 177",
+      "summary": "The visitors chiseled out three wickets on the final with all results still on the table at the MCG",
+      "url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T01:50:50.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50913390-manchester-city-enzo-maresca-transfe",
+      "title": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
+      "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
+      "publishedAt": "2026-12-30T01:12:12.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50913810-tottenham-omar-marmoush-roberto-de-z",
-      "title": "Roberto De Zerbi: I 'loved' Omar Marmoush's reaction to public dressing down",
+      "title": "Roberto De Zerbi: I 'love' Omar Marmoush's reaction to public dressing down",
       "summary": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton.",
       "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
-      "publishedAt": "2026-12-29T22:54:44.000Z",
+      "publishedAt": "2026-12-30T00:06:48.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50914201-max-dowman-special-talent-worth-using",
+      "title": "Arteta: Max Dowman has a 'special talent' worth using",
+      "summary": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
+      "url": "https://www.espn.com/video/clip/_/id/50914201/max-dowman-special-talent-worth-using",
+      "publishedAt": "2026-12-29T23:34:08.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50911824-gianluigi-donnarumma-dropped-man-cit",
+      "title": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
+      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "publishedAt": "2026-12-29T23:17:40.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -25,16 +52,25 @@
       "title": "Onuoha: Man City 'missed an opportunity' against Everton",
       "summary": "Nedum Onuoha reacts to the Everton vs. Manchester City 0-0 draw, saying that Manchester City missed an opportunity against an out of form Everton.",
       "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
-      "publishedAt": "2026-12-29T22:50:01.000Z",
+      "publishedAt": "2026-12-29T23:12:39.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50911824-gianluigi-donnarumma-dropped-man-cit",
-      "title": "Gianluigi Donnarumma benched after series of errors as Man City draw at Everton",
-      "summary": "Gianluigi Donnarumma was dropped by Manchester City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "publishedAt": "2026-12-29T22:45:01.000Z",
+      "id": "football-https-www-espn-com-video-clip-id-50914002-spurs-prepared-quick-brighton-free-kic",
+      "title": "Hislop: Spurs should have been prepared for quick Brighton free-kick",
+      "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
+      "url": "https://www.espn.com/video/clip/_/id/50914002/spurs-prepared-quick-brighton-free-kick",
+      "publishedAt": "2026-12-29T23:12:32.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50913919-anton-stach-nets-excellent-brace-hull",
+      "title": "Anton Stach nets excellent brace against Hull",
+      "summary": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
+      "publishedAt": "2026-12-29T22:57:09.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -48,15 +84,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50911531-everton-vs-manchester-city-live-upda",
-      "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-      "summary": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside.",
-      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "publishedAt": "2026-12-29T22:29:00.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568807-html",
       "title": "All-round Spoors hits the roof in matchwinning display",
       "summary": "Hobart Hurricanes have now lost all four games in the first part of the BBL seas while Melbourne Stars are managing the loss of key players impressively",
@@ -64,15 +91,6 @@
       "publishedAt": "2026-12-29T22:19:52.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50908013-transfer-rumors-news-man-united-mate",
-      "title": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
-      "summary": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "publishedAt": "2026-12-29T22:06:06.000Z",
-      "sport": "football",
-      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568806-html",
@@ -127,24 +145,6 @@
       "publishedAt": "2026-12-29T17:00:52.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568794-html",
-      "title": "Unchanged India bowl with an eye on series win",
-      "summary": "South Africa handed Yasmeen Khan a debut, while also bringing in Sune Luus and Seshnie Naidu",
-      "url": "https://www.cricinfo.com/ci/content/story/1568794.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T16:01:24.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50904180-could-arsenal-return-sign-vinicius-jun",
-      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
-      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
-      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-      "publishedAt": "2026-12-28T22:50:40.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
