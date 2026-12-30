@@ -1,15 +1,105 @@
 {
-  "generatedAt": "2026-12-30T11:34:06.380Z",
+  "generatedAt": "2026-12-30T19:02:56.259Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50902353-premier-league-live-updates-manchest",
+      "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
+      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+      "publishedAt": "2026-12-30T19:00:36.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50859056-scoutcenter-chelsea-midfield-january",
+      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+      "publishedAt": "2026-12-30T17:32:55.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50919438-chelsea-ban-players-fpl-joao-pedro-m",
+      "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "publishedAt": "2026-12-30T17:25:31.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568883-html",
+      "title": "SA bowl first in T20I series decider; India unchanged",
+      "summary": "SA brought in Bosch and Sekhukhune in place of Tunnicliffe and Khaka",
+      "url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T15:52:48.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50918388-transfer-rumors-news-psg-manchester-",
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "publishedAt": "2026-12-30T15:48:10.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50916553-steven-smith-quashes-retirement-rum",
+      "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+      "summary": "Smith says rumours about a retirement in Sydney is 'news to him' but did cast doubt on being at the 150th Test in March",
+      "url": "https://www.espn.com/cricket/story/_/id/50916553/steven-smith-quashes-retirement-rumours-unsure-mcg-return",
+      "publishedAt": "2026-12-30T14:32:44.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568874-html",
+      "title": "Sahibzada Farhan joins Abhishek Sharma as No.1 T20I batter",
+      "summary": "Temba Bavuma moved to second, Kagiso Rabada to fourth, and Gus Atkinson to fourth among Test batters, bowlers and allrounders, respectively",
+      "url": "https://www.cricinfo.com/ci/content/story/1568874.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T12:57:38.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568881-html",
+      "title": "Hyderabad Kingsmen drop Jason Gillespie as head coach",
+      "summary": "New Zealand's Martin Guptill is understood to be the frontrunner for the position",
+      "url": "https://www.cricinfo.com/ci/content/story/1568881.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T12:40:58.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50919207-dougie-freedman-saudi-arabia-manches",
       "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
       "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
       "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "publishedAt": "2026-12-30T11:29:07.000Z",
+      "publishedAt": "2026-12-30T12:31:15.000Z",
       "sport": "football",
       "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568879-html",
+      "title": "GIlkes and bowlers help Sydney Thunder crush Perth Scorchers",
+      "summary": "Lockie Ferguson and Tom Andrews took three wickets each as Scorchers folded for 112 chasing 196",
+      "url": "https://www.cricinfo.com/ci/content/story/1568879.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T12:30:38.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568870-html",
+      "title": "Root may return to No.3 as England seek to shore up faltering batting",
+      "summary": "Coach Fleming says promotion is an option, with series up for grabs at Cape Town next week",
+      "url": "https://www.cricinfo.com/ci/content/story/1568870.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T12:04:20.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568865-html",
@@ -48,101 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568868-html",
-      "title": "Starc, Renshaw 'on track' for Sydney as selection calls for India loom",
-      "summary": "Conditions at the SCG will be of significant interest for the final Test against New Zealand after spin played a key role in the Sheffield Shield",
-      "url": "https://www.cricinfo.com/ci/content/story/1568868.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-30T10:36:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50918879-australia-struggling-take-20-wicket",
-      "title": "Alarms you can't snooze: Australia struggling to take 20 wickets and convert batting starts",
-      "summary": "They have been fielding an ageing bowling attack and have given 11 wickets to the left-arm spin of Rachin Ravindra before touring India next month",
-      "url": "https://www.espn.com/cricket/story/_/id/50918879/australia-struggling-take-20-wickets-convert-batting-starts",
-      "publishedAt": "2026-12-30T10:29:25.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50917436-ireland-women-batter-rebecca-stokel",
-      "title": "Stokell free to resume career as doping suspension ends",
-      "summary": "The Ireland batter served a two-month backdated suspension after testing positive for canrenone",
-      "url": "https://www.espn.com/cricket/story/_/id/50917436/ireland-women-batter-rebecca-stokell-free-resume-career-doping-suspension-ends",
-      "publishedAt": "2026-12-30T09:48:45.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50918455-sri-lanka-drop-wanindu-hasaranga-ma",
-      "title": "Sri Lanka drop Hasaranga and Theekshana for New Zealand ODIs",
-      "summary": "Seamer Mohamed Shiraz, 31, has earned a recall after playing two ODIs in 2024",
-      "url": "https://www.espn.com/cricket/story/_/id/50918455/sri-lanka-drop-wanindu-hasaranga-maheesh-theekshana-new-zealand-odis",
-      "publishedAt": "2026-12-30T09:19:01.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50916553-steven-smith-quashes-retirement-rum",
-      "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
-      "summary": "Smith says rumours about a retirement in Sydney is 'news to him' but did cast doubt on being at the 150th Test in March",
-      "url": "https://www.espn.com/cricket/story/_/id/50916553/steven-smith-quashes-retirement-rumours-unsure-mcg-return",
-      "publishedAt": "2026-12-30T09:09:04.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50918521-south-africa-almost-there-new-zeala",
-      "title": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt",
-      "summary": "England are out, while India have an outside chance to make it to the final at The Oval",
-      "url": "https://www.espn.com/cricket/story/_/id/50918521/south-africa-almost-there-new-zealand-australia-india-hunt",
-      "publishedAt": "2026-12-30T09:02:57.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50918388-transfer-rumors-news-psg-manchester-",
-      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "publishedAt": "2026-12-30T08:43:43.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-espn-story-id-50918294-ayew-african-players-championship-char",
-      "title": "Ayew and crew - African players leading the Championship charge to the Premier League",
-      "summary": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
-      "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
-      "publishedAt": "2026-12-30T08:18:34.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50918216-wayne-rooney-marcus-rashford-man-uni",
       "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
       "summary": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
       "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
       "publishedAt": "2026-12-30T08:01:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50859056-scoutcenter-chelsea-midfield-january",
-      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-      "publishedAt": "2026-12-30T07:58:35.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50913390-manchester-city-enzo-maresca-transfe",
-      "title": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
-      "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
-      "publishedAt": "2026-12-30T01:12:12.000Z",
       "sport": "football",
       "source": "ESPN"
     }
