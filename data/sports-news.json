@@ -1,15 +1,141 @@
 {
-  "generatedAt": "2026-12-30T03:39:05.698Z",
+  "generatedAt": "2026-12-30T11:34:06.380Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568814-html",
-      "title": "Smith gets Smith as New Zealand chip away, Australia edge lead to 177",
-      "summary": "The visitors chiseled out three wickets on the final with all results still on the table at the MCG",
-      "url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-30T01:50:50.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50919207-dougie-freedman-saudi-arabia-manches",
+      "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+      "publishedAt": "2026-12-30T11:29:07.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568865-html",
+      "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
+      "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
+      "url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T11:07:42.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50643074-transfer-window-january-man-united-a",
+      "title": "January transfer window preview: What do Europe's big clubs need?",
+      "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+      "publishedAt": "2026-12-30T10:57:55.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50918952-david-moyes-everton-man-city-transfe",
+      "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+      "summary": "David Moyes has warned Everton fans to be \"careful what you wish for\" after coming under pressure in recent weeks.",
+      "url": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+      "publishedAt": "2026-12-30T10:44:56.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50917773-andhra-storm-quarters-tn-bow-jaiswa",
+      "title": "Andhra storm into quarters as TN bow out; Jaiswal ton powers Mumbai",
+      "summary": "Karnataka maintain perfect record and will meet Gujarat in the quarter-final, while Vidarbha will face Chhattisgarh",
+      "url": "https://www.espn.com/cricket/story/_/id/50917773/andhra-storm-quarters-tn-bow-jaiswal-ton-powers-mumbai",
+      "publishedAt": "2026-12-30T10:39:03.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568868-html",
+      "title": "Starc, Renshaw 'on track' for Sydney as selection calls for India loom",
+      "summary": "Conditions at the SCG will be of significant interest for the final Test against New Zealand after spin played a key role in the Sheffield Shield",
+      "url": "https://www.cricinfo.com/ci/content/story/1568868.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T10:36:52.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50918879-australia-struggling-take-20-wicket",
+      "title": "Alarms you can't snooze: Australia struggling to take 20 wickets and convert batting starts",
+      "summary": "They have been fielding an ageing bowling attack and have given 11 wickets to the left-arm spin of Rachin Ravindra before touring India next month",
+      "url": "https://www.espn.com/cricket/story/_/id/50918879/australia-struggling-take-20-wickets-convert-batting-starts",
+      "publishedAt": "2026-12-30T10:29:25.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50917436-ireland-women-batter-rebecca-stokel",
+      "title": "Stokell free to resume career as doping suspension ends",
+      "summary": "The Ireland batter served a two-month backdated suspension after testing positive for canrenone",
+      "url": "https://www.espn.com/cricket/story/_/id/50917436/ireland-women-batter-rebecca-stokell-free-resume-career-doping-suspension-ends",
+      "publishedAt": "2026-12-30T09:48:45.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50918455-sri-lanka-drop-wanindu-hasaranga-ma",
+      "title": "Sri Lanka drop Hasaranga and Theekshana for New Zealand ODIs",
+      "summary": "Seamer Mohamed Shiraz, 31, has earned a recall after playing two ODIs in 2024",
+      "url": "https://www.espn.com/cricket/story/_/id/50918455/sri-lanka-drop-wanindu-hasaranga-maheesh-theekshana-new-zealand-odis",
+      "publishedAt": "2026-12-30T09:19:01.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50916553-steven-smith-quashes-retirement-rum",
+      "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+      "summary": "Smith says rumours about a retirement in Sydney is 'news to him' but did cast doubt on being at the 150th Test in March",
+      "url": "https://www.espn.com/cricket/story/_/id/50916553/steven-smith-quashes-retirement-rumours-unsure-mcg-return",
+      "publishedAt": "2026-12-30T09:09:04.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50918521-south-africa-almost-there-new-zeala",
+      "title": "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt",
+      "summary": "England are out, while India have an outside chance to make it to the final at The Oval",
+      "url": "https://www.espn.com/cricket/story/_/id/50918521/south-africa-almost-there-new-zealand-australia-india-hunt",
+      "publishedAt": "2026-12-30T09:02:57.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50918388-transfer-rumors-news-psg-manchester-",
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "publishedAt": "2026-12-30T08:43:43.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-espn-story-id-50918294-ayew-african-players-championship-char",
+      "title": "Ayew and crew - African players leading the Championship charge to the Premier League",
+      "summary": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
+      "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
+      "publishedAt": "2026-12-30T08:18:34.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50918216-wayne-rooney-marcus-rashford-man-uni",
+      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "summary": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
+      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+      "publishedAt": "2026-12-30T08:01:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50859056-scoutcenter-chelsea-midfield-january",
+      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+      "publishedAt": "2026-12-30T07:58:35.000Z",
+      "sport": "football",
+      "source": "ESPN"
     },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50913390-manchester-city-enzo-maresca-transfe",
@@ -19,132 +145,6 @@
       "publishedAt": "2026-12-30T01:12:12.000Z",
       "sport": "football",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50913810-tottenham-omar-marmoush-roberto-de-z",
-      "title": "Roberto De Zerbi: I 'love' Omar Marmoush's reaction to public dressing down",
-      "summary": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton.",
-      "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
-      "publishedAt": "2026-12-30T00:06:48.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50914201-max-dowman-special-talent-worth-using",
-      "title": "Arteta: Max Dowman has a 'special talent' worth using",
-      "summary": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
-      "url": "https://www.espn.com/video/clip/_/id/50914201/max-dowman-special-talent-worth-using",
-      "publishedAt": "2026-12-29T23:34:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50911824-gianluigi-donnarumma-dropped-man-cit",
-      "title": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "publishedAt": "2026-12-29T23:17:40.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50913830-man-city-missed-opportunity-everton",
-      "title": "Onuoha: Man City 'missed an opportunity' against Everton",
-      "summary": "Nedum Onuoha reacts to the Everton vs. Manchester City 0-0 draw, saying that Manchester City missed an opportunity against an out of form Everton.",
-      "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
-      "publishedAt": "2026-12-29T23:12:39.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50914002-spurs-prepared-quick-brighton-free-kic",
-      "title": "Hislop: Spurs should have been prepared for quick Brighton free-kick",
-      "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
-      "url": "https://www.espn.com/video/clip/_/id/50914002/spurs-prepared-quick-brighton-free-kick",
-      "publishedAt": "2026-12-29T23:12:32.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50913919-anton-stach-nets-excellent-brace-hull",
-      "title": "Anton Stach nets excellent brace against Hull",
-      "summary": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
-      "publishedAt": "2026-12-29T22:57:09.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50910249-mikel-arteta-max-dowman-arsenal",
-      "title": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
-      "summary": "Arsenal boss Mikel Arteta has hinted Max Dowman is set to play a more prominent role in the second half of the season after suggesting he \"needs to feel important\" in the squad.",
-      "url": "https://www.espn.com/soccer/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
-      "publishedAt": "2026-12-29T22:33:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568807-html",
-      "title": "All-round Spoors hits the roof in matchwinning display",
-      "summary": "Hobart Hurricanes have now lost all four games in the first part of the BBL seas while Melbourne Stars are managing the loss of key players impressively",
-      "url": "https://www.cricinfo.com/ci/content/story/1568807.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T22:19:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568806-html",
-      "title": "Kapp, Tryon turn on the style as South Africa square T20I series",
-      "summary": "Forceful allround display lands first win of white-ball leg against India",
-      "url": "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T20:08:00.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50910712-sa-vs-eng-2nd-test-brook-hits-cross",
-      "title": "Brook hits his crossroads as pugnacious approach falls flat again",
-      "summary": "There may have been merit in Centurion counterattack, but askance looks from coach tell another story",
-      "url": "https://www.espn.com/cricket/story/_/id/50910712/sa-vs-eng-2nd-test-brook-hits-crossroads-pugnacious-approach-falls-flat-again",
-      "publishedAt": "2026-12-29T19:31:28.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50911177-sa-vs-eng-2nd-test-switch-turns-kag",
-      "title": "The switch that turns Kagiso Rabada world-class",
-      "summary": "With a Test match on the line and his team needing him to lead their attack, Kagiso Rabada produced a menacing spell of fast bowling",
-      "url": "https://www.espn.com/cricket/story/_/id/50911177/sa-vs-eng-2nd-test-switch-turns-kagiso-rabada-world-class",
-      "publishedAt": "2026-12-29T18:01:54.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50910812-mashrafe-mortaza-placed-six-day-rem",
-      "title": "Mashrafe Mortaza placed on six-day remand in anti-terrorism case",
-      "summary": "He was named in another case involving anti-government processions in Bangladesh",
-      "url": "https://www.espn.com/cricket/story/_/id/50910812/mashrafe-mortaza-placed-six-day-remand-anti-terrorism-case",
-      "publishedAt": "2026-12-29T17:48:30.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568802-html",
-      "title": "James Rew added to England's Test squad for Cape Town",
-      "summary": "England add another replacement to their squad after Tribe underwent eye surgery on Christmas Eve",
-      "url": "https://www.cricinfo.com/ci/content/story/1568802.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T17:25:32.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568630-html",
-      "title": "Jack Leach drafted into England squad ahead of Cape Town Test",
-      "summary": "Selectors call for spin cover amid illness concerns among tour party",
-      "url": "https://www.cricinfo.com/ci/content/story/1568630.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-29T17:00:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
