@@ -1,33 +1,96 @@
 {
-  "generatedAt": "2026-12-30T19:02:56.259Z",
+  "generatedAt": "2026-12-31T00:35:11.906Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50902353-premier-league-live-updates-manchest",
-      "title": "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
-      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
-      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-      "publishedAt": "2026-12-30T19:00:36.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50924347-federico-chiesa-liverpool-premier-le",
+      "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
+      "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
+      "publishedAt": "2026-12-31T00:31:36.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50859056-scoutcenter-chelsea-midfield-january",
-      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-      "publishedAt": "2026-12-30T17:32:55.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50923843-chelsea-xabi-alonso-morgan-rogers",
+      "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
+      "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
+      "publishedAt": "2026-12-31T00:27:20.000Z",
       "sport": "football",
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50919438-chelsea-ban-players-fpl-joao-pedro-m",
-      "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
-      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
-      "publishedAt": "2026-12-30T17:25:31.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50924166-liverpool-aston-villa-federico-chies",
+      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
+      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+      "publishedAt": "2026-12-31T00:25:15.000Z",
       "sport": "football",
       "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50924155-frank-lampard-human-side-var-coventr",
+      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
+      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
+      "publishedAt": "2026-12-30T23:58:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50923864-man-united-mauricio-pochettino-trans",
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
+      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "publishedAt": "2026-12-30T23:49:21.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50924013-onuoha-shocked-penalty-man-united-were",
+      "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
+      "summary": "Nedum Onuoha says Reinildo's challenge on Harry Maguire was \"obviously not a penalty\" despite Manchester United being awarded the spot kick.",
+      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
+      "publishedAt": "2026-12-30T23:33:01.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50924004-man-united-resurgence-continues-2-0-wi",
+      "title": "Man United's resurgence continues with 2-0 win over Sunderland",
+      "summary": "Marcus Rashford delivers a goal and an assist to spark Mauricio Pochettino's first back-to-back Premier League wins of the season and lift Manchester United four points clear of the drop zone.",
+      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
+      "publishedAt": "2026-12-30T23:30:50.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50918388-transfer-rumors-news-psg-manchester-",
+      "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
+      "summary": "Could Paris Saint-Germain's Warren Zaïre-Emery be headed to the Premier League? Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "publishedAt": "2026-12-30T23:03:23.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-f1-story-id-50919545-2027-new-year-honours-sports",
+      "title": "New Year Honours: Lando Norris, Aaron Ramsey get MBEs, Jonny Bairstow awarded OBE",
+      "summary": "F1 champion Lando Norris, former Wales captain Aaron Ramsey and England cricketers Jonny Bairstow and Chris Woakes among stars featured on the New Year Honours list.",
+      "url": "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports",
+      "publishedAt": "2026-12-30T22:31:10.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568974-html",
+      "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+      "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
+      "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-30T19:24:27.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568883-html",
@@ -37,15 +100,6 @@
       "publishedAt": "2026-12-30T15:52:48.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50918388-transfer-rumors-news-psg-manchester-",
-      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "publishedAt": "2026-12-30T15:48:10.000Z",
-      "sport": "football",
-      "source": "ESPN"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50916553-steven-smith-quashes-retirement-rum",
@@ -75,15 +129,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50919207-dougie-freedman-saudi-arabia-manches",
-      "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
-      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
-      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "publishedAt": "2026-12-30T12:31:15.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568879-html",
       "title": "GIlkes and bowlers help Sydney Thunder crush Perth Scorchers",
       "summary": "Lockie Ferguson and Tom Andrews took three wickets each as Scorchers folded for 112 chasing 196",
@@ -100,51 +145,6 @@
       "publishedAt": "2026-12-30T12:04:20.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568865-html",
-      "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
-      "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
-      "url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-30T11:07:42.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50643074-transfer-window-january-man-united-a",
-      "title": "January transfer window preview: What do Europe's big clubs need?",
-      "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-      "url": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-      "publishedAt": "2026-12-30T10:57:55.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50918952-david-moyes-everton-man-city-transfe",
-      "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
-      "summary": "David Moyes has warned Everton fans to be \"careful what you wish for\" after coming under pressure in recent weeks.",
-      "url": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
-      "publishedAt": "2026-12-30T10:44:56.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50917773-andhra-storm-quarters-tn-bow-jaiswa",
-      "title": "Andhra storm into quarters as TN bow out; Jaiswal ton powers Mumbai",
-      "summary": "Karnataka maintain perfect record and will meet Gujarat in the quarter-final, while Vidarbha will face Chhattisgarh",
-      "url": "https://www.espn.com/cricket/story/_/id/50917773/andhra-storm-quarters-tn-bow-jaiswal-ton-powers-mumbai",
-      "publishedAt": "2026-12-30T10:39:03.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50918216-wayne-rooney-marcus-rashford-man-uni",
-      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
-      "summary": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
-      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
-      "publishedAt": "2026-12-30T08:01:12.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
