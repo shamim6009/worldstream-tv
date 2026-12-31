@@ -1,13 +1,31 @@
 {
-  "generatedAt": "2026-12-31T15:59:12.484Z",
+  "generatedAt": "2026-12-31T21:47:51.456Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50930551-pakistan-add-alex-ross-coaching-sta",
+      "title": "Pakistan add Alex Ross to coaching staff",
+      "summary": "Australian set to join as fielding coach in a consultant capacity",
+      "url": "https://www.espn.com/cricket/story/_/id/50930551/pakistan-add-alex-ross-coaching-staff",
+      "publishedAt": "2026-12-31T17:44:03.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50930577-why-ogden-rule-rashford-leaving-man-ut",
+      "title": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "summary": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "publishedAt": "2026-12-31T17:32:44.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "football-https-www-espn-com-soccer-story-id-50926349-premier-league-midseason-awards-2026",
       "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
       "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
-      "publishedAt": "2026-12-31T14:59:06.000Z",
+      "publishedAt": "2026-12-31T16:34:03.000Z",
       "sport": "football",
       "source": "ESPN"
     },
@@ -93,15 +111,6 @@
       "source": "ESPN"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50928341-xabi-alonso-chizaram-ezenwata-chelse",
-      "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
-      "summary": "Xabi Alonso has promised more opportunities for Chelsea's teenage forward Chizaram Ezenwata after an encouraging first start in Wednesday's 4-0 win at Ipswich.",
-      "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
-      "publishedAt": "2026-12-31T11:38:30.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1568974-html",
       "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
       "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
@@ -136,15 +145,6 @@
       "publishedAt": "2026-12-31T03:19:51.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50925572-allan-border-medal-fifth-day-sydney",
-      "title": "Allan Border Medal on fifth day of Sydney Test as CA make award voting changes",
-      "summary": "From 2027, awards will move to calendar-year voting and be made public in real time",
-      "url": "https://www.espn.com/cricket/story/_/id/50925572/allan-border-medal-fifth-day-sydney-test-ca-make-award-voting-changes",
-      "publishedAt": "2026-12-31T02:46:32.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
     }
   ]
 }
