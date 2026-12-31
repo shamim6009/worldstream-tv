@@ -1,15 +1,114 @@
 {
-  "generatedAt": "2026-12-31T07:42:19.370Z",
+  "generatedAt": "2026-12-31T15:59:12.484Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "football-https-www-espn-com-soccer-story-id-50924034-mikel-arteta-myles-lewis-skelly-arse",
-      "title": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-      "publishedAt": "2026-12-31T07:17:52.000Z",
+      "id": "football-https-www-espn-com-soccer-story-id-50926349-premier-league-midseason-awards-2026",
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "publishedAt": "2026-12-31T14:59:06.000Z",
       "sport": "football",
       "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569916-html",
+      "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+      "summary": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
+      "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-31T14:39:52.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50929049-daniel-farke-new-contract-leeds-unit",
+      "title": "Daniel Farke signs new contract at high-flying Leeds United",
+      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "publishedAt": "2026-12-31T14:11:10.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50929013-kobbie-mainoo-man-united-mauricio-po",
+      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+      "publishedAt": "2026-12-31T14:06:39.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50928411-england-set-pick-liam-patterson-whi",
+      "title": "England set to pick Liam Patterson-White for Cape Town decider",
+      "summary": "Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery",
+      "url": "https://www.espn.com/cricket/story/_/id/50928411/england-set-pick-liam-patterson-white-cape-town-decider",
+      "publishedAt": "2026-12-31T14:02:43.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50919001-four-innovations-future-soccer-set-p",
+      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+      "summary": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+      "url": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
+      "publishedAt": "2026-12-31T12:50:49.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569905-html",
+      "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+      "summary": "Melbourne Stars folded for 103 in pursuit of 168, as Haris Rauf grabbed 4 for 17 for Strikers",
+      "url": "https://www.cricinfo.com/ci/content/story/1569905.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-31T12:30:54.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50911361-manchester-united-january-transfers-",
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "publishedAt": "2026-12-31T12:11:10.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50927856-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "summary": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "publishedAt": "2026-12-31T12:10:05.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50928361-arsenal-max-dowman-contract",
+      "title": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
+      "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
+      "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+      "publishedAt": "2026-12-31T12:02:59.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50928341-xabi-alonso-chizaram-ezenwata-chelse",
+      "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+      "summary": "Xabi Alonso has promised more opportunities for Chelsea's teenage forward Chizaram Ezenwata after an encouraging first start in Wednesday's 4-0 win at Ipswich.",
+      "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
+      "publishedAt": "2026-12-31T11:38:30.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568974-html",
+      "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
+      "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
+      "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+      "publishedAt": "2026-12-31T08:55:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
     },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50927317-switch-hit-podcast-sa-vs-eng-2nd-te",
@@ -46,105 +145,6 @@
       "publishedAt": "2026-12-31T02:46:32.000Z",
       "sport": "cricket",
       "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50923864-man-united-mauricio-pochettino-trans",
-      "title": "Pochettino: Man United still need signings despite easing relegation fears",
-      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
-      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-      "publishedAt": "2026-12-31T01:30:16.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568876-html",
-      "title": "Lyon 'in the plans' for India tour as Australia juggle spin options",
-      "summary": "Head coach Andrew McDonald also said Todd Murphy's impressive showing at the MCG has added another dimension to Australia's spin selection debate",
-      "url": "https://www.cricinfo.com/ci/content/story/1568876.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-31T01:07:55.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50924166-liverpool-aston-villa-federico-chies",
-      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "publishedAt": "2026-12-31T00:40:26.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50924347-federico-chiesa-liverpool-premier-le",
-      "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-      "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-      "publishedAt": "2026-12-31T00:31:36.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50923843-chelsea-xabi-alonso-morgan-rogers",
-      "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
-      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
-      "publishedAt": "2026-12-31T00:27:20.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50924155-frank-lampard-human-side-var-coventr",
-      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-      "publishedAt": "2026-12-30T23:58:03.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50924013-onuoha-shocked-penalty-man-united-were",
-      "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
-      "summary": "Nedum Onuoha says Reinildo's challenge on Harry Maguire was \"obviously not a penalty\" despite Manchester United being awarded the spot kick.",
-      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
-      "publishedAt": "2026-12-30T23:33:01.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50924004-man-united-resurgence-continues-2-0-wi",
-      "title": "Man United's resurgence continues with 2-0 win over Sunderland",
-      "summary": "Marcus Rashford delivers a goal and an assist to spark Mauricio Pochettino's first back-to-back Premier League wins of the season and lift Manchester United four points clear of the drop zone.",
-      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
-      "publishedAt": "2026-12-30T23:30:50.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-f1-story-id-50919545-2027-new-year-honours-sports",
-      "title": "New Year Honours: Lando Norris, Aaron Ramsey get MBEs, Jonny Bairstow awarded OBE",
-      "summary": "F1 champion Lando Norris, former Wales captain Aaron Ramsey and England cricketers Jonny Bairstow and Chris Woakes among stars featured on the New Year Honours list.",
-      "url": "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports",
-      "publishedAt": "2026-12-30T22:31:10.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568974-html",
-      "title": "Sekhukhune, Wolvaardt and Luus lead SA to victory in decider against India",
-      "summary": "South Africa restricted India to 134, before a 96-run stand between Wolvaardt and Luus all but confirmed the win",
-      "url": "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-30T19:24:27.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568883-html",
-      "title": "SA bowl first in T20I series decider; India unchanged",
-      "summary": "SA brought in Bosch and Sekhukhune in place of Tunnicliffe and Khaka",
-      "url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-30T15:52:48.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
     }
   ]
 }
