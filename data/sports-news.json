@@ -1,13 +1,112 @@
 {
-  "generatedAt": "2027-01-01T10:04:07.320Z",
+  "generatedAt": "2027-01-01T18:25:30.392Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1568881-html",
-      "title": "Hyderabad Kingsmen set to drop Jason Gillespie as head coach",
-      "summary": "New Zealand's Martin Guptill is understood to be the frontrunner for the position",
-      "url": "https://www.cricinfo.com/ci/content/story/1568881.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T09:33:41.000Z",
+      "id": "cricket-https-www-espn-com-cricket-story-id-50938329-matheesha-pathirana-pavan-rathnayak",
+      "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
+      "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
+      "url": "https://www.espn.com/cricket/story/_/id/50938329/matheesha-pathirana-pavan-rathnayake-led-sri-lanka-t20i-squad-new-zealand-tour",
+      "publishedAt": "2027-01-01T18:22:28.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570036-html",
+      "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
+      "summary": "\"If somebody gets attacked with the short ball, a perception starts to build, but that's not always the truth and in Shreyas' case it's not\"",
+      "url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T16:33:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570035-html",
+      "title": "Atkinson ready to shoulder load as England approach series summit",
+      "summary": "Tourists hoping to shake off Centurion batting malfunction in the shadow of Table Mountain",
+      "url": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T16:30:25.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570032-html",
+      "title": "South Africa aiming to peak at right time again in Test summer finale",
+      "summary": "Settled hosts pondering spin options for \"iconic\" series decider at Newlands",
+      "url": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T15:33:14.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50938330-iraola-rules-van-dijk-liverpool-clash-",
+      "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+      "summary": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
+      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+      "publishedAt": "2027-01-01T15:32:05.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50937879-saim-ayub-equals-rohit-sharma-regis",
+      "title": "Ayub registers highest Pakistan List A score with 264*",
+      "summary": "He made the joint-third highest individual score in 50-overs cricket to seal a 335-run win for Hyderabad Kingsmen Academy",
+      "url": "https://www.espn.com/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
+      "publishedAt": "2027-01-01T14:04:53.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50937581-wesley-fofana-xabi-alonso-chelsea-ap",
+      "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+      "summary": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
+      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
+      "publishedAt": "2027-01-01T13:00:57.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570029-html",
+      "title": "Ashley de Silva steps down as SLC CEO after 14 years",
+      "summary": "Chinthaka Edirimanne has been named acting CEO amid sweeping governance reforms",
+      "url": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T12:38:13.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570017-html",
+      "title": "Jordan goes from villain to hero as Sixers beat Renegades in dramatic finish",
+      "summary": "In a low-scoring game, Melbourne Renegades went from 73 for no loss after five overs to 163 for 9 to fall one run short of Sydney Sixers' 164 for 5",
+      "url": "https://www.cricinfo.com/ci/content/story/1570017.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T10:39:28.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-49970964-real-madrid-manchester-united-jj-gab",
+      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
+      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
+      "publishedAt": "2027-01-01T10:26:11.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-espn-story-id-50936486-chelsea-chizaram-ezenwata-nigeria-prem",
+      "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
+      "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
+      "publishedAt": "2027-01-01T10:24:28.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569832-html",
+      "title": "England set to pick Liam Patterson-White for Cape Town decider",
+      "summary": "Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery",
+      "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-01T10:05:32.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
@@ -18,24 +117,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
       "publishedAt": "2027-01-01T09:23:37.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-49970964-real-madrid-manchester-united-jj-gab",
-      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "publishedAt": "2027-01-01T09:02:39.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50935501-karnataka-nikin-jose-turns-bench-se",
-      "title": "Nikin Jose turns time on the bench into a season to remember",
-      "summary": "A spell on the sidelines, a fitness overhaul and hours of studying his own batting have helped the Karnataka batter find the form of his life",
-      "url": "https://www.espn.com/cricket/story/_/id/50935501/karnataka-nikin-jose-turns-bench-season-remember",
-      "publishedAt": "2027-01-01T08:50:35.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     },
     {
@@ -63,87 +144,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
       "publishedAt": "2027-01-01T08:38:01.000Z",
       "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50936181-hull-city-robinio-vaz-sergej-jakirov",
-      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-      "publishedAt": "2027-01-01T08:31:46.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50929132-hurzeler-man-united-brighton",
-      "title": "Man United 'don't deserve' lowly league position - Brighton boss",
-      "summary": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival.",
-      "url": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
-      "publishedAt": "2027-01-01T08:13:49.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50935793-aus-vs-nz-4th-test-present-imperfec",
-      "title": "Present imperfect, future uncertain - Australia at a crossroads in Test cricket",
-      "summary": "Succession planning - short- and long-term - is the biggest issue for Australia as they look to square the series with New Zealand before heading off to India and England",
-      "url": "https://www.espn.com/cricket/story/_/id/50935793/aus-vs-nz-4th-test-present-imperfect-future-uncertain-australia-crossroads-test-cricket",
-      "publishedAt": "2027-01-01T05:50:33.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569990-html",
-      "title": "Starc wants more Test cricket but might quit ODIs after 2027 World Cup",
-      "summary": "\"If I get to the World Cup, I don't expect to be playing white-ball cricket past it,\" Mitchell Starc says as he goes through the grind to make Australia's XI for the final Test against New Zealand",
-      "url": "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T05:16:05.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50934354-meet-rowan-schouten-new-zealand-sur",
-      "title": "Meet Rowan Schouten, the New Zealand surgeon fast bowlers have on speed dial",
-      "summary": "The orthopaedic surgeon, who has operated on Jasprit Bumrah and Jofra Archer among others, gets into the nuts and bolts of back surgery",
-      "url": "https://www.espn.com/cricket/story/_/id/50934354/meet-rowan-schouten-new-zealand-surgeon-fast-bowlers-speed-dial",
-      "publishedAt": "2027-01-01T03:35:59.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50927856-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
-      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "publishedAt": "2026-12-31T23:32:17.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50930551-pakistan-add-alex-ross-coaching-sta",
-      "title": "Pakistan add Alex Ross to coaching staff",
-      "summary": "Australian set to join as fielding coach in a consultant capacity",
-      "url": "https://www.espn.com/cricket/story/_/id/50930551/pakistan-add-alex-ross-coaching-staff",
-      "publishedAt": "2026-12-31T17:44:03.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569916-html",
-      "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
-      "summary": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
-      "url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
-      "publishedAt": "2026-12-31T14:39:52.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50928411-england-set-pick-liam-patterson-whi",
-      "title": "England set to pick Liam Patterson-White for Cape Town decider",
-      "summary": "Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery",
-      "url": "https://www.espn.com/cricket/story/_/id/50928411/england-set-pick-liam-patterson-white-cape-town-decider",
-      "publishedAt": "2026-12-31T14:02:43.000Z",
-      "sport": "cricket",
       "source": "ESPN"
     }
   ]
