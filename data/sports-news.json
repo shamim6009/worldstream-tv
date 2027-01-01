@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-31T21:47:51.456Z",
+  "generatedAt": "2027-01-01T02:27:41.979Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50927856-transfer-rumors-news-manchester-unit",
+      "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "publishedAt": "2026-12-31T23:32:17.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50931535-everton-premier-league-ownership-tak",
+      "title": "Everton hope to have new owners in place before 2027/28 season - reports",
+      "summary": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest of prospective candidates.",
+      "url": "https://www.espn.com/soccer/story/_/id/50931535/everton-premier-league-ownership-takeover",
+      "publishedAt": "2026-12-31T22:07:15.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50930551-pakistan-add-alex-ross-coaching-sta",
       "title": "Pakistan add Alex Ross to coaching staff",
@@ -89,24 +107,6 @@
       "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
       "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
       "publishedAt": "2026-12-31T12:11:10.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50927856-transfer-rumors-news-manchester-unit",
-      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-      "summary": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "publishedAt": "2026-12-31T12:10:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50928361-arsenal-max-dowman-contract",
-      "title": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
-      "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
-      "url": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
-      "publishedAt": "2026-12-31T12:02:59.000Z",
       "sport": "football",
       "source": "ESPN"
     },
