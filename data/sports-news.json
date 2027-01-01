@@ -1,7 +1,52 @@
 {
-  "generatedAt": "2027-01-01T18:25:30.392Z",
+  "generatedAt": "2027-01-01T23:57:47.016Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50941252-mikel-arteta-declan-rice-arsenal",
+      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "summary": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+      "publishedAt": "2027-01-01T23:31:33.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50941311-man-city-vs-tottenham-win-maresca-side",
+      "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+      "summary": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+      "publishedAt": "2027-01-01T23:28:02.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50940766-man-united-chido-obi-willem-loan",
+      "title": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+      "publishedAt": "2027-01-01T22:39:04.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50936180-transfer-rumors-news-barcelona-manch",
+      "title": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "publishedAt": "2027-01-01T22:27:35.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50935793-aus-vs-nz-4th-test-present-imperfec",
+      "title": "Present imperfect, future uncertain - Australia at a crossroads in Test cricket",
+      "summary": "Succession planning - short- and long-term - is the biggest issue for Australia as they look to square the series with New Zealand before heading off to India and England",
+      "url": "https://www.espn.com/cricket/story/_/id/50935793/aus-vs-nz-4th-test-present-imperfect-future-uncertain-australia-crossroads-test-cricket",
+      "publishedAt": "2027-01-01T21:50:27.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50938329-matheesha-pathirana-pavan-rathnayak",
       "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
@@ -84,15 +129,6 @@
       "source": "ESPNcricinfo"
     },
     {
-      "id": "football-https-www-espn-com-soccer-story-id-49970964-real-madrid-manchester-united-jj-gab",
-      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "publishedAt": "2027-01-01T10:26:11.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-espn-story-id-50936486-chelsea-chizaram-ezenwata-nigeria-prem",
       "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
       "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
@@ -102,47 +138,11 @@
       "source": "ESPN"
     },
     {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1569832-html",
-      "title": "England set to pick Liam Patterson-White for Cape Town decider",
-      "summary": "Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery",
-      "url": "https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T10:05:32.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50809611-arsenal-mikel-arteta-myles-lewis-ske",
-      "title": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
-      "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?",
-      "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
-      "publishedAt": "2027-01-01T09:23:37.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50925180-january-transfer-window-arsenal-live",
-      "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
-      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
-      "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
-      "publishedAt": "2027-01-01T08:40:38.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
       "id": "football-https-www-espn-com-soccer-story-id-50750936-fifa-puskas-marta-award-goal-season-",
       "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
       "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
       "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
       "publishedAt": "2027-01-01T08:39:00.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50936180-transfer-rumors-news-barcelona-manch",
-      "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-      "summary": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-      "publishedAt": "2027-01-01T08:38:01.000Z",
       "sport": "football",
       "source": "ESPN"
     }
