@@ -1,7 +1,142 @@
 {
-  "generatedAt": "2027-01-02T12:32:52.357Z",
+  "generatedAt": "2027-01-02T18:52:12.892Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50946253-mikel-arteta-arsenal-ipswich-boos",
+      "title": "Mikel Arteta backs Arsenal fans who booed during 2-0 win over Ipswich",
+      "summary": "Mikel Arteta has said Arsenal fans were right to boo their team off at halftime of Saturday's 2-0 win over Ipswich Town.",
+      "url": "https://www.espn.com/soccer/story/_/id/50946253/mikel-arteta-arsenal-ipswich-boos",
+      "publishedAt": "2027-01-02T18:38:55.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50946299-liverpool-andoni-iraola-trey-nyoni-j",
+      "title": "Liverpool boss Iraola not surprised by Nyoni's talent after star showing vs. Coventry",
+      "summary": "Andoni Iraola has said he is not surprised by the quality of midfielder Trey Nyoni after the teenager scored for the second game in a row in Liverpool's 2-1 victory over Coventry City.",
+      "url": "https://www.espn.com/soccer/story/_/id/50946299/liverpool-andoni-iraola-trey-nyoni-jeremy-jacquet",
+      "publishedAt": "2027-01-02T18:33:09.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50945969-ipswich-town-rafa-benitez-arsenal-pr",
+      "title": "New Ipswich boss Rafa Benítez watches team's defeat to Arsenal from the stands",
+      "summary": "Rafael Benítez was on hand to watch Ipswich lose 2-0 to Premier League leaders Arsenal just hours after his surprise announcement as the club's new manager.",
+      "url": "https://www.espn.com/soccer/story/_/id/50945969/ipswich-town-rafa-benitez-arsenal-premier-league",
+      "publishedAt": "2027-01-02T18:12:12.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50946139-tottenham-piero-ausilo-spurs-sportin",
+      "title": "Roberto De Zerbi would be 'happy' for ex-Inter director to join Tottenham",
+      "summary": "Roberto De Zerbi has said he would be happy to see experienced sporting director Piero Ausilio join Tottenham.",
+      "url": "https://www.espn.com/soccer/story/_/id/50946139/tottenham-piero-ausilo-spurs-sporting-director-de-zerbi",
+      "publishedAt": "2027-01-02T18:09:21.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50946090-nicol-believe-liverpool-offered-alexis",
+      "title": "Nicol can't believe Liverpool haven't offered Alexis Mac Allister a new deal",
+      "summary": "Steve Nicol shares his disbelief at Liverpool's decision to not offer Alexis Mac Allister a new contract, after the midfielder's match-winning goal against Coventry.",
+      "url": "https://www.espn.com/video/clip/_/id/50946090/nicol-believe-liverpool-offered-alexis-mac-allister-new-deal",
+      "publishedAt": "2027-01-02T17:42:27.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50946028-man-united-add-new-signings-bid-change",
+      "title": "Pochettino: Man United to add new signings in bid to change 'circumstances'",
+      "summary": "Mauricio Pochettino talks about Manchester United's transfer window hopes after falling to a 4-2 defeat at Brighton.",
+      "url": "https://www.espn.com/video/clip/_/id/50946028/man-united-add-new-signings-bid-change-circumstances",
+      "publishedAt": "2027-01-02T17:32:03.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-video-clip-id-50946029-saka-return-huge-aid-arsenal-strugglin",
+      "title": "Nicol: Saka's return huge to aid Arsenal's 'struggling' attack",
+      "summary": "Steve Nicol discusses the importance of Bukayo Saka for Arsenal, after the forward returned to the pitch in their 2-0 win over Ipswich Town.",
+      "url": "https://www.espn.com/video/clip/_/id/50946029/saka-return-huge-aid-arsenal-struggling-attack",
+      "publishedAt": "2027-01-02T17:31:32.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50931841-premier-league-live-updates-manchest",
+      "title": "Arsenal, Liverpool earn hard-fought wins - as it happened",
+      "summary": "Arsenal and Liverpool make hard work of wins over newly promoted sides. Here's how it happened.",
+      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+      "publishedAt": "2027-01-02T17:23:47.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50945609-sa-vs-eng-england-set-revert-battin",
+      "title": "England set to revert to batting Plan A in bid to salvage South Africa series",
+      "summary": "Cox in line to return to No.3 with Smith reclaiming the gloves, after frailties exposed at Centurion",
+      "url": "https://www.espn.com/cricket/story/_/id/50945609/sa-vs-eng-england-set-revert-batting-plan-bid-salvage-south-africa-series",
+      "publishedAt": "2027-01-02T16:43:38.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570073-html",
+      "title": "A showdown to savour as South Africa seek to complete their latest comeback",
+      "summary": "England face significant test of mettle after losing their way at the midpoint of the Centurion Test",
+      "url": "https://www.cricinfo.com/ci/content/story/1570073.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T16:41:52.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50945390-temba-bavuma-cuts-noise-clarity-ahe",
+      "title": "Bavuma cuts the noise with clarity ahead of high-stakes New Year's Test",
+      "summary": "South Africa remain steadfast about Markram's batting position and their approach in Cape Town while blocking the outside noise and opinions",
+      "url": "https://www.espn.com/cricket/story/_/id/50945390/temba-bavuma-cuts-noise-clarity-ahead-high-stakes-new-year-test",
+      "publishedAt": "2027-01-02T15:59:53.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50944877-ind-vs-zim-shreyas-iyer-had-abide-t",
+      "title": "'I had to abide by it' - Iyer on team's decision to drop him for Sri Lanka ODIs",
+      "summary": "Leading the side once again in ODIs, Iyer said he spoke to the team management's decision to leave him out of the series last month",
+      "url": "https://www.espn.com/cricket/story/_/id/50944877/ind-vs-zim-shreyas-iyer-had-abide-team-decision-drop-sl-odis",
+      "publishedAt": "2027-01-02T15:15:20.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570080-html",
+      "title": "BCB central contracts: Hridoy, Rana, Mahmud promoted to Grade A",
+      "summary": "Litton Das and Najmul Hossain Shanto have been downgraded to Grade B",
+      "url": "https://www.cricinfo.com/ci/content/story/1570080.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T15:09:12.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570064-html",
+      "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
+      "summary": "Belgium-born Antum Naqvi could make his ODI debut for Zimbabwe",
+      "url": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T13:07:36.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570071-html",
+      "title": "Jaiswal ton puts Mumbai in VHT 2026-27 semi-final",
+      "summary": "His fifth century of the tournament helped Mumbai chase down a target of 328 with ease",
+      "url": "https://www.cricinfo.com/ci/content/story/1570071.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T12:58:44.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
     {
       "id": "cricket-https-www-cricinfo-com-ci-content-story-1570070-html",
       "title": "Thunder go top of table after scorching Scorchers again",
@@ -10,141 +145,6 @@
       "publishedAt": "2027-01-02T12:11:59.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50944002-ipswich-town-appoint-rafael-benitez-",
-      "title": "Ipswich appoint ex-Liverpool and Real Madrid boss Rafa Benítez in surprise move",
-      "summary": "Ipswich Town have announced the shock appointment of Rafael Benítez as their new manager.",
-      "url": "https://www.espn.com/soccer/story/_/id/50944002/ipswich-town-appoint-rafael-benitez-new-manager",
-      "publishedAt": "2027-01-02T12:02:24.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570069-html",
-      "title": "Malewar, Shorey power Vidarbha into Vijay Hazare Trophy semis",
-      "summary": "Malewar and Shorey put on 198 runs in the 261 chase after the Vidarbha bowlers troubled the Chhattisgarh line-up",
-      "url": "https://www.cricinfo.com/ci/content/story/1570069.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-02T11:55:46.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50931841-premier-league-live-updates-manchest",
-      "title": "Premier League live updates: Man United take on Brighton",
-      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
-      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
-      "publishedAt": "2027-01-02T11:54:20.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50943979-transfer-rumors-news-kenan-yildiz-ar",
-      "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
-      "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
-      "publishedAt": "2027-01-02T11:35:08.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570064-html",
-      "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
-      "summary": "Belgium-born Antum Naqvi could make his ODI debut for Zimbabwe",
-      "url": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-02T10:55:23.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50943844-travis-head-not-rush-seal-multi-mil",
-      "title": "Travis Head not in a rush to seal multi-million deal with PSL",
-      "summary": "Australia batter has reportedly been offered USD 15 million by Multan Sultans for a three-year deal",
-      "url": "https://www.espn.com/cricket/story/_/id/50943844/travis-head-not-rush-seal-multi-million-deal-psl",
-      "publishedAt": "2027-01-02T10:11:34.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50943834-immense-dublin-guardians-soak-benga",
-      "title": "'It's been immense' - Dublin Guardians soak up Bengaluru camp",
-      "summary": "Harry Tector and his team-mates got an opportunity to pick the brains of captain-mentor Ashwin and franchise co-owner Dravid at the SIX academy",
-      "url": "https://www.espn.com/cricket/story/_/id/50943834/immense-dublin-guardians-soak-bengaluru-camp",
-      "publishedAt": "2027-01-02T09:52:52.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50943531-rachin-ravindra-makes-difference-ba",
-      "title": "Bowled Rachin - Ravindra makes a difference down under",
-      "summary": "The New Zealand part-time spinner has had a 300% increase in his bowling workload, and his 11 wickets are one of the biggest surprises of the Test series in Australia",
-      "url": "https://www.espn.com/cricket/story/_/id/50943531/rachin-ravindra-makes-difference-ball-new-zealand-australia",
-      "publishedAt": "2027-01-02T08:14:46.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50942877-aus-vs-nz-4th-test-travis-head-no-a",
-      "title": "Head has no ambition to be Australia's next Test captain",
-      "summary": "\"I want to achieve everything I possibly can in cricket, but also it's important to have a balance within that\"",
-      "url": "https://www.espn.com/cricket/story/_/id/50942877/aus-vs-nz-4th-test-travis-head-no-ambition-australia-next-test-captain",
-      "publishedAt": "2027-01-02T04:37:09.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570052-html",
-      "title": "Chaudhary injury adds to Hobart Hurricanes' woes",
-      "summary": "Brisbane Heat comfortably chased their target with Hugh Weibgen playing the major hand",
-      "url": "https://www.cricinfo.com/ci/content/story/1570052.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-02T03:54:45.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50941252-mikel-arteta-declan-rice-arsenal",
-      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
-      "summary": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
-      "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
-      "publishedAt": "2027-01-01T23:31:33.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50941311-man-city-vs-tottenham-win-maresca-side",
-      "title": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
-      "summary": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
-      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
-      "publishedAt": "2027-01-01T23:28:02.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50940766-man-united-chido-obi-willem-loan",
-      "title": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
-      "summary": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
-      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
-      "publishedAt": "2027-01-01T22:39:04.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50936180-transfer-rumors-news-barcelona-manch",
-      "title": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
-      "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-      "publishedAt": "2027-01-01T22:27:35.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50750936-fifa-puskas-marta-award-goal-season-",
-      "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
-      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
-      "publishedAt": "2027-01-01T08:39:00.000Z",
-      "sport": "football",
-      "source": "ESPN"
     }
   ]
 }
