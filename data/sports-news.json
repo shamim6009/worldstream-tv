@@ -1,7 +1,88 @@
 {
-  "generatedAt": "2027-01-02T05:25:33.040Z",
+  "generatedAt": "2027-01-02T12:32:52.357Z",
   "note": "Headlines and links only, collected from publisher RSS/API feeds. Articles stay with their publisher.",
   "items": [
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570070-html",
+      "title": "Thunder go top of table after scorching Scorchers again",
+      "summary": "Scorchers' season is in freefall having lost both their fixtures against Thunder by margins of 80-plus runs",
+      "url": "https://www.cricinfo.com/ci/content/story/1570070.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T12:11:59.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50944002-ipswich-town-appoint-rafael-benitez-",
+      "title": "Ipswich appoint ex-Liverpool and Real Madrid boss Rafa Benítez in surprise move",
+      "summary": "Ipswich Town have announced the shock appointment of Rafael Benítez as their new manager.",
+      "url": "https://www.espn.com/soccer/story/_/id/50944002/ipswich-town-appoint-rafael-benitez-new-manager",
+      "publishedAt": "2027-01-02T12:02:24.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570069-html",
+      "title": "Malewar, Shorey power Vidarbha into Vijay Hazare Trophy semis",
+      "summary": "Malewar and Shorey put on 198 runs in the 261 chase after the Vidarbha bowlers troubled the Chhattisgarh line-up",
+      "url": "https://www.cricinfo.com/ci/content/story/1570069.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T11:55:46.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50931841-premier-league-live-updates-manchest",
+      "title": "Premier League live updates: Man United take on Brighton",
+      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
+      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+      "publishedAt": "2027-01-02T11:54:20.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "football-https-www-espn-com-soccer-story-id-50943979-transfer-rumors-news-kenan-yildiz-ar",
+      "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
+      "publishedAt": "2027-01-02T11:35:08.000Z",
+      "sport": "football",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570064-html",
+      "title": "Rohit's 300th ODI to kick off Zimbabwe's historic tour of India",
+      "summary": "Belgium-born Antum Naqvi could make his ODI debut for Zimbabwe",
+      "url": "https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS",
+      "publishedAt": "2027-01-02T10:55:23.000Z",
+      "sport": "cricket",
+      "source": "ESPNcricinfo"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50943844-travis-head-not-rush-seal-multi-mil",
+      "title": "Travis Head not in a rush to seal multi-million deal with PSL",
+      "summary": "Australia batter has reportedly been offered USD 15 million by Multan Sultans for a three-year deal",
+      "url": "https://www.espn.com/cricket/story/_/id/50943844/travis-head-not-rush-seal-multi-million-deal-psl",
+      "publishedAt": "2027-01-02T10:11:34.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50943834-immense-dublin-guardians-soak-benga",
+      "title": "'It's been immense' - Dublin Guardians soak up Bengaluru camp",
+      "summary": "Harry Tector and his team-mates got an opportunity to pick the brains of captain-mentor Ashwin and franchise co-owner Dravid at the SIX academy",
+      "url": "https://www.espn.com/cricket/story/_/id/50943834/immense-dublin-guardians-soak-bengaluru-camp",
+      "publishedAt": "2027-01-02T09:52:52.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
+    {
+      "id": "cricket-https-www-espn-com-cricket-story-id-50943531-rachin-ravindra-makes-difference-ba",
+      "title": "Bowled Rachin - Ravindra makes a difference down under",
+      "summary": "The New Zealand part-time spinner has had a 300% increase in his bowling workload, and his 11 wickets are one of the biggest surprises of the Test series in Australia",
+      "url": "https://www.espn.com/cricket/story/_/id/50943531/rachin-ravindra-makes-difference-ball-new-zealand-australia",
+      "publishedAt": "2027-01-02T08:14:46.000Z",
+      "sport": "cricket",
+      "source": "ESPN"
+    },
     {
       "id": "cricket-https-www-espn-com-cricket-story-id-50942877-aus-vs-nz-4th-test-travis-head-no-a",
       "title": "Head has no ambition to be Australia's next Test captain",
@@ -17,15 +98,6 @@
       "summary": "Brisbane Heat comfortably chased their target with Hugh Weibgen playing the major hand",
       "url": "https://www.cricinfo.com/ci/content/story/1570052.html?ex_cid=OTC-RSS",
       "publishedAt": "2027-01-02T03:54:45.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570034-html",
-      "title": "Pathirana named in Sri Lanka's T20I squad for the first time since February 2026",
-      "summary": "Fast bowler's inclusion in Pavan Rathnayake-led squad is subject to fitness",
-      "url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-02T03:24:25.000Z",
       "sport": "cricket",
       "source": "ESPNcricinfo"
     },
@@ -62,78 +134,6 @@
       "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
       "publishedAt": "2027-01-01T22:27:35.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50935793-aus-vs-nz-4th-test-present-imperfec",
-      "title": "Present imperfect, future uncertain - Australia at a crossroads in Test cricket",
-      "summary": "Succession planning - short- and long-term - is the biggest issue for Australia as they look to square the series with New Zealand before heading off to India and England",
-      "url": "https://www.espn.com/cricket/story/_/id/50935793/aus-vs-nz-4th-test-present-imperfect-future-uncertain-australia-crossroads-test-cricket",
-      "publishedAt": "2027-01-01T21:50:27.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570036-html",
-      "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
-      "summary": "\"If somebody gets attacked with the short ball, a perception starts to build, but that's not always the truth and in Shreyas' case it's not\"",
-      "url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T16:33:13.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570035-html",
-      "title": "Atkinson ready to shoulder load as England approach series summit",
-      "summary": "Tourists hoping to shake off Centurion batting malfunction in the shadow of Table Mountain",
-      "url": "https://www.cricinfo.com/ci/content/story/1570035.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T16:30:25.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "cricket-https-www-cricinfo-com-ci-content-story-1570032-html",
-      "title": "South Africa aiming to peak at right time again in Test summer finale",
-      "summary": "Settled hosts pondering spin options for \"iconic\" series decider at Newlands",
-      "url": "https://www.cricinfo.com/ci/content/story/1570032.html?ex_cid=OTC-RSS",
-      "publishedAt": "2027-01-01T15:33:14.000Z",
-      "sport": "cricket",
-      "source": "ESPNcricinfo"
-    },
-    {
-      "id": "football-https-www-espn-com-video-clip-id-50938330-iraola-rules-van-dijk-liverpool-clash-",
-      "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
-      "summary": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
-      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
-      "publishedAt": "2027-01-01T15:32:05.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "cricket-https-www-espn-com-cricket-story-id-50937879-saim-ayub-equals-rohit-sharma-regis",
-      "title": "Ayub registers highest Pakistan List A score with 264*",
-      "summary": "He made the joint-third highest individual score in 50-overs cricket to seal a 335-run win for Hyderabad Kingsmen Academy",
-      "url": "https://www.espn.com/cricket/story/_/id/50937879/saim-ayub-equals-rohit-sharma-registers-highest-pakistan-list-score-264",
-      "publishedAt": "2027-01-01T14:04:53.000Z",
-      "sport": "cricket",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-soccer-story-id-50937581-wesley-fofana-xabi-alonso-chelsea-ap",
-      "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
-      "summary": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
-      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
-      "publishedAt": "2027-01-01T13:00:57.000Z",
-      "sport": "football",
-      "source": "ESPN"
-    },
-    {
-      "id": "football-https-www-espn-com-espn-story-id-50936486-chelsea-chizaram-ezenwata-nigeria-prem",
-      "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
-      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
-      "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
-      "publishedAt": "2027-01-01T10:24:28.000Z",
       "sport": "football",
       "source": "ESPN"
     },
